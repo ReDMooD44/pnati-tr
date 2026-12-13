@@ -1,0 +1,696 @@
+{
+  "parca_no": 36,
+  "toplam_parca": 36,
+  "girdi_sayısı": 86,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 3501,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No, I mean, with Momma Bosco. {sarcastic1}...Between you and her.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3502,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{suspicious1}Uhh...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3503,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Ya know; did you guys get down to anything untoward?  {confused1}Or toward even?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3504,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Maybe while Sam was in the time machine.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3505,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{exuberant1}You can tell me.  I'll put it in the vault.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3506,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{psycho1}Deep in the vault.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3507,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}[Horrified] Are you asking me if I ever schtupped Momma Bosco?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3508,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}No?  {default1}Never mind then.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3509,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You know this place has been around for almost a hundred years?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3510,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}Wow, that's older than some frozen burritos I've sucked down.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3511,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}This was the original location of Dixon Kent's Games and Amusements Factory, founded in 1899.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3512,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}When Kent found out that an early draft of the 18th Amendment contained a clause outlawing the sale of games and amusements, {exuberant1}he opened this place in secret {sarcastic1}so makers and enthusiasts would always have a place to go.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3513,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}Hence the tight security and pat down at the door.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3514,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}I just thought they were being courteous!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3515,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Max, {confused1}how'd you learn to play cards?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3516,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Funny you should ask!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3517,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "This one time, {happy1}Sam and I were busting up a crime syndicate down in Atlantic City. A road job.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3518,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Indeed.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3519,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Yeah! So we're tailing this  {devilish1}low level mafia bum for an hour and {happy1}he pulls up outside of a casino and before he can go in Sam says {sarcastic1}\"Well little buddy, we better nab this guy quicker than a Pittsburgh driver taking a left on a green in rush hour.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3520,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}I couldn't have agreed more.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3521,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}So I grab a tire iron out of the back seat, right, hop out of the Desoto, and {happy1}pummel this guy like a pinata.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3522,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}Yow!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3523,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Blindfold and all!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3524,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}...That doesn't really answer my question.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3525,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}You asked me a question?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3526,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Max, {confused1}give me the skinny on your pockets.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3527,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Excuuuuse me?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3528,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}You know, where you keep all that stuff.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3529,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}That's like Hollywood magic, right?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3530,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}No, but that was a nickname of mine in college.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3531,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Really?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3532,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}No, I never went to college.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3533,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{suspicious1}The music in this joint reminds me of the time a bunch of hippos escaped the zoo, {incredulous1}fell into league with a criminal blues band and started transporting illicit goods across the East River.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3534,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Ugh, hippos. Corpulent brigands; {happy1}nothing like their elegant ungulate sisters {exuberant1}the giraffes.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3535,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Huh?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3536,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}You know what I'm talking about.  Those slender necks?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3537,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{shocked1}HUH?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3538,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}So long and muscular...you just want to wrap your arms around them...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3539,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{exuberant1}And then maybe your legs... just to see what it feels like.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3540,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You want to get up there, and just sway in the ****ing wind.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3541,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Hey Max, {sarcastic1}how do you like being a freelance police officer?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3542,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}It's the best!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3543,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I bet it is.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3544,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}But that's not all I do!  {happy1}I'm also available for babysitting, bat mitzvahs and general shakedowns. {confused1}Do you know anybody who needs work?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3545,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}See, this is why I think we get along -- {mocking1}you're a renaissance man.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3546,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Do you need anybody roughed up?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3547,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}There's a bird at the pet store that's been giving me a little beak,{frustrated1} yeah.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3548,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Ooh, putting a wiseacre in his place is my{happy1} speciality!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3549,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Tycho, that's a snazzy watch!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3550,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Thanks Max. {sarcastic1}It's what the Heavy might call a \"rare drop.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3551,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}How do you mean?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3552,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sometimes, {psycho1}when you kill a man, his corpse can be looted for \"special items.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3553,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Like kidneys to be sold on the black market!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3554,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Precisely.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3555,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}So you looted that off a bad guy?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3556,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Yeah, I had to tear it off the wrist{Default1} of a real bastard.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3557,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Tycho, is there a lot of criminal activity in the Pacific Northwest?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3558,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Same as anywhere else, I suppose. It has its douchers, sure, but there aren't any real villains.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3559,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}That's alright, Sam and I can subsist on a limitless supply of two-bit hoodlums.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3560,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Oh, or if you know of just one cabal of greedy corporate monsters, hell-bent on blanketing an entire generation in a deep, exploitative sadness that would do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3561,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Oh, so {Default1}chains of used videogame resellers? Yeah, we've got those.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3562,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You know what I love?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3563,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "What's that?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3564,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Destroying wave after wave of the undead.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3565,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Word UP. How do you roll?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3566,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "With my trusty side-arm, of course.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3567,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm more of an auto-shotgun guy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3568,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Oooh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3569,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[To Player] This is good weapon, no?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3570,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sam and I had to limit ourselves to pistols when our cleaning bills started going through the roof.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3571,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yeah man, zombie brains -- you can't Oxyclean that shit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3572,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "This pelt is dry clean only.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3573,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Maybe I'll just shoot these cards.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3574,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Didn't they make you check your piece at the door?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3575,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "My gun's impossible to find and I'm an over-enthusiastic frisk-ee.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3576,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I fold too!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3577,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Everyone folded to you.  You win the pot.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3578,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}But but but... [sigh] {sad1}Alright.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3579,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "That's ****ing rich.  That's just great.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3580,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Son of a ****ing lagomorph.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3581,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Is there a guy in there?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3582,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}I've seen you around with that guy in the dog costume. {pissed1}DONT YOU LIE TO ME.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3583,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}[Mocking being offended] Why I never!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3584,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{pissed1}Some kinda card-counter, astrophysicist mother******?  Am I close?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3585,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I don't even know how to play this game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3586,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{embarassed1}No? Is that not...? {stunned1}Okay.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "parca_no": 12,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1101,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Oh. You still want to play?",
+      "cevirisi": "Oh. Hala oynamak mı istiyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 1102,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}Bet is as dangerous as Heavy Weapons Guy!",
+      "cevirisi": "{intimidating1}Bu bahis en az Heavy Weapons Guy kadar tehlikeli!",
+      "bos_mu": false
+    },
+    {
+      "no": 1103,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Raise.",
+      "cevirisi": "Artır.",
+      "bos_mu": false
+    },
+    {
+      "no": 1104,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I am raising.",
+      "cevirisi": "Artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1105,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Yes, I raise.",
+      "cevirisi": "Evet, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1106,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "All right, I raise.",
+      "cevirisi": "Pekala, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1107,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "We raise!",
+      "cevirisi": "Artırıyoruz!",
+      "bos_mu": false
+    },
+    {
+      "no": 1108,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}Let's make game little more interesting.",
+      "cevirisi": "{intimidating1}Oyunu biraz daha ilginç yapalım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1109,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}Do you hear it? {intimidating1}Sasha is getting warm.",
+      "cevirisi": "{stumped1}Duyuyor musun? {intimidating1}Sasha ısınıyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 1110,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{upset1}This isn't enough to frighten baby,{intimidating1} is it?",
+      "cevirisi": "{upset1}Bu bebeği korkutmaya yetmez,{intimidating1} değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 1111,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}You match tiny raise, tiny man?",
+      "cevirisi": "{thinking1}Bu ufacık artırımı görecek misin, küçük adam?",
+      "bos_mu": false
+    },
+    {
+      "no": 1112,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}I raise like flag of motherland over bloody battlefield.",
+      "cevirisi": "{happy1}Kanlı savaş meydanında anavatan bayrağı gibi artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1113,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I raise! {upset1}Can tiny baby arms {intimidating1}lift this many chips?",
+      "cevirisi": "Artırıyorum! {upset1}Küçücük bebek kolların {intimidating1}bu kadar fişi kaldırabilir mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 1114,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}I can fire Sasha for twelve seconds with bet!",
+      "cevirisi": "{intimidating1}Bu bahisle Sasha'yı on iki saniye ateşleyebilirim!",
+      "bos_mu": false
+    },
+    {
+      "no": 1115,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}HOHOHO! Big man raise! You have to do more than that.",
+      "cevirisi": "{ecstatic1}HOHOHO! Büyük adam artırıyor! Bundan daha fazlasını yapman lazım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1116,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}I am coming for you! {ecstatic1}Raise more!",
+      "cevirisi": "{happy1}Sana geliyorum! {ecstatic1}Daha da artır!",
+      "bos_mu": false
+    },
+    {
+      "no": 1117,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Do not have fear, {intimidating1}I just make pot even bigger.",
+      "cevirisi": "Korkma, {intimidating1}sadece potu daha da büyütüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1118,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}I like you! You try to scare me! {ecstatic1}Hahaha, leetle baby act big and tough!",
+      "cevirisi": "{happy1}Seni sevdim! Beni korkutmaya çalışıyorsun! {ecstatic1}Hahaha, küçücük bebek iri ve sert davranıyor!",
+      "bos_mu": false
+    },
+    {
+      "no": 1119,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "All in.",
+      "cevirisi": "Rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 1120,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I am all in.",
+      "cevirisi": "Rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1121,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}I bet all of it.",
+      "cevirisi": "{angry1}Hepsini koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1122,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}Heavy goes all in.",
+      "cevirisi": "{pleased1}Heavy rest çekiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 1123,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I bet all chips.",
+      "cevirisi": "Bütün fişleri koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1124,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Yes, I am all in.",
+      "cevirisi": "{thinking1}Evet, rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1125,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}I go all in.",
+      "cevirisi": "{angry1}Rest diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1126,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}[Big] Time to fight like BIG man!  All in!",
+      "cevirisi": "{intimidating1}[Big] BÜYÜK adam gibi dövüşme vakti! Rest!",
+      "bos_mu": false
+    },
+    {
+      "no": 1127,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}What was that tiny chips? {shocked1}You ALL want to fight with me?! {intimidating1}This is best idea!",
+      "cevirisi": "{confused1}Ne dediniz küçük fişler? {shocked1}HEPİNİZ benimle savaşmak mı istiyorsunuz?! {intimidating1}Bu en iyi fikir!",
+      "bos_mu": false
+    },
+    {
+      "no": 1128,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "This is good soldier...this one is good doctor... you are demoltions man...",
+      "cevirisi": "Bu iyi asker... bu iyi doktor... sen de patlayıcı uzmanısın...",
+      "bos_mu": false
+    },
+    {
+      "no": 1129,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Are you naming your chips?",
+      "cevirisi": "Fişlerine isim mi takıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 1130,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Wistful] They all fight like good friends.",
+      "cevirisi": "[Wistful] Hepsi iyi dostlar gibi savaşır.",
+      "bos_mu": false
+    },
+    {
+      "no": 1131,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "How about I just sit on your head and shoot guys?",
+      "cevirisi": "Peki ben kafana tünüp milleti vursam nasıl olur?",
+      "bos_mu": false
+    },
+    {
+      "no": 1132,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Thoughtful] This is good idea.",
+      "cevirisi": "[Thoughtful] Bu iyi fikir.",
+      "bos_mu": false
+    },
+    {
+      "no": 1133,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I will make hat from you, little bunny.",
+      "cevirisi": "Senden şapka yapacağım, küçük tavşan.",
+      "bos_mu": false
+    },
+    {
+      "no": 1134,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "All of my chips! {angry1}They are coming for you!!!",
+      "cevirisi": "Bütün fişlerim! {angry1}Sizin için geliyorlar!!!",
+      "bos_mu": false
+    },
+    {
+      "no": 1135,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Ok.",
+      "cevirisi": "Tamam.",
+      "bos_mu": false
+    },
+    {
+      "no": 1136,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Ok...",
+      "cevirisi": "Tamam...",
+      "bos_mu": false
+    },
+    {
+      "no": 1137,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Hmm...",
+      "cevirisi": "Hmm...",
+      "bos_mu": false
+    },
+    {
+      "no": 1138,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Interesting...",
+      "cevirisi": "İlginç...",
+      "bos_mu": false
+    },
+    {
+      "no": 1139,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Heh.",
+      "cevirisi": "Heh.",
+      "bos_mu": false
+    },
+    {
+      "no": 1140,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Why play baby diaper cards?",
+      "cevirisi": "Bebek bezi gibi kartlarla niye oynayasın ki?",
+      "bos_mu": false
+    },
+    {
+      "no": 1141,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Ooooh.  This is good idea.  Crush little man like bug!",
+      "cevirisi": "Ooooh. Bu iyi fikir. Küçük adamı böcek gibi ez!",
+      "bos_mu": false
+    },
+    {
+      "no": 1142,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You are disgrace to self with cards like this!",
+      "cevirisi": "Böyle kartlarla kendine hakaret ediyorsun!",
+      "bos_mu": false
+    },
+    {
+      "no": 1143,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Do svidaniya!",
+      "cevirisi": "Do svidaniya!",
+      "bos_mu": false
+    },
+    {
+      "no": 1144,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Sarcastic] No shame in fold.  Hehe...",
+      "cevirisi": "[Sarcastic] Pas geçmekte ayıp yok. Hehe...",
+      "bos_mu": false
+    },
+    {
+      "no": 1145,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Is this how cowards play? [Sympathetic] Is ok.",
+      "cevirisi": "Korkaklar böyle mi oynar? [Sympathetic] Sorun değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 1146,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "In motherland, we quit when we are dead!",
+      "cevirisi": "Anavatanda ancak ölünce pes ederiz!",
+      "bos_mu": false
+    },
+    {
+      "no": 1147,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Check? This is ok.",
+      "cevirisi": "Kontrol mü? Olur.",
+      "bos_mu": false
+    },
+    {
+      "no": 1148,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I check once. It not so much fun.",
+      "cevirisi": "Bir kere kontrol demiştim. Pek eğlenceli değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 1149,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Singing] Check check check..on my sandvich.",
+      "cevirisi": "[Singing] Kontrol kontrol kontrol... Sandvich'ime kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1150,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Is GOOD check.",
+      "cevirisi": "İYİ kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1151,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Ya v osádke! [shocked: \"i am in the sediment\"]",
+      "cevirisi": "Ya v osádke! [shocked: \"i am in the sediment\"]",
+      "bos_mu": false
+    },
+    {
+      "no": 1152,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "OH!",
+      "cevirisi": "OH!",
+      "bos_mu": false
+    },
+    {
+      "no": 1153,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Whoa!",
+      "cevirisi": "Vay!",
+      "bos_mu": false
+    },
+    {
+      "no": 1154,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Ooh!",
+      "cevirisi": "Ooh!",
+      "bos_mu": false
+    },
+    {
+      "no": 1155,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "THIS IS BIG BET!",
+      "cevirisi": "BU BÜYÜK BAHİS!",
+      "bos_mu": false
+    },
+    {
+      "no": 1156,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "HOHOHO!",
+      "cevirisi": "HOHOHO!",
+      "bos_mu": false
+    },
+    {
+      "no": 1157,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You are no baby!",
+      "cevirisi": "Sen bebek değilsin!",
+      "bos_mu": false
+    },
+    {
+      "no": 1158,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You raise own bet? [Mad] Why do you do this?",
+      "cevirisi": "Kendi bahsini mi artırıyorsun? [Mad] Bunu neden yapıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 1159,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Haha, that is play of killer.",
+      "cevirisi": "Haha, tam bir katil hamlesi.",
+      "bos_mu": false
+    },
+    {
+      "no": 1160,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "So...much...money! Haha...",
+      "cevirisi": "Çok... fazla... para! Haha...",
+      "bos_mu": false
+    },
+    {
+      "no": 1161,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Pot is friend! Big  friend!",
+      "cevirisi": "Pot dosttur! Büyük dost!",
+      "bos_mu": false
+    },
+    {
+      "no": 1162,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You have these big man cards?",
+      "cevirisi": "Sende bu büyük adam kartlarından mı var?",
+      "bos_mu": false
+    },
+    {
+      "no": 1163,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Mad] Who gives you these cards?!",
+      "cevirisi": "[Mad] Sana bu kartları kim veriyor?!",
+      "bos_mu": false
+    },
+    {
+      "no": 1164,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You are credit to your team!",
+      "cevirisi": "Takımının gururusun!",
+      "bos_mu": false
+    },
+    {
+      "no": 1165,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Xopowo! [Horrosho!]",
+      "cevirisi": "Xopowo! [Horrosho!]",
+      "bos_mu": false
+    },
+    {
+      "no": 1166,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "How can little baby play giant man cards?",
+      "cevirisi": "Küçücük bebek nasıl dev adam kartları oynar?",
+      "bos_mu": false
+    },
+    {
+      "no": 1167,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Hahaha! You are real killer! You can fight with me, now!",
+      "cevirisi": "Hahaha! Sen gerçek katilsin! Artık benimle savaşabilirsin!",
+      "bos_mu": false
+    },
+    {
+      "no": 1168,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You are strong like Heavy and sneaky like dirty Spy! I commend you!",
+      "cevirisi": "Heavy gibi güçlü ve pis Casus gibi sinsisin! Seni takdir ediyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1169,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Chuckles] I underestimate you.  You outsmart me but I don't want to kill you because of this.  You are good player.",
+      "cevirisi": "[Chuckles] Seni hafife almışım. Beni alt ettin ama bu yüzden seni öldürmek istemiyorum. İyi oyuncusun.",
+      "bos_mu": false
+    },
+    {
+      "no": 1170,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}[Thinking] Hmm...",
+      "cevirisi": "{thinking1}[Thinking] Hmm...",
+      "bos_mu": false
+    },
+    {
+      "no": 1171,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}[Thinking] I do not know...",
+      "cevirisi": "{stumped1}[Thinking] Bilmiyorum...",
+      "bos_mu": false
+    },
+    {
+      "no": 1172,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}[Thinking] Well...",
+      "cevirisi": "{stumped1}[Thinking] Şey...",
+      "bos_mu": false
+    },
+    {
+      "no": 1173,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}[Thinking] Ehh...",
+      "cevirisi": "{thinking1}[Thinking] Ehh...",
+      "bos_mu": false
+    },
+    {
+      "no": 1174,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Hmm... {Stumped1}Let me think.",
+      "cevirisi": "{thinking1}Hmm... {Stumped1}Bir düşüneyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1175,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Don't crush your grape, Comrade Genius.",
+      "cevirisi": "Kafanı fazla zorlama, Dahi Yoldaş.",
+      "bos_mu": false
+    },
+    {
+      "no": 1176,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Hmm... {stumped1}must think about this.",
+      "cevirisi": "{thinking1}Hmm... {stumped1}bunu düşünmeliyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1177,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Hey, Mr. Weapons Guy, I didn't take you  for the thinking type.",
+      "cevirisi": "Hey, Bay Silahlar Adamı, seni pek düşünen tiplerden sanmazdım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1178,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}[Defensive] I think very much.",
+      "cevirisi": "{confused1}[Defensive] Ben çok düşünürüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 1179,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Don't worry, I haven't had a salient thought since Prince put out Purple Rain.",
+      "cevirisi": "Merak etme, Prince, Purple Rain'i çıkardığından beri aklıma kayda değer bir fikir gelmedi benim de.",
+      "bos_mu": false
+    },
+    {
+      "no": 1180,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{shocked1}I know this music.  Is good. {ecstatic1}Is new, no?",
+      "cevirisi": "{shocked1}Bu müziği biliyorum. İyidir. {ecstatic1}Yeni çıktı, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 1181,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}At times like this, I like to eat sandvich.",
+      "cevirisi": "{happy1}Böyle zamanlarda Sandvich yemeyi severim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1182,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}[Talking to his chips] What should we do, my little comrades?",
+      "cevirisi": "{happy1}[Talking to his chips] Ne yapmalıyız, küçük yoldaşlarım?",
+      "bos_mu": false
+    },
+    {
+      "no": 1183,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}It is my nature to bet in order to kill.  {stumped1}But maybe I check in order to be sneaky?",
+      "cevirisi": "{angry1}Öldürmek için bahis koymak doğamda var. {stumped1}Ama belki sinsi olmak için kontrol demeliyim?",
+      "bos_mu": false
+    },
+    {
+      "no": 1184,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}Bet or call... {default1}with Doctor behind me it would be no question.",
+      "cevirisi": "{confused1}Bahis mi, gör mü... {default1}Arkamda Doktor olsa hiç düşünmezdim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1185,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}Look at all the money.  {thinking1}Hmm...",
+      "cevirisi": "{intimidating1}Şu paraya bak. {thinking1}Hmm...",
+      "bos_mu": false
+    },
+    {
+      "no": 1186,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}This is not a baby move.  {furious1}What are you hiding over there?",
+      "cevirisi": "{angry1}Bu bebek hamlesi değil. {furious1}Orada ne saklıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 1187,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Hmm... are you dangerous like Heavy or coward like Scout?",
+      "cevirisi": "Hmm... Heavy gibi tehlikeli misin yoksa Scout gibi korkak mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 1188,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}Chips, {intimidating1}it might be time to send you all to war.",
+      "cevirisi": "{angry1}Fişler, {intimidating1}hepinizi savaşa gönderme vakti gelmiş olabilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 1189,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "One time, I see Red Doctor walk up to me.",
+      "cevirisi": "Bir keresinde, RED Doktoru bana doğru yürürken gördüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 1190,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "A friend of yours?",
+      "cevirisi": "Bir arkadaşın mıydı?",
+      "bos_mu": false
+    },
+    {
+      "no": 1191,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Yes.  But I pull trigger and kill him with many bullets.",
+      "cevirisi": "Evet. Ama tetiği çekip onu bir sürü kurşunla öldürdüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 1192,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Jesus! Why would you do that?",
+      "cevirisi": "Tanrım! Bunu neden yaptın?",
+      "bos_mu": false
+    },
+    {
+      "no": 1193,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "He was not Doctor.  He was [emphasis] BLUFFING.",
+      "cevirisi": "O Doktor değildi. [emphasis] BLÖF YAPIYORDU.",
+      "bos_mu": false
+    },
+    {
+      "no": 1194,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}There is a saying we have.  \"Sometimes the most dangerous gun is the one without bullets.\"",
+      "cevirisi": "{pleased1}Bizde bir söz vardır. \"Bazen en tehlikeli silah, kurşunu olmayandır.\"",
+      "bos_mu": false
+    },
+    {
+      "no": 1195,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}You think it takes more than one of you to fight me?",
+      "cevirisi": "{angry1}Benimle dövüşmek için birden fazla kişi mi gerektiğini sanıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 1196,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Hahaha, I love this game!",
+      "cevirisi": "{ecstatic1}Hahaha, bu oyunu seviyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1197,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}[Singing] Wiiiiinning....wiiiining....wiiiining....is almost as fun as kiiiiiiiillling.",
+      "cevirisi": "{ecstatic1}[Singing] Kazaaaaanmak....kazaaaanmak....kazaaaanmak....neredeyse öldüüüüürmek kadar eğlenceli.",
+      "bos_mu": false
+    },
+    {
+      "no": 1198,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}I am always winner!",
+      "cevirisi": "{intimidating1}Ben her zaman kazananım!",
+      "bos_mu": false
+    },
+    {
+      "no": 1199,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Hohoho...{inimidating1}you thought you could beat me.  This is cute.",
+      "cevirisi": "{ecstatic1}Hohoho...{inimidating1}beni yenebileceğini sandın. Çok şirin.",
+      "bos_mu": false
+    },
+    {
+      "no": 1200,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}I will never let my chips be captured!",
+      "cevirisi": "{intimidating1}Fişlerimin ele geçirilmesine asla izin vermem!",
+      "bos_mu": false
+    }
+  ]
+}

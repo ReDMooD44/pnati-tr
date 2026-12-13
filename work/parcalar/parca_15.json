@@ -1,0 +1,808 @@
+{
+  "parca_no": 15,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1401,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Then what's the problem?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1402,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{upset1}I have non-compete.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1403,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}[Realizing] Ahh...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1404,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Mr. Weapons! {aloof1}I'm in the market for a new firearm.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1405,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Something classy and understated to supplement my daily driver.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1406,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}Hmm, for you I would not recommend mini-gun then.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1407,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{default1}You know,{angry1} there is this fast baby man who annoys me greatly with shotgun.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1408,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ooh! Ooh! What are the available options? I'll spring for leather!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1409,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, this is good for you.  {pleased1}I suggest Force-A-Nature.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1410,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Excellent! I'll head down to the dealership tomorrow and tell them Heavy Weapons Guy sent me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1411,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "There is no need.  I know guy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1412,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}What do you think I am, made of money?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1413,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No, you are made of fur and rabbit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1414,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Remember that part of him IS actually made of money] {confused1}Actually, my small intestine {happy1}IS clogged with a roll of Sacajawea dollars I wanted to smuggle into Canada...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1415,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I will make hat from you, little bunny.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1416,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}How about I just sit on your head and shoot guys?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1417,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}[Thoughtful] This is good idea.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1418,
+      "kaynak_dosya": "heavytest_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Some people think they can outsmart me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1419,
+      "kaynak_dosya": "heavytest_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Maybe.  Maybe.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1420,
+      "kaynak_dosya": "heavytest_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I've yet to meet one that can outsmart BULLET.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1421,
+      "kaynak_dosya": "heavytest_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "AHAHAHAHAHAHAHAHA!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1422,
+      "kaynak_dosya": "heavytest_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Go ahead and cry, baby!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1423,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 150, 250.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1424,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 200, 400.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1425,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 800, 1600.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1426,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 900, 1800.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1427,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 1000, 2000.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1428,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 250, 500.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1429,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 300, 600.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1430,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 350, 700.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1431,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 400, 800.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1432,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 500, 1000.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1433,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 600, 1200.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1434,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 700, 1400.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1435,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Thank you for playing.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1436,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Perhaps indulge yourself in a beverage or amusement at our bar.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1437,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Well done! Congratulations on your victory.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1438,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Very good! I'm most impressed with your play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1439,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Tycho has...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1440,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Max has...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1441,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Strong Bad has...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1442,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Player has...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1443,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Heavy has...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1444,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Ace high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1445,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "King high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1446,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Queen high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1447,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Jack high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1448,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Ten high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1449,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Nine high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1450,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Eight high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1451,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Seven high.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1452,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of Aces.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1453,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of Kings.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1454,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of Queens.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1455,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of Jacks.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1456,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of tens.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1457,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of nines.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1458,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of eights.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1459,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of sevens.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1460,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of sixes.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1461,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of fives.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1462,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of fours.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1463,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of threes.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1464,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A pair of twos.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1465,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Two pair.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1466,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Three of a kind.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1467,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A straight.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1468,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A flush!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1469,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A full house!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1470,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Four of a kind!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1471,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A straight flush!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1472,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A royal flush! Oh my!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1473,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Tycho wins the hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1474,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Max wins the hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1475,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Heavy wins the hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1476,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Strong Bad wins the hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1477,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The player wins the hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1478,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Max wins the tournament!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1479,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Tycho wins the tournament!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1480,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Heavy wins the tournament!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1481,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Strong Bad wins the tournament!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1482,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Player wins the tournament!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1483,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Max has been eliminated from play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1484,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Tycho has been eliminated from play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1485,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Strong Bad has been eliminated from play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1486,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Heavy has been eliminated from play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1487,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The Player has been eliminated from play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1488,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "The blinds are now 2000, 4000.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1489,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{confused1}There's more blood though, that's somewhat renewable.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1490,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I do have this extremely limited edition shirt.  Limited as in one.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1491,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{embarassed1}Well this is embarassing.  I generally walk around with large bricks of money {sarcastic1}with which to buy into back-room card games, but I'm a little light this evening.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1492,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Whoever knocks me out of the tournament is the proud new owner of that slightly used garment.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1493,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic1}Anyway, I think this should even it up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1494,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Ahem, Gentlemen.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1495,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I hope there is room at the table for a fifth.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1496,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}Fresh meat!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1497,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}Very well.  In concordance with the house rules of the Inventory,{happy} set forth by Mr. Kent upon the club's founding, {cocky}any congregation of five players around a no-limit hold'em table {happy}must play for the house stakes of seventy-five dollars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1498,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "This is not too much.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1499,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Of course, these stakes were set in 1910 and with inflation... hmm, let's see... eh, {cocky}tonight's buy-in will then be ten thousand dollars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1500,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}That sounded like ten thousand dollars landing on the table, to the note.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

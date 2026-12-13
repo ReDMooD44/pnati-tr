@@ -1,0 +1,808 @@
+{
+  "parca_no": 29,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 2801,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}No.  That is not popular.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2802,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "It is called \"Where's An Egg.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2803,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}Wh-wh-what?! {happy1}I love Where's An Egg!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2804,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "That's not a real game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2805,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Can it, blogger.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2806,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "\"Where's an Egg\"{happy1} is as big as Tetris in homeland.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2807,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Tycho] What do you do with life?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2808,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Me?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2809,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Yes, {confused1}what is possible with tiny, frail body?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2810,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}I occupy myself with... simulations...  {embarassed1}of various kinds...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2811,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}What is this?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2812,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{embarassed1}I leverage technology to... augment my imagination, you know... thereby...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2813,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Let me help you, Ivan.  {annoyed1}He lives in his parent's basement, and subsists on cheese doodles and rejection.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2814,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So, {angry1}Tycho, {default1}I hear you {angry1}fancy your fancy self {default1}a bit of an internet celebrity.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2815,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}There's a distinct difference between fancying yourself something and actually being something.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2816,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Oh I'm sorry, I can't hear you because of all the traffic.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2817,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}I hear no cars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2818,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}I'm talking about all my crazy web-traffic, Ivan!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2819,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "This guy [Tycho] thinks he's some sort of Strong Bad with his Geocities account.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2820,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}We have a convention.  Last year like sixty million people came.  {mocking1}That's a lot.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2821,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Just because your attendee's weighed as much as sixty million people, {angry1}does not mean that's how many showed up to your rinky dink dinky shrink.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2822,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}Well, we'll be sure you don't get a pass next year.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2823,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ha, {angry1}like any convention is worth its salt distilled from the sweat of a thousand gamer dorks without me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2824,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{annoyed1}...I wouldn't even go anyway...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2825,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}[Dismissive, almost to himself] ******* chuwero.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2826,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "All this card playing has me a bit parched.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2827,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}I could use a stiff drink.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2828,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "What's your poison, {angry1}nerdmonger?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2829,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}A gin fizz, depending on the occasion.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2830,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}Ha! You're a girl, you pledged to a sorority in college and you learned to make that drink der.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2831,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}Now, the big beefer, the morning pukies, the dirty sweat-sock:{happy1} those are the drinks of cham-pe-yins.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2832,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}How about you, Heavy Weapons Guy?  I'm going to go out on a limb and say you're a vodka guy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2833,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}Peach bellini.  {upset1}But bubbles can give me headache.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2834,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So, Tycho, I hear you fancy yourself a bit of an internet celebrity.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2835,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I am reminded of time Engineer kill my entire team.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2836,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{dejected1}Damn Heavy, that's um...  heavy.  I'm sorry to hear that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2837,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I search entire base for him.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2838,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}He tries to kill me with turret and mini-turret, {intimidating1}but I crush his toys like they are made of paper.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2839,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{annoyed1}Sounds like some crappy toys if you ask me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2840,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}Then, I find him. Hiding by teleporter.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2841,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I take his gun away from him.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2842,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}He tries to hit me with wrench! [Laughs]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2843,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}So I take wrench away from him.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2844,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}I take his wrench and shove it down his throat, all the way down to the handle.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2845,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{worried1}Christ!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2846,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}[Laughing] Then I rip off all his fingers, one by one!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2847,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Let's see you build toys NOW!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2848,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{ecstatic1}[Laughing hard] THERE IS BLOOD EVERYWHERE!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2849,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[LAUGHING HARDER] AND HE IS CRYING!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2850,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[LAUGHING HARDER] I THINK HE CRIES OUT FOR MOTHER..BUT..BUT [LAUGHING TOO HARD TO GET IT OUT] BUT WRENCH IS STUCK IN THROAT!  And it sounds like [does horrible gurgling impression]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2851,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Is this not funniest thing?!?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2852,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "That is some bleeped up bleep, man!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2853,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{furious1}These cards make me want to rip off man's arms!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2854,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I'm just gonna put this out there: {sarcastic1}Strong Bad.  Just grab an arm, and start pullin'.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2855,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}[responding to threat to tear his arms off] Good luck trying to separate me from these guns.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2856,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Alright {angry1}big pretend killer man -- {excited1}tell me the most awesome story you have with plenty of super cool senseless violence!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2857,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}When I was boy, I was at camp, being {stumped1}trained in many ways of combat.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2858,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Assassination camp for kids! This is going to be good!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2859,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}There was sparrow sitting on fence.  Snow falls quietly around me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2860,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Without notice, {shocked1}another boy jumps from behind tree and kills sparrow with throwing knife.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2861,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}[Remembering] The boy runs away.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2862,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}And then...?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2863,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{upset1}[Transported] I pick up sparrow and hear his last breath before{sad1} digging him tiny grave.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2864,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devastated1}[Sniffle, Tycho is crying]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2865,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sad1}[responding to a horrific story he just heard] That's not even a little bit funny, man.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2866,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{upset1}No, {angry1}[beat]it's not.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2867,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "How'd you guys hear about the Inventory?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2868,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sam heard about it when we were on a case out west.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2869,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}And I'll loiter just about anywhere that will pour me a drink with no questions asked.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2870,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}My engineering friend brought me one night.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2871,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{angry1}The only good thing I got out of those Telltale's was a recommendation for a decent hang out.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2872,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}Whoopsy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2873,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Fed up] Ugh, fine time to just--",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2874,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{shocked1}[Realizing, small] Oh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2875,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{annoyed1}[wants his candy bar, excited]Hand it over.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2876,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stunned1}[Ugh, fine to just finish the second half of this chewy granola bar, guns pulled on him halfway through] -- FINISH THE SECOND HALF OF THIS {frustrated1}CHEWY GRANOLA BAR GUARANTEED TO {pissed1}CHEER ME UP AFTER LOSING A KING'S RANSOM.  JESUS CRUNCHY CHRIST!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2877,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "How about me? {mocking1}I've got favorite enemies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2878,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Hahaha, you!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2879,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{ecstatic1}Haha, that is good one!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2880,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{annoyed1}Hahaha, {angry1}you're a moron!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2881,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{pissed1}I'll chainsaw the face of a Locust all day long.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2882,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{psycho1}And there's always been something satisfying about stomping a Koopa Troopa.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2883,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{Angry1}Does Koopa Troopa disguise himself as best friend and murder you while you sleep?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2884,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Dissastisfied] Hmm.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2885,
+      "kaynak_dosya": "strongbad_tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Well, no.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2886,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}This reminds me of the time Flint Paper beat the snot out of that poker instructor Artie Flopshark.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2887,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}He was a total scammer.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2888,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "See, {suspicious1}Artie was squeezing our friend Jimmy Two Teeth for money after teaching him to play some game that didn't really exist.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2889,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{excited1}Ooh, that's a good idea. [Writing it down mentally.] Teeeach...fake thing.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2890,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "What was the game called?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2891,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Omaha? {suspicious1}Maybe Topeka.  Some place horrible.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2892,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Omaha's a real thing, Max.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2893,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Well don't tell that to Artie Flopshark.  {happy1}Flint socked him until he promised he'd never play or teach it ever again.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2894,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Did I tell you about the time Flint caught Artie Flopshark, the poker instructor, taking money from all the tenants in the building next door to our office?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2895,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No, {happy1}but this Floppyshark sounds like my type of dude.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2896,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Flint saw Artie going door to door, {stern1}telling some stupid story about having to run really far or a bunch of people were going to die.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2897,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{shocked1}And people were just handing him stacks of cash!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2898,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "That actually sounds like a charity thing.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2899,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{suspicious1}Then why,  praytell, throughout his entire vicious pummeling, did Artie insist he needed \"10k.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2900,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}He didn't need 10k. He was RUNNING 10 k-lometers. {pissed1}FOR CHARITY.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "parca_no": 21,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 2001,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}OK!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2002,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}[Disgusted] Ugh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2003,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{upset1}[Disgusted] Oh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2004,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}[Disgusted] What is this?!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2005,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{upset1}[Disgusted] Very bad!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2006,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{upset1}[Disgusted] Ah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2007,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Do svidaniya!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2008,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Oh, you no longer fight for team!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2009,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pleased1}It is ok, baby.  You did not win but you were best at crying. {ecstatic1}Crawl back to cradle and cry some more.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2010,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pleased1}If it matters, I never thought you could win.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2011,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "You lose.  {intimidating1}Do you force yourself into shamed isolation now?  Maybe live  in woods?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2012,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{ecstatic1}HAHAHA, TINY MAN THINKS HE CAN WIN!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2013,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Oh. {intimidating1}You still want to play?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2014,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[Sarcastic]  {sarcastic1}Ooh {aloof1}a spine tingling check!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2015,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "I would check those cards too. {Confused1}Am I in your head??",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2016,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{suspicious1}I'll tell you someone you don't want to give a BAD check to... Flint Paper.  {aloof1}Fiscal disturbances make that man do horrible things.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2017,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Ooh, reminds me of the time I played checkers with Superball in the Oval Office with a board made of {suspicious1}suspiciously human-looking bone.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2018,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}You're just gonna fold?  But now I can't guilt you into over-betting bad cards by putting on my cute rabbit face.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2019,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{aloof1}You should know that I've been using my latent psychic abilities to see everyone's cards this entire time {default1}and I agree with your decision.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2020,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "It's not the cards' fault, you know.  {worried1}Now they've got nobody to love them and will fall in with all the other discards of society; {default1}wallowing around in a lawless life of deviance! [Happy sigh]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2021,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sad1}But think of all the adventures we could've had!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2022,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish1}[lewd] I wonder if his seat is still warm...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2023,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Don't forget to write! {sarcastic1}Preferably on the pelt of a protected animal!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2024,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sad1}I hate goodbyes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2025,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Aww... remember when this was a full table,{sarcastic1} full of possibilities, packed to the brim with potential friendships and felonies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2026,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stern1}[Does not approve] Hey!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2027,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}[Delighted] Frustration!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2028,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stern1}[not happy] What?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2029,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stern1}Lame!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2030,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stern1}[Displeased] Hmmph.  {worried1}[Looking around] Did that sound like I care?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2031,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Wahoo!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2032,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Yow!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2033,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Alllllright!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2034,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish1}Sweet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2035,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Hip hip!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2036,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Congratulations!  That was the hairiest game of hearts I've ever played!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2037,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{worried1}[Wakes up from a stupor] Waa! What happened? {sad1}I astral projected into the mind of a stampeding wildebeast for forty five minutes or so.  {confused1}What did I miss?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2038,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Let's be friends and go spend your winnings in morally questionable ways!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2039,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{aloof1}You should know that most of my chips were purchased with blighted gold bouillion.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2040,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}You won!  {sad1}I was going to buy clothes with my winning,{sarcastic1} but only so I could experience the thrill of flashing passerby.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2041,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Are those good ones?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2042,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}I'm supposed to tell you that is a great hand {happy1}but all I want to do is this:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2043,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Hehe, you crack me up tiny bunny.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2044,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Exquisite.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2045,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Hey,uh quick question, what do those numbers on the cards mean?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2046,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{HAPPY1}Oooh YAHTZEE!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2047,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish1}When I see that many chips in one place I want to coat my slick fur in cooking grease and roll around in them!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2048,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Guys, {sarcastic1}how about we just stop playing the hand and use all that money in the middle to buy a wax sculpture of Aretha Franklin? {devilish1}I call dibs on the legs!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2049,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Diabolical!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2050,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish0}[Devious] Excellent!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2051,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish1}Take it off, baby!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2052,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sad1}I hate prudence!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2053,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{worried1}What if each of those chips represented a human SOUL?  It would be [relishing] {happy1}horrible.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2054,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Ooooh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2055,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{aloof1}Ehh...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2056,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish1}Money!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2057,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Oooh, that's exactly what I'd do.  {sarcastic1}Of course, I've been known to shoot at strange noises in the night with my eyes closed.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2058,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Ok...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2059,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Hmm...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2060,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Interesting...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2061,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{incredulous1}Heh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2062,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}Hey, that's a good move!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2063,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "That's a shapely play; {excited1}lets call it a Strong Bad.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2064,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic - surprised] Whoa!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2065,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic - surprised] Look at that!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2066,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic - surprised] Wow!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2067,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic - surprised] Jeeze St. Jeezum!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2068,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{annoyed1}[response to big bet] That's a lot of cheese!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2069,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{Excited1}[response to big bet] Betting big like the Strong Bad, I see!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2070,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[response to big bet] Eh, I've seen bigger bets than that on a small... {annoyed1}bet... thing.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2071,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited0}Re-re-raise! {angry0}Vicious!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2072,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{annoyed1}Wow, that's a thing a jerk would do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2073,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player eliminated] Later, hoser.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2074,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player eliminated] Ouch man, I'd feel like a real ouch man if I was knocked out already.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2075,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player eliminated] Take it easy man, it's only a game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2076,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player eliminated] [Pointing] {excited1}Oh look, a loser! In the wild!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2077,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player eliminated] {happy1}I took your mwoney, and its not fwunny.  I mean, it is actually really fwunny.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2078,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{annoyed1}[generic disgusted] Lame!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2079,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[generic disgusted] The pits!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2080,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[generic disgusted]ARRRRG!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2081,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[generic disgusted]WHAT?!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2082,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[generic disgusted] Coooome ON.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2083,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic excited] Yes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2084,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic excited] Ooh! [Catching himself] I mean...{annoyed1}cool, whatever.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2085,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}[generic excited] All right!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2086,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited1}[generic excited] Heck yeah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2087,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}[generic excited] [Does guitar riff] Squiddelydoooooo!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2088,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}[generic excited] Pow!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2089,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player wins tournament] {annoyed1}You know I let you win right?{default1}  I like to see how the other half lives sometimes.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2090,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{annoyed1}[player wins tournament] Whatever, that was just the money from my gambling sock. {Default1} I still got gambling mittens, leotards, and wonderwears.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2091,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player wins tournament]{angry1} Walk away Strong Bad... walk away.  DON'T. LOSE. IT.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2092,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[player wins tournament] ARRRRRRRRG! {sad1}I WAS SO CLOSE! {angry1}NOOOOO!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2093,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[player wins tournament] You know that game was rigged right?  {annoyed1}By your mom... she paid me to do it. {default1} She pays all your friends too.  And the woman you call grandma...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2094,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{Angry1}[player wins tournament] What?! We're really going to let Talky Mc Talktake win the whole deal?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2095,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{annoyed1}[big opponent hand] I guess that's a good hand, like a baby hand.  {angry1}You have baby hands.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2096,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{ecstatic1}Hahaha, BABY HAND!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2097,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[big opponent hand] Anybody can get lucky, {default1}but it takes skill to get lucky like Strong Bad.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2098,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[big opponent hand]Nice hand, gigantic cheater.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2099,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[big opponent hand]That's not as good as the time I had a straight, a flush, and a full house in the same hand.  {default1}A FLUSH HOUSE!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2100,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[big opponent hand] {annoyed1}So you got a couple lucky cards. {default1}You know you're gonna get hit by a truck on the way home, right?  Its the inverse property of luck have.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

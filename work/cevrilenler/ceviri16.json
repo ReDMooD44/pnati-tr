@@ -1,0 +1,808 @@
+{
+  "parca_no": 16,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1501,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{enthused}Perhaps our newcomer would like to set the stakes for tonight's game?",
+      "cevirisi": "{enthused}Belki aramıza yeni katılan konuğumuz bu gecenin bahsini belirlemek ister?",
+      "bos_mu": false
+    },
+    {
+      "no": 1502,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Oh, just because you're the manager, you get to make the rules?",
+      "cevirisi": "Ooo, sırf müdürsün diye kuralları sen mi koyuyorsun yani?",
+      "bos_mu": false
+    },
+    {
+      "no": 1503,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}That will be ten thousand. {sarcastic}I hope each of you brought your billfolds.",
+      "cevirisi": "{happy}Giriş on bin dolar olacak. {sarcastic}Umarım hepiniz cüzdanlarınızı getirmişsinizdir.",
+      "bos_mu": false
+    },
+    {
+      "no": 1504,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}I just see to it that everybody has a good time.",
+      "cevirisi": "{cocky}Ben yalnızca herkesin hoşça vakit geçirmesini sağlıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1505,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}Tonight's stakes will be ten thousand dollars.",
+      "cevirisi": "{happy}Bu gecenin bahsi on bin dolar olacak.",
+      "bos_mu": false
+    },
+    {
+      "no": 1506,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Manager? Ha, no, I am not under the employ of The Inventory.",
+      "cevirisi": "{sarcastic}Müdür mü? Ha, hayır, The Inventory'nin çalışanı değilim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1507,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}Tonight's buy in {sarcastic}is ten thousand dollars.",
+      "cevirisi": "{happy}Bu gecenin giriş ücreti {sarcastic}on bin dolar.",
+      "bos_mu": false
+    },
+    {
+      "no": 1508,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{enthused}The game will be No Limit Texas Hold 'Em.",
+      "cevirisi": "{enthused}Oyunumuz Limitsiz Texas Hold 'Em olacak.",
+      "bos_mu": false
+    },
+    {
+      "no": 1509,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}I will periodically raise the blinds.",
+      "cevirisi": "{happy}Kör bahisleri belirli aralıklarla artıracağım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1510,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}May the best player win!",
+      "cevirisi": "{cocky}En iyi oyuncu kazansın!",
+      "bos_mu": false
+    },
+    {
+      "no": 1511,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{upset1}I am sorry.  I do not have this money.",
+      "cevirisi": "{upset1}Üzgünüm. Bende bu kadar para yok.",
+      "bos_mu": false
+    },
+    {
+      "no": 1512,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I did.  But Sasha has been very good lately.  {pleased1}And I wanted to get her gifts.",
+      "cevirisi": "Vardı. Ama Sasha son zamanlarda çok uslu durdu. {pleased1}Ben de ona hediyeler almak istedim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1513,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sad1}The money is gone.  {upset1}I have no choice...",
+      "cevirisi": "{sad1}Para bitti. {upset1}Başka çarem yok...",
+      "bos_mu": false
+    },
+    {
+      "no": 1514,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "You gotta play!",
+      "cevirisi": "Oynamak zorundasın!",
+      "bos_mu": false
+    },
+    {
+      "no": 1515,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I have no choice {pleased1}but to buy in with Sasha, {intimidating1}so I can keep honor.",
+      "cevirisi": "Başka çarem yok, {pleased1}onurumu korumak için {intimidating1}Sasha'yı ortaya koyup gireceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1516,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I hope this is alright.",
+      "cevirisi": "Umarım sorun olmaz.",
+      "bos_mu": false
+    },
+    {
+      "no": 1517,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Ha, I see no problem with it!",
+      "cevirisi": "{sarcastic}Ha, benim açımdan hiçbir sakıncası yok!",
+      "bos_mu": false
+    },
+    {
+      "no": 1518,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "[doesnt have 10 thousand dollars to buy into the tourney] Oh... {annoyed1}uh... I couldn't fit my briefcase full of cash in these pants, on account of {Default1}my ample hind-bosom.",
+      "cevirisi": "[doesnt have 10 thousand dollars to buy into the tourney] Şey... {annoyed1}ıı... Nakit dolu evrak çantamı bu pantolona sığdıramadım, {Default1}ihtişamlı arka hatlarım yüzünden.",
+      "bos_mu": false
+    },
+    {
+      "no": 1519,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}[is putting glasses down as his buy in] But I do have these cool-cool-fady-shady Dangeresque glasses.  {default1}They're worth like five ten thousand dollars.",
+      "cevirisi": "{happy1}[is putting glasses down as his buy in] Ama yanımda acayip havalı, gölgeli mölgeli şu Dangeresque gözlükleri var. {default1}Rahat bi beş on bin dolar eder.",
+      "bos_mu": false
+    },
+    {
+      "no": 1520,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "[confirming everyone is cool with his glasses as buy in] {annoyed1}So {default1}we're good, right?  You guys bought that?",
+      "cevirisi": "[confirming everyone is cool with his glasses as buy in] {annoyed1}Yani {default1}anlaştık, değil mi? Yuttunuz değil mi bunu?",
+      "bos_mu": false
+    },
+    {
+      "no": 1521,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{suspicious}If nobody else has a problem with it, {sarcastic}Strong Bad will be buying in with collateral.",
+      "cevirisi": "{suspicious}Başka kimsenin bir itirazı yoksa, {sarcastic}Strong Bad teminatla oyuna dahil olacak.",
+      "bos_mu": false
+    },
+    {
+      "no": 1522,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Chump change, I say. {angry1}Chump change!",
+      "cevirisi": "Çerez parası diyorum. {angry1}Çerez parası!",
+      "bos_mu": false
+    },
+    {
+      "no": 1523,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Here ya go!",
+      "cevirisi": "Al bakalım!",
+      "bos_mu": false
+    },
+    {
+      "no": 1524,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I have this.",
+      "cevirisi": "Bende bu var.",
+      "bos_mu": false
+    },
+    {
+      "no": 1525,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}It's...it's...beautiful.",
+      "cevirisi": "{happy1}Bu... bu... muhteşem.",
+      "bos_mu": false
+    },
+    {
+      "no": 1526,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic1}Would you settle for a travel pack of tissues and a half-eaten jar of maraschino cherries?",
+      "cevirisi": "{sarcastic1}Bir cep mendiliyle yarısı yenmiş bir kavanoz kokteyl kirazına razı olur musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 1527,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}Hmm. I do relish a good cherry.  {concerned}But I'm afraid there may be an issue of parity.",
+      "cevirisi": "{cocky}Hmm. İyi bir kiraza bayılırım doğrusu. {concerned}Ancak korkarım portföy açısından biraz yetersiz kalıyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 1528,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{confused1}I don't have any pears, either.",
+      "cevirisi": "{confused1}Bende portakal da yok ki.",
+      "bos_mu": false
+    },
+    {
+      "no": 1529,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}Oh, I've also got thirty eight to forty K in uncut diamonds.  But how about my gun and badge?",
+      "cevirisi": "{happy1}Ha, yanımda otuz sekiz ila kırk bin dolarlık işlenmemiş elmas da var. Ama tabancamla rozetime ne dersin?",
+      "bos_mu": false
+    },
+    {
+      "no": 1530,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic1}You know you can't put a price on a license to maim!",
+      "cevirisi": "{sarcastic1}Bilirsin, sakatlama ruhsatına paha biçilmez!",
+      "bos_mu": false
+    },
+    {
+      "no": 1531,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Very well.",
+      "cevirisi": "Pekâlâ.",
+      "bos_mu": false
+    },
+    {
+      "no": 1532,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}The player to eliminate Max from the game will receive a pistol {cocky}and a freelance police badge.",
+      "cevirisi": "{sarcastic}Max'i oyundan eleyen oyuncu bir tabanca {cocky}ve serbest polis rozeti kazanacaktır.",
+      "bos_mu": false
+    },
+    {
+      "no": 1533,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Remember kids, crime is an invitation to the crypt!",
+      "cevirisi": "Unutmayın çocuklar, suç işlemek mezara davetiye çıkarmaktır!",
+      "bos_mu": false
+    },
+    {
+      "no": 1534,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Congratulations, you are truly a world class cardsman with an icy cold stare!",
+      "cevirisi": "Tebrik ederim, buz gibi bakışlara sahip, gerçekten dünya çapında bir kart oyuncususunuz!",
+      "bos_mu": false
+    },
+    {
+      "no": 1535,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "You have managed to best each of your opponents.  This is--",
+      "cevirisi": "Tüm rakiplerinizi alt etmeyi başardınız. Bu gerç—",
+      "bos_mu": false
+    },
+    {
+      "no": 1536,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Oh no.",
+      "cevirisi": "Olamaz.",
+      "bos_mu": false
+    },
+    {
+      "no": 1537,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Back, stand back!",
+      "cevirisi": "Geri çekilin, geri çekilin!",
+      "bos_mu": false
+    },
+    {
+      "no": 1538,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Excuse me!",
+      "cevirisi": "Müsaade edin!",
+      "bos_mu": false
+    },
+    {
+      "no": 1539,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "It appears there has been a murrrder!",
+      "cevirisi": "Görünüşe göre bir cinaaayet işlenmiş!",
+      "bos_mu": false
+    },
+    {
+      "no": 1540,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Just goes to show that ANYTHING can happen... at the INVENTORY!",
+      "cevirisi": "Bu da gösteriyor ki HER ŞEY olabilir... THE INVENTORY'DE!",
+      "bos_mu": false
+    },
+    {
+      "no": 1541,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Uh, you know there's an actual dead guy here?",
+      "cevirisi": "Şey, burada gerçekten ölü bir adam olduğunun farkındasın, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 1542,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{surprised}Oh, {happy}hello there!  {sarcastic}Another enthusiast, I presume?",
+      "cevirisi": "{surprised}Aa, {happy}merhaba! {sarcastic}Bir başka meraklı daha, öyle tahmin ediyorum?",
+      "bos_mu": false
+    },
+    {
+      "no": 1543,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}How good it is to see a fresh face {happy}here at The Inventory!",
+      "cevirisi": "{cocky}Burada, The Inventory'de yeni bir yüz görmek {happy}ne kadar güzel!",
+      "bos_mu": false
+    },
+    {
+      "no": 1544,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I imagine you're here for the card game with the fellows downstairs?",
+      "cevirisi": "Sanırım aşağıda beylerle yapılacak kart oyunu için geldiniz?",
+      "bos_mu": false
+    },
+    {
+      "no": 1545,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Let me lead you down there.",
+      "cevirisi": "{sarcastic}İzin verin size aşağıya kadar eşlik edeyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1546,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A first timer, hmm? {cocky}I'm a bit more familiar with the...benefactions of the club.",
+      "cevirisi": "İlk gelişiniz mi, hmm? {cocky}Ben kulübün... nimetlerine biraz daha aşinayım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1547,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}That key in your pocket is a real egg in one's beer, friend!",
+      "cevirisi": "{sarcastic}Cebinizdeki o anahtar bulunmaz bir nimet, dostum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1548,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}The club was founded in 1919 in response to an early draft of the 18th Amendment.",
+      "cevirisi": "{happy}Kulüp, 1919 yılında 18. Anayasa Değişikliği'nin ilk taslağına tepki olarak kuruldu.",
+      "bos_mu": false
+    },
+    {
+      "no": 1549,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Through...{concerned}back channels, it was learned that this {stern}vile piece of legislation would not only outlaw libations, but games and amusements that could also \"threaten the world-renowned determination and productivity of the American work-force.\"  Ha! Can you IMAGINE? Games OUTLAWED?",
+      "cevirisi": "Bazı... {concerned}gizli kanallar aracılığıyla, bu {stern}alçak yasa tasarısının yalnızca içkileri değil, aynı zamanda \"Amerikan iş gücünün dünyaca ünlü azmini ve üretkenliğini tehdit edebilecek\" oyun ve eğlenceleri de yasaklayacağı öğrenildi. Ha! HAYAL EDEBİLİYOR MUSUNUZ? Oyunların YASAKLANMASI?",
+      "bos_mu": false
+    },
+    {
+      "no": 1550,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Nevertheless, this club has been here in secret ever since, just in case {stern}those \"in charge,\" get another bee in their bonnet.",
+      "cevirisi": "{sarcastic}Yine de bu kulüp o günden beri burada gizlice varlığını sürdürüyor; ne olur ne olmaz, {stern}\"yetkililerin\" aklına yine böyle bir kurt düşerse diye.",
+      "bos_mu": false
+    },
+    {
+      "no": 1551,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}So, welcome, {sarcastic}and enjoy yourself.",
+      "cevirisi": "{happy}O halde hoş geldiniz, {sarcastic}keyfinize bakın.",
+      "bos_mu": false
+    },
+    {
+      "no": 1552,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Ah, your table!",
+      "cevirisi": "Ah, işte masanız!",
+      "bos_mu": false
+    },
+    {
+      "no": 1553,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Here is your game.",
+      "cevirisi": "{sarcastic}İşte oyununuz.",
+      "bos_mu": false
+    },
+    {
+      "no": 1554,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I've got five on it.  And by five {frustrated1}I mean a modest sum.",
+      "cevirisi": "Benden beşlik çalışır. Beşlik derken {frustrated1}mütevazı bir meblağı kastediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1555,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{worried1}The die has been cast.",
+      "cevirisi": "{worried1}Zarlar atıldı.",
+      "bos_mu": false
+    },
+    {
+      "no": 1556,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{concerned} Not to be confused with Bahamian Stud or Albequrque High-Low.",
+      "cevirisi": "{concerned} Bahama Stud veya Albuquerque High-Low ile karıştırılmamalıdır.",
+      "bos_mu": false
+    },
+    {
+      "no": 1557,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I fold.",
+      "cevirisi": "Çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1558,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Fold.",
+      "cevirisi": "Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1559,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna fold.",
+      "cevirisi": "Pas geçeceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1560,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm out.",
+      "cevirisi": "Ben yokum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1561,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No.",
+      "cevirisi": "Hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 1562,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Thoughtful] I... fold.",
+      "cevirisi": "[Thoughtful] Ben... pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1563,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "These are fold.",
+      "cevirisi": "Bunlar pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1564,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am out.",
+      "cevirisi": "Çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1565,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am folding.",
+      "cevirisi": "Pas diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1566,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Nope!",
+      "cevirisi": "Yok!",
+      "bos_mu": false
+    },
+    {
+      "no": 1567,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I don't think so.",
+      "cevirisi": "{sarcastic1}Hiç sanmıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1568,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ok,{aloof1} I fold.",
+      "cevirisi": "{happy1}Tamam,{aloof1} çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1569,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Yeah, fold.",
+      "cevirisi": "{aloof1}He ya, pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1570,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I'm folding!",
+      "cevirisi": "{happy1}Çekiliyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1571,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Check.",
+      "cevirisi": "Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1572,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I check.",
+      "cevirisi": "Kontrol ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1573,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok, I check.",
+      "cevirisi": "Tamam, kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1574,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "All right, I check.",
+      "cevirisi": "Pekâlâ, kontrol ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1575,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, check.",
+      "cevirisi": "Evet, kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1576,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I check this.",
+      "cevirisi": "Buna kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1577,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "These are check.",
+      "cevirisi": "Bunlar kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1578,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am not betting. But I do not quit.",
+      "cevirisi": "Bahis koymuyorum. Ama çekilmiyorum da.",
+      "bos_mu": false
+    },
+    {
+      "no": 1579,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}All right, {happy1}I check.",
+      "cevirisi": "{confused1}Tamam, {happy1}kontrol ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1580,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna check.",
+      "cevirisi": "Kontrol diyeceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1581,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}I'll check that.",
+      "cevirisi": "{aloof1}Ona kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1582,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Checking.",
+      "cevirisi": "Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1583,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}Oooh, check.",
+      "cevirisi": "{worried1}Oooh, kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1584,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Call.",
+      "cevirisi": "Gör.",
+      "bos_mu": false
+    },
+    {
+      "no": 1585,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I call.",
+      "cevirisi": "Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1586,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am call.",
+      "cevirisi": "Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1587,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok.  I call.",
+      "cevirisi": "Tamam. Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1588,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I will call.",
+      "cevirisi": "Göreceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1589,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, call.",
+      "cevirisi": "Evet, gör.",
+      "bos_mu": false
+    },
+    {
+      "no": 1590,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna call.",
+      "cevirisi": "Göreceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1591,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ok, I call.",
+      "cevirisi": "{happy1}Tamam, görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1592,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll call.",
+      "cevirisi": "Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1593,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll call that.",
+      "cevirisi": "Bunu görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1594,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I bet.",
+      "cevirisi": "Bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1595,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am betting.",
+      "cevirisi": "Bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1596,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ohhh, I bet.",
+      "cevirisi": "Ohhh, bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1597,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am bet!",
+      "cevirisi": "Bahis!",
+      "bos_mu": false
+    },
+    {
+      "no": 1598,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, I bet.",
+      "cevirisi": "Evet, bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1599,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I bet!",
+      "cevirisi": "Bahis koyuyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1600,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm betting.",
+      "cevirisi": "Bahis koyuyorum.",
+      "bos_mu": false
+    }
+  ]
+}

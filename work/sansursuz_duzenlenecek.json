@@ -1,0 +1,461 @@
+{
+  "toplam_satir": 76,
+  "veri": [
+    {
+      "parca_no": 1,
+      "no": 9,
+      "orijinal": "Straight*",
+      "mevcut_cevirisi": "Kent*"
+    },
+    {
+      "parca_no": 1,
+      "no": 12,
+      "orijinal": "*Note: In a straight, an Ace can be high, or low (eg: Ace, 2, 3, 4, 5, or 10, J, Q, K, Ace)",
+      "mevcut_cevirisi": "*Not: Kent elinde As hem en yüksek hem de en düşük kart olarak kullanılabilir (ör: As, 2, 3, 4, 5 veya 10, J, Q, K, As)"
+    },
+    {
+      "parca_no": 1,
+      "no": 79,
+      "orijinal": "shootin' the ****",
+      "mevcut_cevirisi": "bok püsür muhabbeti"
+    },
+    {
+      "parca_no": 3,
+      "no": 218,
+      "orijinal": "Straight*",
+      "mevcut_cevirisi": "Kent*"
+    },
+    {
+      "parca_no": 3,
+      "no": 220,
+      "orijinal": "*Note: In a straight, an Ace can be high or low (eg: Ace, 2, 3, 4, 5, or 10, J, Q, K, Ace)",
+      "mevcut_cevirisi": "*Not: Kent elinde As hem en yüksek hem de en düşük kart olarak kullanılabilir (ör: As, 2, 3, 4, 5 veya 10, J, Q, K, As)"
+    },
+    {
+      "parca_no": 5,
+      "no": 460,
+      "orijinal": "You want to get up there, and just sway in the ****ing wind.",
+      "mevcut_cevirisi": "Oraya tırmanıp siktiğimin rüzgarında salınmak istiyorsun."
+    },
+    {
+      "parca_no": 6,
+      "no": 539,
+      "orijinal": "I got a regimen, yo.  {psycho1}I keep them ****s MOIST.",
+      "mevcut_cevirisi": "Bakım rutinim var moruk.  {psycho1}O bokları NEMLİ tutuyorum."
+    },
+    {
+      "parca_no": 6,
+      "no": 541,
+      "orijinal": "In an extreme circumstance maybe; {sarcastic1}or if someone is being a huge ***hole.",
+      "mevcut_cevirisi": "Çok ekstrem bir durumda belki; {sarcastic1}ya da biri tam bir göt lalesi gibi davranıyorsa."
+    },
+    {
+      "parca_no": 6,
+      "no": 545,
+      "orijinal": "{dejected1}****.",
+      "mevcut_cevirisi": "{dejected1}Siktir."
+    },
+    {
+      "parca_no": 6,
+      "no": 562,
+      "orijinal": "So order a \"sandvich,\" man. {sarcastic1}Your stomach sounds like a sarlacc or some ****.",
+      "mevcut_cevirisi": "E bir \"sandvich\" söyle o zaman dostum. {sarcastic1}Miden sarlacc gibi ya da ne boksa öyle gurulduyor."
+    },
+    {
+      "parca_no": 8,
+      "no": 750,
+      "orijinal": "{frustrated1}[Dismissive, almost to himself] ******* chuwero.",
+      "mevcut_cevirisi": "{frustrated1}[Dismissive, almost to himself] Siktiğimin chuwero'su."
+    },
+    {
+      "parca_no": 9,
+      "no": 826,
+      "orijinal": "{sarcastic1}In Strong Badia? Somewhere between an old tire and a pile of dog****?",
+      "mevcut_cevirisi": "{sarcastic1}Strong Badia'da mı? Eski bir araba lastiğiyle bir yığın köpek bokunun arasında bir yerde falan mı?"
+    },
+    {
+      "parca_no": 14,
+      "no": 1328,
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "mevcut_cevirisi": "{frustrated1}Pekâlâ, bu bahis taşşak geçmiyor. {mocking1}Taşşak geçmeyi reddediyor. {happy1}Taşşak geçmek doğasında yok bir kere."
+    },
+    {
+      "parca_no": 14,
+      "no": 1331,
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "mevcut_cevirisi": "Bu kartlar amına koyuyor. {frustrated1}Ben de ona göre bahis koyacağım."
+    },
+    {
+      "parca_no": 14,
+      "no": 1355,
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "mevcut_cevirisi": "[Big raise] Artırıyorum. {mocking1}O bir ay değil, orospu çocukları."
+    },
+    {
+      "parca_no": 20,
+      "no": 1906,
+      "orijinal": "{mocking1}**** son, I got that.",
+      "mevcut_cevirisi": "{mocking1}Siktir koçum, bende o iş."
+    },
+    {
+      "parca_no": 20,
+      "no": 1908,
+      "orijinal": "{frustrated1}**** me running! I'll call.",
+      "mevcut_cevirisi": "{frustrated1}Sikeyim böyle işi! Görüyorum."
+    },
+    {
+      "parca_no": 20,
+      "no": 1914,
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "mevcut_cevirisi": "{frustrated1}Pekâlâ, bu bahis taşşak geçmiyor. {mocking1}Taşşak geçmeyi reddediyor. {happy1}Taşşak geçmek doğasında yok bir kere."
+    },
+    {
+      "parca_no": 20,
+      "no": 1917,
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "mevcut_cevirisi": "Bu kartlar amına koyuyor.  {frustrated1}Ben de ona göre bahis yapacağım."
+    },
+    {
+      "parca_no": 20,
+      "no": 1939,
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "mevcut_cevirisi": "[Big raise] Artırıyorum.  {mocking1}O bir ay değil, orospu çocukları."
+    },
+    {
+      "parca_no": 22,
+      "no": 2103,
+      "orijinal": "{psycho1}The gauntlet hath been thrown the **** DOWN.",
+      "mevcut_cevirisi": "{psycho1}Meydan okuma eldiveni resmen amına koyayım yere çalınmıştır."
+    },
+    {
+      "parca_no": 22,
+      "no": 2114,
+      "orijinal": "{pissed1}Aw, ****.",
+      "mevcut_cevirisi": "{pissed1}Ah, siktir."
+    },
+    {
+      "parca_no": 22,
+      "no": 2118,
+      "orijinal": "{sarcastic1}****!",
+      "mevcut_cevirisi": "{sarcastic1}Siktir!"
+    },
+    {
+      "parca_no": 22,
+      "no": 2138,
+      "orijinal": "{default0}You should know that my first response to an inveterate raiser {frustrated0}is to shove chips down his or her throat until they {pissed1}**** like a slot machine.",
+      "mevcut_cevirisi": "{default0}Kronik artırıcılara ilk tepkimin, {frustrated0}boğazlarından aşağı fiş tıkıp {pissed1}slot makinesi gibi sıçana kadar beklemek olduğunu bilmelisin."
+    },
+    {
+      "parca_no": 22,
+      "no": 2139,
+      "orijinal": "I guess you don't **** around.",
+      "mevcut_cevirisi": "Anlaşılan hiç taşşak geçmiyorsun."
+    },
+    {
+      "parca_no": 22,
+      "no": 2144,
+      "orijinal": "{stunned1}**** hot!",
+      "mevcut_cevirisi": "{stunned1}Amına koyayım ateş gibi!"
+    },
+    {
+      "parca_no": 23,
+      "no": 2262,
+      "orijinal": "{annoyed1}[raising big]*Yawn* Raise. I guess.",
+      "mevcut_cevirisi": "{annoyed1}[raising big]*Esneme* Artırıyorum. Herhalde."
+    },
+    {
+      "parca_no": 24,
+      "no": 2320,
+      "orijinal": "{shocked1}*Gasp* This is true?",
+      "mevcut_cevirisi": "{shocked1}*Nefes kesilir* Bu doğru mu?"
+    },
+    {
+      "parca_no": 24,
+      "no": 2384,
+      "orijinal": "{frustrated1}The **** you will.",
+      "mevcut_cevirisi": "{frustrated1}Bok alırsın."
+    },
+    {
+      "parca_no": 26,
+      "no": 2518,
+      "orijinal": "{mocking1}**** son, I got that.",
+      "mevcut_cevirisi": "{mocking1}Siktir koçum, o iş bende."
+    },
+    {
+      "parca_no": 26,
+      "no": 2520,
+      "orijinal": "{frustrated1}**** me running! I'll call.",
+      "mevcut_cevirisi": "{frustrated1}Sikeyim böyle işi! Görüyorum."
+    },
+    {
+      "parca_no": 26,
+      "no": 2525,
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "mevcut_cevirisi": "{frustrated1}Pekâlâ, bu bahis taşşak geçmiyor. {mocking1}Taşşak geçmeyi reddediyor. {happy1}Taşşak geçmek doğasında yok bir kere."
+    },
+    {
+      "parca_no": 26,
+      "no": 2528,
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "mevcut_cevirisi": "Bu kartlar amına koyuyor. {frustrated1}Bahsimi de ona göre koyacağım."
+    },
+    {
+      "parca_no": 26,
+      "no": 2547,
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "mevcut_cevirisi": "[Big raise] Artırıyorum. {mocking1}O bir ay değil, orospu çocukları."
+    },
+    {
+      "parca_no": 28,
+      "no": 2778,
+      "orijinal": "{sarcastic1}In Strong Badia? Somewhere between an old tire and a pile of dog****?",
+      "mevcut_cevirisi": "{sarcastic1}Strong Badia'da mı? Eski bir lastikle bir yığın köpek boku arasında bir yerde mi?"
+    },
+    {
+      "parca_no": 29,
+      "no": 2825,
+      "orijinal": "{frustrated1}[Dismissive, almost to himself] ******* chuwero.",
+      "mevcut_cevirisi": "{frustrated1}[Dismissive, almost to himself] Siktiğimin chuwero'su."
+    },
+    {
+      "parca_no": 31,
+      "no": 3012,
+      "orijinal": "I'm not sure what I did deserve these cards. ...{dejected1}Perhaps calling that lady a mega**** yesterday has had some karmic impact.",
+      "mevcut_cevirisi": "Bu kartları hak etmek için ne yaptım emin değilim. ...{dejected1}Belki de dün o hanımefendiye mega orospu dememin karmik bir bedeli vardır."
+    },
+    {
+      "parca_no": 31,
+      "no": 3014,
+      "orijinal": "{frustrated1}This is like when you draw like nine mana in a ****ing row.  {worried1}Anybody?",
+      "mevcut_cevirisi": "{frustrated1}Bu tıpkı arka arkaya siktiğimin dokuz tane manasını çekmek gibi.  {worried1}Anlayan yok mu?"
+    },
+    {
+      "parca_no": 31,
+      "no": 3015,
+      "orijinal": "{pissed1}**** this ****.",
+      "mevcut_cevirisi": "{pissed1}Sikerim böyle boku."
+    },
+    {
+      "parca_no": 31,
+      "no": 3018,
+      "orijinal": "As **** flops go, {frustrated1}that one is conclusively ****.",
+      "mevcut_cevirisi": "Boktan Flop'lar arasında, {frustrated1}bu kesinlikle en boktanı."
+    },
+    {
+      "parca_no": 31,
+      "no": 3020,
+      "orijinal": "Well it has to do with getting ****ed by a reversal of fortune.  {frustrated1}Similar to this flop. {default1}I fold.",
+      "mevcut_cevirisi": "Talihin tersine dönmesiyle sikilmekle alakalı bir şeydir.  {frustrated1}Tıpkı bu Flop gibi. {default1}Pas."
+    },
+    {
+      "parca_no": 31,
+      "no": 3026,
+      "orijinal": "In the early 1600's it was when the King would take a **** on a peasant. {frustrated1}I fold.",
+      "mevcut_cevirisi": "1600'lerin başında kralın bir köylünün üstüne sıçması anlamına geliyordu. {frustrated1}Pas."
+    },
+    {
+      "parca_no": 31,
+      "no": 3029,
+      "orijinal": "Think of how boring this game would be if I didn't know I was going to get ****ed til the END.",
+      "mevcut_cevirisi": "SONUNA kadar sikileceğimi en baştan bilmesem bu oyun ne kadar sıkıcı olurdu, bir düşünsene."
+    },
+    {
+      "parca_no": 31,
+      "no": 3036,
+      "orijinal": "Oh, the big man thinks he can push me off the pot, huh? {pissed1}Well, he ****ING CAN.",
+      "mevcut_cevirisi": "Oo, koca adam beni Pottan korkutup kaçırabileceğini sanıyor, ha? {pissed1}Eh, SİKTİĞİMİN HERİFİ YAPABİLİYORMUŞ."
+    },
+    {
+      "parca_no": 31,
+      "no": 3042,
+      "orijinal": "That money is poxed, you know.  {sarcastic1}You're going to get green spots all over your ****.  So, you know,{frustrated1} enjoy your **** spots.",
+      "mevcut_cevirisi": "O para illetli, haberin olsun.  {sarcastic1}Sikinin her yerinde yeşil benekler çıkacak.  Yani anlarsın ya,{frustrated1} sik beneklerinin tadını çıkar."
+    },
+    {
+      "parca_no": 31,
+      "no": 3053,
+      "orijinal": "{mocking1}**** son, I got that.",
+      "mevcut_cevirisi": "{mocking1}Siktir koçum, bende o iş."
+    },
+    {
+      "parca_no": 31,
+      "no": 3055,
+      "orijinal": "{frustrated1}**** me running! I'll call.",
+      "mevcut_cevirisi": "{frustrated1}Sikeyim böyle işi! Görüyorum."
+    },
+    {
+      "parca_no": 31,
+      "no": 3066,
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "mevcut_cevirisi": "{frustrated1}Pekâlâ, bu bahis taşşak geçmiyor. {mocking1}Taşşak geçmeyi reddediyor. {happy1}Taşşak geçmek tabiatında yok bir kere."
+    },
+    {
+      "parca_no": 31,
+      "no": 3069,
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "mevcut_cevirisi": "Bu kartlar amına koyuyor.  {frustrated1}Bahsimi de ona göre koyacağım."
+    },
+    {
+      "parca_no": 31,
+      "no": 3074,
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "mevcut_cevirisi": "[Big raise] Artırıyorum.  {mocking1}O bir ay değil, orospu çocukları."
+    },
+    {
+      "parca_no": 31,
+      "no": 3086,
+      "orijinal": "Check this **** out.",
+      "mevcut_cevirisi": "Şu boka bak."
+    },
+    {
+      "parca_no": 32,
+      "no": 3133,
+      "orijinal": "{exuberant1}Oh, I see what you're doing. You've attended the Jonathan Gabriel School of Playing Total **** And Then Seeing What Happens.",
+      "mevcut_cevirisi": "{exuberant1}Aa, ne yaptığını anladım. Jonathan Gabriel Tamamen Boktan Oynayıp Sonra Ne Olacağına Bakma Okulu'na gitmişsin."
+    },
+    {
+      "parca_no": 32,
+      "no": 3151,
+      "orijinal": "{frustrated1}Can you make a \"hurry the **** up\" roll?",
+      "mevcut_cevirisi": "{frustrated1}Bir \"siktiğimin elini çabuk tut\" zarı atabilir misin?"
+    },
+    {
+      "parca_no": 32,
+      "no": 3159,
+      "orijinal": "Come the {pissed1}**** on!",
+      "mevcut_cevirisi": "Hadi ama {pissed1}sikeyim!"
+    },
+    {
+      "parca_no": 32,
+      "no": 3160,
+      "orijinal": "{exuberant1}**** yeah!",
+      "mevcut_cevirisi": "{exuberant1}Amına koyayım evet!"
+    },
+    {
+      "parca_no": 32,
+      "no": 3166,
+      "orijinal": "Well, you're clearly a lying sack of dog ****.  Right?...",
+      "mevcut_cevirisi": "Eh, belli ki yalancı bir köpek boku torbasısın.  Öyle değil mi?..."
+    },
+    {
+      "parca_no": 32,
+      "no": 3171,
+      "orijinal": "{frustrated1}You should know that I have no qualms with ****ing both of you. {embarrassed1}In the hand. This hand. Of poker.  Which is a card game.",
+      "mevcut_cevirisi": "{frustrated1}İkinizi de sikmekten hiç çekinmediğimi bilmelisiniz. {embarrassed1}Elde yani. Bu elde. Poker elinde.  Hani şu kart oyunu olan."
+    },
+    {
+      "parca_no": 32,
+      "no": 3185,
+      "orijinal": "{frustrated1}These cards ain't nothin' to **** with.",
+      "mevcut_cevirisi": "{frustrated1}Bu kartlarla taşşak geçilmez."
+    },
+    {
+      "parca_no": 32,
+      "no": 3200,
+      "orijinal": "{exuberant1}Goddamn! I took this **** down.",
+      "mevcut_cevirisi": "{exuberant1}Lanet olsun! Bu boku indirdim aşağı."
+    },
+    {
+      "parca_no": 33,
+      "no": 3202,
+      "orijinal": "{exuberant1}Ding, mother****as.",
+      "mevcut_cevirisi": "{exuberant1}Ding, orospu çocukları."
+    },
+    {
+      "parca_no": 33,
+      "no": 3209,
+      "orijinal": "{happy1}Ladies, gents, it's been a pleasure.  {frustrated1}Also, go **** your respective selves.",
+      "mevcut_cevirisi": "{happy1}Hanımlar, beyler, büyük bir zevkti.  {frustrated1}Ayrıca, her biriniz tek tek kendinizi sikin."
+    },
+    {
+      "parca_no": 33,
+      "no": 3252,
+      "orijinal": "{pissed1}Do NOT **** me.  DO YOU HEAR ME CARDS? I AM YOUR LIEGE.",
+      "mevcut_cevirisi": "{pissed1}Beni sikmeye kalkmayın.  DUYUYOR MUSUNUZ KARTLAR? SİZİN EFENDİNİZİM BEN."
+    },
+    {
+      "parca_no": 33,
+      "no": 3256,
+      "orijinal": "{sarcastic1}****!",
+      "mevcut_cevirisi": "{sarcastic1}Siktir!"
+    },
+    {
+      "parca_no": 33,
+      "no": 3260,
+      "orijinal": "{stunned1}**** hot!",
+      "mevcut_cevirisi": "{stunned1}Amına koyayım ateş gibi!"
+    },
+    {
+      "parca_no": 33,
+      "no": 3265,
+      "orijinal": "{pissed1}Aw, ****.",
+      "mevcut_cevirisi": "{pissed1}Hay siktir."
+    },
+    {
+      "parca_no": 33,
+      "no": 3271,
+      "orijinal": "{pissed1}Some kinda card-counter, astrophysicist mother******?  Am I close?",
+      "mevcut_cevirisi": "{pissed1}Kart sayan, astrofizikçi bir orospu çocuğu musun nesin?  Yaklaştım mı?"
+    },
+    {
+      "parca_no": 33,
+      "no": 3278,
+      "orijinal": "That's ****ing rich.  That's just great.",
+      "mevcut_cevirisi": "Bu da siktiriboktan bir ironi.  Harika gerçekten."
+    },
+    {
+      "parca_no": 33,
+      "no": 3279,
+      "orijinal": "{frustrated1}Son of a ****ing lagomorph.",
+      "mevcut_cevirisi": "{frustrated1}Siktiğimin tavşansı piçi."
+    },
+    {
+      "parca_no": 33,
+      "no": 3288,
+      "orijinal": "I got a regimen, yo.  {psycho1}I keep them ****s MOIST.",
+      "mevcut_cevirisi": "Bakım rutinim var moruk.  {psycho1}O bokları hep NEMLİ tutarım."
+    },
+    {
+      "parca_no": 33,
+      "no": 3290,
+      "orijinal": "In an extreme circumstance maybe; {sarcastic1}or if someone is being a huge ***hole.",
+      "mevcut_cevirisi": "Çok ekstrem bir durumda belki; {sarcastic1}ya da biri devasa bir göt lalesi gibi davranıyorsa."
+    },
+    {
+      "parca_no": 33,
+      "no": 3294,
+      "orijinal": "{dejected1}****.",
+      "mevcut_cevirisi": "{dejected1}Siktir."
+    },
+    {
+      "parca_no": 34,
+      "no": 3356,
+      "orijinal": "So order a \"sandvich,\" man. {sarcastic1}Your stomach sounds like a sarlacc or some ****.",
+      "mevcut_cevirisi": "E bir \"sandvich\" söyle o zaman abi. {sarcastic1}Miden Sarlacc gibi gurulduyor ya da ne boksa işte."
+    },
+    {
+      "parca_no": 36,
+      "no": 3540,
+      "orijinal": "You want to get up there, and just sway in the ****ing wind.",
+      "mevcut_cevirisi": "Oraya çıkıp o siktiğimin rüzgarında salınmak istiyorsun."
+    },
+    {
+      "parca_no": 36,
+      "no": 3579,
+      "orijinal": "That's ****ing rich.  That's just great.",
+      "mevcut_cevirisi": "Bu da siktiriboktan bir ironi.  Harika gerçekten."
+    },
+    {
+      "parca_no": 36,
+      "no": 3580,
+      "orijinal": "{frustrated1}Son of a ****ing lagomorph.",
+      "mevcut_cevirisi": "{frustrated1}Siktiğimin tavşansı piçi."
+    },
+    {
+      "parca_no": 36,
+      "no": 3584,
+      "orijinal": "{pissed1}Some kinda card-counter, astrophysicist mother******?  Am I close?",
+      "mevcut_cevirisi": "{pissed1}Kart sayan, astrofizikçi bir orospu çocuğu musun nesin?  Yaklaştım mı?"
+    }
+  ]
+}

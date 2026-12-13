@@ -1,0 +1,808 @@
+{
+  "parca_no": 13,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1201,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}Did you think I was out of ammunition?  Even then, I would just crush your tiny head in my hands.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1202,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}These cards make your cards look like sad, tiny babies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1203,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "It is mine.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1204,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}I will take this one too.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1205,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}Haha, this is easy game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1206,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "My cards are better than yours. Don't cry! {intimidating1}It is better to just hide in shame.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1207,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{upset1}Maybe you feel better if we play for less money? {intimidating1}Or sweets?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1208,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}Finally, {happy1}Heavy Weapons Guy is best!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1209,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}This is just the beginning of my domination.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1210,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Haha, NOW I win.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1211,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}But...but don't you ultimately lose {pleased1}because you are so tiny?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1212,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Hmm.  I will take my half but next time {angry1}I want it all.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1213,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{shocked1}Oh that is very good hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1214,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{shocked1}We are BOTH killers!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1215,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}This is whole table of babies!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1216,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{upset1}I forget how scary I am, sometimes.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1217,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}Haha, you didn't have to just GIVE me the money.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1218,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}Best strategy when fighting Heavy Weapons Guy {thinking1}is not to fight {intimidating1}Heavy Weapons Guy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1219,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}I win? I don't even remember cards.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1220,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}[Laughs maniacally] Hahahaha! Yesss! Hahahaha!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1221,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{shocked1}[Gasps] I am greatest killer {ecstatic1}and poker player in the world!!!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1222,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}I have everyone's chips! {intimidating1}They all want to fight for Red Team with Heavy Weapons Guy!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1223,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}This is just like winning battle but without laundry to wash out the blood!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1224,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}I win! {intimidating1}And now I can buy ALL the bullets.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1225,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "No! This is why I settle argument with GUNS,{angry1} not lucky cards.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1226,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}I lose? [Confused]{confused1} I do not understand this burning I feel.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1227,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I have {intimidating1}NEW ENEMY, now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1228,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Excellent! My nemesis collection was short one Cossack and a professional killer and now I've got both!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1229,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{excited1}And I have new ridiculously over-priced cobra-skull shift knob for my car.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1230,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Your old enemy.  He's dead, isn't he?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1231,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}Of course he is.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1232,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "In war, there is no such thing as luck like this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1233,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You are shame to team with cards like that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1234,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{furious1}[Furious]  What?!? I WILL NOT LOSE TO LUCKY COWARD. I KILL YOU!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1235,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{default1}[Grunts] Deal new hand now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1236,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}[Can't believe it] It is over? I lose?{sad1} I bring terrible loss to team.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1237,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sad1}I have no more chips.  I was outsmarted by babies!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1238,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sad1}I am defeated. {upset1}This reminds me of famous song from motherland.  {sad1}\"You must know when to hold onto your cards.  {upset1}And you must know when to burn them in fire.  Because if you lose you bring insufferable shame to Republic {sad1}and are sent to a work camp in forest.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1239,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Hmm.  Beat me once, {angry1}shame on me.  Beat me twice, {stumped1}also shame on me.  {furious1}Beat me three times, {sad1}I am sent to my death.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1240,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sad1}[Sings funeral death march] Da da da da duh da duh da duh da...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1241,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I am stupid, stupid, stupid Heavy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1242,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Sincere-ish] Don't beat yourself up, Heavy Man.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1243,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Sincere] Thank you, tiny heavy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1244,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Grunt]  Hmph.  I'm out of chips.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1245,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Perhaps I bet this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1246,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "It is new.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1247,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[It really is the most beautiful killing machine he's ever seen] It's BEAUTIFUL...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1248,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Very good!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1249,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Yes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1250,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Hah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1251,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Horosho! [excellent!]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1252,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Good!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1253,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "OK!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1254,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Disgusted] Ugh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1255,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Disgusted] Oh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1256,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Disgusted] What is this?!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1257,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Disgusted] Very bad!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1258,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Disgusted] Ah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1259,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Oh, you no longer fight for team!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1260,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "It is ok, baby.  You did not win but you were best at crying. Crawl back to cradle and cry some more.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1261,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "If it matters, I never thought you could win.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1262,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You lose.  Do you force yourself into shamed isolation now?  Maybe live  in woods?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1263,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}You think you can win with these? {pleased1}This is like thinking tiny scout and lift heavy weapon!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1264,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "In fairness, I'm a disgrace to others -- including women and children as well.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1265,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}Well your tiny head is a disgrace to evolution.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1266,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "As someone who has eaten a box of orange cream bars before noon, bad hole cards hardly lead my registry of personal disgraces.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1267,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}You are like dumb, dumb like engineer trying to kill man with wrench.  {pleased1}You must fight with WEAPONS.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1268,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}Where did you learn this game?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1269,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Giant man not get pushed around.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1270,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Have no fear! You are killer!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1271,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}Must find STRENGTH to call!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1272,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}It is not always so easy to be courageous without holding giant weapon,{stumped1} but you must try.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1273,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I promise, {angry1}if you fight me, it will not last long.  {intimidating1}I kill quick.  {stumped1}But not cleanly.  {upset1}I'm sorry.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1274,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Time to show your honor.  {thinking1}Can you beat me?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1275,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{shocked1}YOU would fight me?  {thinking1}It is not advisable.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1276,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}It won't KILL you to call.  Hehehe...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1277,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{Sad1}[Big yawn] Ohhh... you take so much time. {thinking1}I will take a quick disco nap and wake ready for blood.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1278,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{furious1}[Yells] GOOOOO!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1279,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}Not even I take this long to run to point!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1280,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Sometimes you must wait in cold anticipation for your enemy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1281,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Plus it gives you a wonderful opportunity to bad-mouth them while they're not listening!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1282,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "And sometimes YOU must wait in line for bread and bluejeans.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1283,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[To Heavy] You know you could just go grab a bite to eat; instead of hatching an elaborate ploy to murder our slow friend over here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1284,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}You are like sleeping soldier {angry1}who just stands at base instead of running to point!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1285,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}It is your turn.  We wait.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1286,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "This is the last of it.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1287,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}I make final stand!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1288,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I go all in with honor!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1289,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Do not let last of chips fool you, tiny baby.  {intimidating1}I am still killer.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1290,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}I like this hand.  {happy1}I am all in.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1291,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I say, make that 1000.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1292,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "This is worth 500 dollars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1293,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "THIS [new gun] is at risk as well.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1294,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Hahaha, let’s make this hand have more interest!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1295,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I bet this TOO.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1296,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I bet THIS.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1297,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quick and quiet] Fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1298,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quick and quiet] I fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1299,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quick and quiet] Check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1300,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quick and quiet] I check.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

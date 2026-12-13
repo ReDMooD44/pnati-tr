@@ -1,0 +1,808 @@
+{
+  "parca_no": 30,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 2901,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Well, long story short, {happy1}Flint broke both of his legs and beat him to within an inch of his life, so... he wasn't running anywhere after that.",
+      "cevirisi": "{sarcastic1}Neyse, lafın kısası, {happy1}Flint herifin iki bacağını da kırıp canı çıkana kadar dövdü, yani... ondan sonra hiçbir yere koşacak hâli kalmadı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2902,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Any of you guys ever listen to Limozeen or {annoyed1}are they still too cool and underground?",
+      "cevirisi": "Aranızda hiç Limozeen dinleyen var mı yoksa {annoyed1}sizin için hâlâ fazla havalı ve yeraltı mı kalıyorlar?",
+      "bos_mu": false
+    },
+    {
+      "no": 2903,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Ugh.",
+      "cevirisi": "{frustrated1}Öf.",
+      "bos_mu": false
+    },
+    {
+      "no": 2904,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Sam and I spend a lot of time listening to our police scanner or the Johnny Cash stuck into the Desoto tape deck.",
+      "cevirisi": "{happy1}Sam'le ben genelde polis telsizini ya da DeSoto'nun teybine sıkışıp kalmış Johnny Cash kasetini dinliyoruz.",
+      "bos_mu": false
+    },
+    {
+      "no": 2905,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Whatever, {scheming1}in like five years when everybody listens to them and they've {excited1}crowned me offical tour sloppy-seconds haver, {scheming1}you guys are gonna be begging me for a back-stage pass. Just beggin'.",
+      "cevirisi": "Aman neyse, {scheming1}beş yıla kalmaz herkes onları dinlemeye başlayıp beni de {excited1}resmi turne artığı toplayıcısı ilan ettiklerinde, {scheming1}benden kulis kartı diye yalvaracaksınız. Bildiğin yalvaracaksınız.",
+      "bos_mu": false
+    },
+    {
+      "no": 2906,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I hear the cold ones are pretty good here.",
+      "cevirisi": "Duydum ki buranın buz gibi biraları bayağı iyiymiş.",
+      "bos_mu": false
+    },
+    {
+      "no": 2907,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Aren't you, like, ten?",
+      "cevirisi": "{sarcastic1}Sen on yaşında falan değil misin ya?",
+      "bos_mu": false
+    },
+    {
+      "no": 2908,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{angry1}You shut face. {default1}They also shake up some decent bananag.",
+      "cevirisi": "{angry1}Kes çeneni. {default1}Ayrıca fena olmayan bananag de çalkalıyorlarmış.",
+      "bos_mu": false
+    },
+    {
+      "no": 2909,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Banang.",
+      "cevirisi": "Banang.",
+      "bos_mu": false
+    },
+    {
+      "no": 2910,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Banaaaaaanang.",
+      "cevirisi": "Banaaaaaanang.",
+      "bos_mu": false
+    },
+    {
+      "no": 2911,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Baaaaa--",
+      "cevirisi": "Baaaaa--",
+      "bos_mu": false
+    },
+    {
+      "no": 2912,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{angry1}STOP IT!!!",
+      "cevirisi": "{angry1}KESİN ŞUNU!!!",
+      "bos_mu": false
+    },
+    {
+      "no": 2913,
+      "kaynak_dosya": "strongbad_tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{annoyed1}Nang.",
+      "cevirisi": "{annoyed1}Nang.",
+      "bos_mu": false
+    },
+    {
+      "no": 2914,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "[defensive] {angry}Yeah, what are you trying to pull?",
+      "cevirisi": "[defensive] {angry}Hayırdır, ne dümen çeviriyorsun sen?",
+      "bos_mu": false
+    },
+    {
+      "no": 2915,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "Okay, fine. {aloof} It was just an idea.",
+      "cevirisi": "Tamam, peki. {aloof} Sadece bir fikirdi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2916,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{happy}[happy, proud] Harry's got a great big wonderful surprise waiting for him!",
+      "cevirisi": "{happy}[happy, proud] Harry'yi kocaman, harika bir sürpriz bekliyor!",
+      "bos_mu": false
+    },
+    {
+      "no": 2917,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{angry}That would take all the fun out of it!",
+      "cevirisi": "{angry}Öyle yapınca işin bütün eğlencesi kaçar ama!",
+      "bos_mu": false
+    },
+    {
+      "no": 2918,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "[casually, matter-of-fact] Oh, there she is! {cocky}Hey, good lookin'!",
+      "cevirisi": "[casually, matter-of-fact] Aha, işte orada! {cocky}Selam güzellik!",
+      "bos_mu": false
+    },
+    {
+      "no": 2919,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{surprised}[as he's beeing goosed] Whooooooa... {devilish}screw the vacation, I wanna keep doing THIS!",
+      "cevirisi": "{surprised}[as he's beeing goosed] Ohaaaaaa... {devilish}tatili boş ver, ben BUNU yapmaya devam etmek istiyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 2920,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Stern}That's none of your damn business, computer.",
+      "cevirisi": "{Stern}Seni hiç ilgilendirmez, bilgisayar.",
+      "bos_mu": false
+    },
+    {
+      "no": 2921,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{suspicious}[suspicious] Sam, why haven't we ever seen any mole people come OUT of here?",
+      "cevirisi": "{suspicious}[suspicious] Sam, neden buradan DIŞARI çıkan tek bir köstebek insan bile görmedik şimdiye kadar?",
+      "bos_mu": false
+    },
+    {
+      "no": 2922,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{worried}Are we going to die, Sam?",
+      "cevirisi": "{worried}Ölecek miyiz, Sam?",
+      "bos_mu": false
+    },
+    {
+      "no": 2923,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{sarcastic}Yeah, I mean, sure she's really boring about it, but that's no excuse for violence.",
+      "cevirisi": "{sarcastic}Evet, yani, bu konuda cidden çok sıkıcı biri ama bu şiddet için bahane değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 2924,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{suspicious}I started to do that, but I kept {incredulous}getting distracted by all the funny cat pictures.",
+      "cevirisi": "{suspicious}Başladım aslında ama bütün o {incredulous}komik kedi fotoğrafları sürekli dikkatimi dağıttı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2925,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{realizing}It IS a dyers' market.",
+      "cevirisi": "{realizing}Alıcı değil, BOYACI piyasasıymış meğer.",
+      "bos_mu": false
+    },
+    {
+      "no": 2926,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{confused}That address sounds familiar.",
+      "cevirisi": "{confused}Bu adres bir yerden tanıdık geliyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2927,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Angry} You're about to make me start positive puking.",
+      "cevirisi": "{Angry} Az kaldı bana pozitif kusturacaksın.",
+      "bos_mu": false
+    },
+    {
+      "no": 2928,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Scheming}Little does Marzipan know that I, Strong Bad, will in fact be the one who will be winning the race.  With my feet.  Mwah-ha-haaah!",
+      "cevirisi": "{Scheming}Marzipan'ın hiç haberi yok ki yarışı aslında ben, yani Strong Bad kazanacağım.  Hem de ayaklarımla.  Mvah-ha-haaah!",
+      "bos_mu": false
+    },
+    {
+      "no": 2929,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{thinking}All this race talk has intrigued me... I believe I will postpone your pummeling... for now.{normal}",
+      "cevirisi": "{thinking}Bu yarış muhabbeti ilgimi çekti... Sanırım seni pataklamayı... şimdilik erteleyeceğim.{normal}",
+      "bos_mu": false
+    },
+    {
+      "no": 2930,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Angry} More like nationwide {Angry!} GET OFF MY COUCH!",
+      "cevirisi": "{Angry} Daha çok ülke çapında {Angry!} KALK KOLTUĞUMDAN!",
+      "bos_mu": false
+    },
+    {
+      "no": 2931,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Excited}Homestar's cell phone is finally mine!{Default}  Now I can... change all his speed dials?  [confused]{Scheming}Mwah-hah-haaah?",
+      "cevirisi": "{Excited}Homestar'ın cep telefonu sonunda benim!{Default}  Şimdi bütün... hızlı arama tuşlarını değiştirebilirim?  [confused]{Scheming}Mvah-hah-haaah?",
+      "bos_mu": false
+    },
+    {
+      "no": 2932,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{happy}All right!  I got my Lappy back!  [Lights dim again and Strong Bad turns to the camera] So there you go folks!  That should be everything you need to know to play this best game ever.",
+      "cevirisi": "{happy}İşte bu!  Lappy'mi geri aldım!  [Lights dim again and Strong Bad turns to the camera] İşte böyle millet!  Gelmiş geçmiş en iyi oyunu oynamak için bilmeniz gereken her şey bu kadar.",
+      "bos_mu": false
+    },
+    {
+      "no": 2933,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Happy!} Finally! {Happy} I was starting to think I'd never get to maim another badly drawn teen girl ever again!",
+      "cevirisi": "{Happy!} Sonunda! {Happy} Bir daha asla kötü çizilmiş ergen bir kızı sakatlayamayacağım sanmaya başlamıştım!",
+      "bos_mu": false
+    },
+    {
+      "no": 2934,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Sad}How can Trogdor burninate my flag? He and that snake holding a big knife are practically cousins!",
+      "cevirisi": "{Sad}Trogdor bayrağımı nasıl yakıp kül eder? O ve kocaman bıçak tutan o yılan neredeyse kuzen sayılır!",
+      "bos_mu": false
+    },
+    {
+      "no": 2935,
+      "kaynak_dosya": "styleguide_english.landb",
+      "konusmacı": "Styleguide",
+      "orijinal": "{Sad}[emotional] Be free, performing bear! {Sad!}Sniff... raised him from a cub. I'm not gonna cry...",
+      "cevirisi": "{Sad}[emotional] Özgürsün, gösteri ayısı! {Sad!}Hık... yavruyken büyüttüm onu. Ağlamayacağım...",
+      "bos_mu": false
+    },
+    {
+      "no": 2936,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I fold.",
+      "cevirisi": "Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 2937,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Fold.",
+      "cevirisi": "Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 2938,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll fold.",
+      "cevirisi": "Çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2939,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I am out.",
+      "cevirisi": "Ben yokum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2940,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No.",
+      "cevirisi": "Hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 2941,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Thoughtful] I... fold.",
+      "cevirisi": "[Thoughtful] Ben... pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 2942,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "These are fold.",
+      "cevirisi": "Bunlar pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 2943,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I am folding.",
+      "cevirisi": "Çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2944,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm out.",
+      "cevirisi": "Ben çıktım.",
+      "bos_mu": false
+    },
+    {
+      "no": 2945,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I don't think so.",
+      "cevirisi": "Hiç sanmıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2946,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ha, no way.",
+      "cevirisi": "Ha, imkânsız.",
+      "bos_mu": false
+    },
+    {
+      "no": 2947,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm folding these.",
+      "cevirisi": "Bu elden çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2948,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Nope.",
+      "cevirisi": "Yok.",
+      "bos_mu": false
+    },
+    {
+      "no": 2949,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Foldsville.",
+      "cevirisi": "Pas diyarı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2950,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quick, quiet] Fold.",
+      "cevirisi": "[Quick, quiet] Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 2951,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quick, quiet] I fold.",
+      "cevirisi": "[Quick, quiet] Çekiliyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2952,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Check.",
+      "cevirisi": "Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2953,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I check.",
+      "cevirisi": "Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2954,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ok, I check.",
+      "cevirisi": "Tamam, kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2955,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Check city, U.S.A.",
+      "cevirisi": "Kontrol kenti, A.B.D.",
+      "bos_mu": false
+    },
+    {
+      "no": 2956,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Checking.",
+      "cevirisi": "Kontrol ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2957,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll check.",
+      "cevirisi": "Kontrol diyeyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2958,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Checking this.",
+      "cevirisi": "Buna kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2959,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm good.",
+      "cevirisi": "Ben böyle iyiyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2960,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] Check.",
+      "cevirisi": "[Quieter, quick] Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2961,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] I check.",
+      "cevirisi": "[Quieter, quick] Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2962,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Call.",
+      "cevirisi": "Gör.",
+      "bos_mu": false
+    },
+    {
+      "no": 2963,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I call.",
+      "cevirisi": "Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2964,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm calling.",
+      "cevirisi": "Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2965,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll call that.",
+      "cevirisi": "Onu görürüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 2966,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll call.",
+      "cevirisi": "Görürüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 2967,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Calling.",
+      "cevirisi": "Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2968,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] Call.",
+      "cevirisi": "[Quieter, quick] Gör.",
+      "bos_mu": false
+    },
+    {
+      "no": 2969,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] I call.",
+      "cevirisi": "[Quieter, quick] Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2970,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I bet.",
+      "cevirisi": "Bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2971,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm betting.",
+      "cevirisi": "Bahse giriyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2972,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll bet.",
+      "cevirisi": "Bahis açayım.",
+      "bos_mu": false
+    },
+    {
+      "no": 2973,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Yes, I bet.",
+      "cevirisi": "Evet, bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2974,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Betting.",
+      "cevirisi": "Bahis.",
+      "bos_mu": false
+    },
+    {
+      "no": 2975,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] Bet.",
+      "cevirisi": "[Quieter, quick] Bahis.",
+      "bos_mu": false
+    },
+    {
+      "no": 2976,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] I bet.",
+      "cevirisi": "[Quieter, quick] Bahis koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2977,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Raise.",
+      "cevirisi": "Artır.",
+      "bos_mu": false
+    },
+    {
+      "no": 2978,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm raising.",
+      "cevirisi": "Artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2979,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Yeah, I'll raise.",
+      "cevirisi": "{mocking1}Evet, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2980,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ok, I raise.",
+      "cevirisi": "Tamam, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2981,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Raising it up.",
+      "cevirisi": "{mocking1}Bahsi yükseltiyoruz.",
+      "bos_mu": false
+    },
+    {
+      "no": 2982,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] Raise.",
+      "cevirisi": "[Quieter, quick] Artır.",
+      "bos_mu": false
+    },
+    {
+      "no": 2983,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Quieter, quick] I raise.",
+      "cevirisi": "[Quieter, quick] Artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2984,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "All in.",
+      "cevirisi": "Rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 2985,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm all in.",
+      "cevirisi": "Rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2986,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I bet all of it.",
+      "cevirisi": "Hepsini koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2987,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Yeah, I'm all in.",
+      "cevirisi": "{mocking1}Evet, rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 2988,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Heavy goes all in.",
+      "cevirisi": "Heavy rest çekiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2989,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I bet the full amount.",
+      "cevirisi": "{mocking1}Tüm meblağı ortaya koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2990,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I go all in.",
+      "cevirisi": "Rest diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2991,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm going all in.",
+      "cevirisi": "Rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2992,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}All in.",
+      "cevirisi": "{mocking1}Rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 2993,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm balls in.",
+      "cevirisi": "Taşaklarına kadar rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 2994,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ok.",
+      "cevirisi": "Tamam.",
+      "bos_mu": false
+    },
+    {
+      "no": 2995,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Alright.",
+      "cevirisi": "Pekâlâ.",
+      "bos_mu": false
+    },
+    {
+      "no": 2996,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hmm.",
+      "cevirisi": "Hmm.",
+      "bos_mu": false
+    },
+    {
+      "no": 2997,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Interesting.",
+      "cevirisi": "İlginç.",
+      "bos_mu": false
+    },
+    {
+      "no": 2998,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hmph.",
+      "cevirisi": "Hıh.",
+      "bos_mu": false
+    },
+    {
+      "no": 2999,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Thinking] Hmm...",
+      "cevirisi": "[Thinking] Hmm...",
+      "bos_mu": false
+    },
+    {
+      "no": 3000,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Thinking] I don't know...",
+      "cevirisi": "[Thinking] Bilemedim...",
+      "bos_mu": false
+    }
+  ]
+}

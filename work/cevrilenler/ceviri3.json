@@ -1,0 +1,808 @@
+{
+  "parca_no": 3,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 201,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Number of Players Knocked Out",
+      "cevirisi": "Elenen Oyuncu Sayısı",
+      "bos_mu": false
+    },
+    {
+      "no": 202,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Players Knocked Out",
+      "cevirisi": "Elenen Oyuncular",
+      "bos_mu": false
+    },
+    {
+      "no": 203,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "How's it going?",
+      "cevirisi": "Nasıl gidiyor?",
+      "bos_mu": false
+    },
+    {
+      "no": 204,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "WATCH THE REST OF THIS GAME",
+      "cevirisi": "BU OYUNUN GERİ KALANINI İZLE",
+      "bos_mu": false
+    },
+    {
+      "no": 205,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "You are",
+      "cevirisi": "Sen",
+      "bos_mu": false
+    },
+    {
+      "no": 206,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your Poker Name:",
+      "cevirisi": "Poker Adın:",
+      "bos_mu": false
+    },
+    {
+      "no": 207,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Unlocks",
+      "cevirisi": "Açılanlar",
+      "bos_mu": false
+    },
+    {
+      "no": 208,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Stats",
+      "cevirisi": "İstatistikler",
+      "bos_mu": false
+    },
+    {
+      "no": 209,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Menu",
+      "cevirisi": "Menü",
+      "bos_mu": false
+    },
+    {
+      "no": 210,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "High Card",
+      "cevirisi": "Yüksek Kart",
+      "bos_mu": false
+    },
+    {
+      "no": 211,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The highest card in your hand.",
+      "cevirisi": "Elindeki en yüksek kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 212,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "One Pair",
+      "cevirisi": "Per",
+      "bos_mu": false
+    },
+    {
+      "no": 213,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Two cards of equal value.",
+      "cevirisi": "Aynı değerde iki kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 214,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Two Pair",
+      "cevirisi": "Döper",
+      "bos_mu": false
+    },
+    {
+      "no": 215,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your hand contains two pairs.",
+      "cevirisi": "Elinde iki per bulunur.",
+      "bos_mu": false
+    },
+    {
+      "no": 216,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three of a Kind",
+      "cevirisi": "Üçlü",
+      "bos_mu": false
+    },
+    {
+      "no": 217,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three cards of equal value.",
+      "cevirisi": "Aynı değerde üç kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 218,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Straight*",
+      "cevirisi": "Kent*",
+      "bos_mu": false
+    },
+    {
+      "no": 219,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Five sequential cards, any suit.",
+      "cevirisi": "Tür fark etmeksizin sıralı beş kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 220,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "*Note: In a straight, an Ace can be high or low (eg: Ace, 2, 3, 4, 5, or 10, J, Q, K, Ace)",
+      "cevirisi": "*Not: Kent elinde As hem en yüksek hem de en düşük kart olarak kullanılabilir (ör: As, 2, 3, 4, 5 veya 10, J, Q, K, As)",
+      "bos_mu": false
+    },
+    {
+      "no": 221,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Flush",
+      "cevirisi": "Renk",
+      "bos_mu": false
+    },
+    {
+      "no": 222,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Any five cards of the same suit.",
+      "cevirisi": "Aynı türden herhangi beş kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 223,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Full House",
+      "cevirisi": "Full",
+      "bos_mu": false
+    },
+    {
+      "no": 224,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three of a kind and a pair.",
+      "cevirisi": "Bir üçlü ve bir per.",
+      "bos_mu": false
+    },
+    {
+      "no": 225,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Four of a kind",
+      "cevirisi": "Kare",
+      "bos_mu": false
+    },
+    {
+      "no": 226,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Four cards of equal value.",
+      "cevirisi": "Aynı değerde dört kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 227,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Straight Flush",
+      "cevirisi": "Sıralı Renk",
+      "bos_mu": false
+    },
+    {
+      "no": 228,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A straight, all in the same suit.",
+      "cevirisi": "Tamamı aynı türden oluşan bir kent.",
+      "bos_mu": false
+    },
+    {
+      "no": 229,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A straight flush, 10 through Ace.",
+      "cevirisi": "10'dan As'a kadar sıralı renk.",
+      "bos_mu": false
+    },
+    {
+      "no": 230,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "List of Poker Hands and Their Values",
+      "cevirisi": "Poker Elleri Listesi ve Değerleri",
+      "bos_mu": false
+    },
+    {
+      "no": 231,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Anti-Aliasing:",
+      "cevirisi": "Kenar Yumuşatma:",
+      "bos_mu": false
+    },
+    {
+      "no": 232,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Back",
+      "cevirisi": "Geri",
+      "bos_mu": false
+    },
+    {
+      "no": 233,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Full Screen:",
+      "cevirisi": "Tam Ekran:",
+      "bos_mu": false
+    },
+    {
+      "no": 234,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Graphics Quality:",
+      "cevirisi": "Grafik Kalitesi:",
+      "bos_mu": false
+    },
+    {
+      "no": 235,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Resolution",
+      "cevirisi": "Çözünürlük",
+      "bos_mu": false
+    },
+    {
+      "no": 236,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Subtitle Background:",
+      "cevirisi": "Alt Yazı Arka Planı:",
+      "bos_mu": false
+    },
+    {
+      "no": 237,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Subtitles:",
+      "cevirisi": "Alt Yazılar:",
+      "bos_mu": false
+    },
+    {
+      "no": 238,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Texture Quality:",
+      "cevirisi": "Doku Kalitesi:",
+      "bos_mu": false
+    },
+    {
+      "no": 239,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Master Volume",
+      "cevirisi": "Ana Ses",
+      "bos_mu": false
+    },
+    {
+      "no": 240,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Music Volume",
+      "cevirisi": "Müzik Sesi",
+      "bos_mu": false
+    },
+    {
+      "no": 241,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Sound FX Volume",
+      "cevirisi": "Ses Efektleri",
+      "bos_mu": false
+    },
+    {
+      "no": 242,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Voice Volume",
+      "cevirisi": "Konuşma Sesi",
+      "bos_mu": false
+    },
+    {
+      "no": 243,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Ambient Volume",
+      "cevirisi": "Ortam Sesi",
+      "bos_mu": false
+    },
+    {
+      "no": 244,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "V-Sync:",
+      "cevirisi": "V-Sync:",
+      "bos_mu": false
+    },
+    {
+      "no": 245,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Brightness",
+      "cevirisi": "Parlaklık",
+      "bos_mu": false
+    },
+    {
+      "no": 246,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Film Grain:",
+      "cevirisi": "Film Greni:",
+      "bos_mu": false
+    },
+    {
+      "no": 247,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Motion Blur:",
+      "cevirisi": "Hareket Bulanıklığı:",
+      "bos_mu": false
+    },
+    {
+      "no": 248,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Difficulty:",
+      "cevirisi": "Zorluk:",
+      "bos_mu": false
+    },
+    {
+      "no": 249,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "High",
+      "cevirisi": "Yüksek",
+      "bos_mu": false
+    },
+    {
+      "no": 250,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Low",
+      "cevirisi": "Düşük",
+      "bos_mu": false
+    },
+    {
+      "no": 251,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Medium",
+      "cevirisi": "Orta",
+      "bos_mu": false
+    },
+    {
+      "no": 252,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Off",
+      "cevirisi": "Kapalı",
+      "bos_mu": false
+    },
+    {
+      "no": 253,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "On",
+      "cevirisi": "Açık",
+      "bos_mu": false
+    },
+    {
+      "no": 254,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Hard",
+      "cevirisi": "Zor",
+      "bos_mu": false
+    },
+    {
+      "no": 255,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Normal",
+      "cevirisi": "Normal",
+      "bos_mu": false
+    },
+    {
+      "no": 256,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Select",
+      "cevirisi": "Seç",
+      "bos_mu": false
+    },
+    {
+      "no": 257,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your resolution has been changed. Would you like to apply this change now?",
+      "cevirisi": "Çözünürlüğün değiştirildi. Bu değişikliği şimdi uygulamak ister misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 258,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Are you sure you want to quit?",
+      "cevirisi": "Çıkmak istediğine emin misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 259,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the anti-aliasing quality",
+      "cevirisi": "Kenar yumuşatma kalitesini ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 260,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Switch between full screen and windowed mode",
+      "cevirisi": "Tam ekran ve pencere modu arasında geçiş yap",
+      "bos_mu": false
+    },
+    {
+      "no": 261,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the quality of lighting and shadows",
+      "cevirisi": "Aydınlatma ve gölge kalitesini ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 262,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the screen resolution",
+      "cevirisi": "Ekran çözünürlüğünü değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 263,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn the subtitle background on or off",
+      "cevirisi": "Alt yazı arka planını aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 264,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn subtitles on or off",
+      "cevirisi": "Alt yazıları aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 265,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the texture quality",
+      "cevirisi": "Doku kalitesini ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 266,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the master volume level",
+      "cevirisi": "Ana ses düzeyini değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 267,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the music volume level",
+      "cevirisi": "Müzik ses düzeyini değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 268,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the sound effects volume level",
+      "cevirisi": "Ses efektleri düzeyini değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 269,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the voice volume level",
+      "cevirisi": "Konuşma ses düzeyini değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 270,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the ambient volume level",
+      "cevirisi": "Ortam ses düzeyini değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 271,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn v-sync on or off",
+      "cevirisi": "V-Sync'i aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 272,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the brightness level",
+      "cevirisi": "Parlaklık düzeyini ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 273,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn film grain overlay on or off",
+      "cevirisi": "Film greni efektini aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 274,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn motion blur on or off",
+      "cevirisi": "Hareket bulanıklığını aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 275,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the game difficulty",
+      "cevirisi": "Oyun zorluğunu ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 276,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Strong Language:",
+      "cevirisi": "Argo ve Küfür:",
+      "bos_mu": false
+    },
+    {
+      "no": 277,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn mature language on or off",
+      "cevirisi": "Argo ve küfürlü dili aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 278,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk:",
+      "cevirisi": "Masa Muhabbeti:",
+      "bos_mu": false
+    },
+    {
+      "no": 279,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the frequency of conversation",
+      "cevirisi": "Konuşma sıklığını ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 280,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: Mum's the Word",
+      "cevirisi": "Masa Muhabbeti: Çıt Yok",
+      "bos_mu": false
+    },
+    {
+      "no": 281,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: Idle Chit Chat",
+      "cevirisi": "Masa Muhabbeti: Havadan Sudan",
+      "bos_mu": false
+    },
+    {
+      "no": 282,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: Chewin' the Fat",
+      "cevirisi": "Masa Muhabbeti: Çene Çalma",
+      "bos_mu": false
+    },
+    {
+      "no": 283,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: The Gift of Gab",
+      "cevirisi": "Masa Muhabbeti: Çenesi Düşük",
+      "bos_mu": false
+    },
+    {
+      "no": 284,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Changing your difficulty setting only takes effect when you start a new tournament.",
+      "cevirisi": "Zorluk ayarını değiştirmek yalnızca yeni bir turnuva başlattığında geçerli olur.",
+      "bos_mu": false
+    },
+    {
+      "no": 285,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Changing Difficulty",
+      "cevirisi": "Zorluk Değiştirme",
+      "bos_mu": false
+    },
+    {
+      "no": 286,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Starting a new tournament will overwrite the one you already have in progress.\n\nAre you sure you want to start a new game now?",
+      "cevirisi": "Yeni bir turnuva başlatmak şu an devam eden turnuvanın üzerine yazacak.\n\nŞimdi yeni bir oyun başlatmak istediğine emin misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 287,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Are you sure?",
+      "cevirisi": "Emin misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 288,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Oops, no.",
+      "cevirisi": "Pardon, hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 289,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "New game!",
+      "cevirisi": "Yeni oyun!",
+      "bos_mu": false
+    },
+    {
+      "no": 290,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Poker Night at the Inventory contains mature language.\n\nPlease make sure this setting is OFF if you don't want to hear swearing.",
+      "cevirisi": "Poker Night at the Inventory yetişkinlere yönelik argo ve küfür içerir.\n\nKüfür duymak istemiyorsan bu ayarın KAPALI olduğundan emin ol.",
+      "bos_mu": false
+    },
+    {
+      "no": 291,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Language Warning",
+      "cevirisi": "Dil Uyarısı",
+      "bos_mu": false
+    },
+    {
+      "no": 292,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Really?",
+      "cevirisi": "Cidden mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 293,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Hear 'em!",
+      "cevirisi": "Duyalım!",
+      "bos_mu": false
+    },
+    {
+      "no": 294,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Apply change?",
+      "cevirisi": "Değişiklik uygulansın mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 295,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In:",
+      "cevirisi": "Giriş Ücreti:",
+      "bos_mu": false
+    },
+    {
+      "no": 296,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the buy-in amount",
+      "cevirisi": "Giriş ücreti tutarını ayarla",
+      "bos_mu": false
+    },
+    {
+      "no": 297,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $1,000",
+      "cevirisi": "Giriş Ücreti: $1.000",
+      "bos_mu": false
+    },
+    {
+      "no": 298,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $2,500",
+      "cevirisi": "Giriş Ücreti: $2.500",
+      "bos_mu": false
+    },
+    {
+      "no": 299,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $5,000",
+      "cevirisi": "Giriş Ücreti: $5.000",
+      "bos_mu": false
+    },
+    {
+      "no": 300,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $7,500",
+      "cevirisi": "Giriş Ücreti: $7.500",
+      "bos_mu": false
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "parca_no": 1,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "High Card",
+      "cevirisi": "Yüksek Kart",
+      "bos_mu": false
+    },
+    {
+      "no": 2,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The highest card in your hand.",
+      "cevirisi": "Elindeki en yüksek kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 3,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "One Pair",
+      "cevirisi": "Per",
+      "bos_mu": false
+    },
+    {
+      "no": 4,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Two cards of equal value.",
+      "cevirisi": "Aynı değerde iki kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 5,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Two Pair",
+      "cevirisi": "Döper",
+      "bos_mu": false
+    },
+    {
+      "no": 6,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your hand contains two pairs.",
+      "cevirisi": "Elinde iki per bulunur.",
+      "bos_mu": false
+    },
+    {
+      "no": 7,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three of a Kind",
+      "cevirisi": "Üçlü",
+      "bos_mu": false
+    },
+    {
+      "no": 8,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three cards of equal value.",
+      "cevirisi": "Aynı değerde üç kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 9,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Straight*",
+      "cevirisi": "Kent*",
+      "bos_mu": false
+    },
+    {
+      "no": 10,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Five sequential cards, any suit.",
+      "cevirisi": "Tür fark etmeksizin sıralı beş kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 11,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Flush",
+      "cevirisi": "Renk",
+      "bos_mu": false
+    },
+    {
+      "no": 12,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "*Note: In a straight, an Ace can be high, or low (eg: Ace, 2, 3, 4, 5, or 10, J, Q, K, Ace)",
+      "cevirisi": "*Not: Kent elinde As hem en yüksek hem de en düşük kart olarak kullanılabilir (ör: As, 2, 3, 4, 5 veya 10, J, Q, K, As)",
+      "bos_mu": false
+    },
+    {
+      "no": 13,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Any five cards of the same suit.",
+      "cevirisi": "Aynı türden herhangi beş kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 14,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Full House",
+      "cevirisi": "Full",
+      "bos_mu": false
+    },
+    {
+      "no": 15,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three of a kind and a pair.",
+      "cevirisi": "Bir üçlü ve bir per.",
+      "bos_mu": false
+    },
+    {
+      "no": 16,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Four of a kind",
+      "cevirisi": "Kare",
+      "bos_mu": false
+    },
+    {
+      "no": 17,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Four cards of equal value.",
+      "cevirisi": "Aynı değerde dört kart.",
+      "bos_mu": false
+    },
+    {
+      "no": 18,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Straight Flush",
+      "cevirisi": "Sıralı Renk",
+      "bos_mu": false
+    },
+    {
+      "no": 19,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A straight, all in the same suit.",
+      "cevirisi": "Tamamı aynı türden oluşan bir kent.",
+      "bos_mu": false
+    },
+    {
+      "no": 20,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Royal Flush",
+      "cevirisi": "Floş Royal",
+      "bos_mu": false
+    },
+    {
+      "no": 21,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A straight flush, 10 through Ace.",
+      "cevirisi": "10'dan As'a kadar sıralı renk.",
+      "bos_mu": false
+    },
+    {
+      "no": 22,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Tutorial",
+      "cevirisi": "Eğitim",
+      "bos_mu": false
+    },
+    {
+      "no": 23,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Close",
+      "cevirisi": "Kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 24,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Poker Tutorial",
+      "cevirisi": "Poker Eğitimi",
+      "bos_mu": false
+    },
+    {
+      "no": 25,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Game #1",
+      "cevirisi": "Oyun #1",
+      "bos_mu": false
+    },
+    {
+      "no": 26,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Game #2",
+      "cevirisi": "Oyun #2",
+      "bos_mu": false
+    },
+    {
+      "no": 27,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Game #3",
+      "cevirisi": "Oyun #3",
+      "bos_mu": false
+    },
+    {
+      "no": 28,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "New Game",
+      "cevirisi": "Yeni Oyun",
+      "bos_mu": false
+    },
+    {
+      "no": 29,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "PUZZLES SOLVED:",
+      "cevirisi": "ÇÖZÜLEN BULMACALAR:",
+      "bos_mu": false
+    },
+    {
+      "no": 30,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "AGENT RANK:",
+      "cevirisi": "AJAN RÜTBESİ:",
+      "bos_mu": false
+    },
+    {
+      "no": 31,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "NEW GAME:",
+      "cevirisi": "YENİ OYUN:",
+      "bos_mu": false
+    },
+    {
+      "no": 32,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Press 'Play' to start a new game.",
+      "cevirisi": "Yeni bir oyun başlatmak için 'Oyna'ya bas.",
+      "bos_mu": false
+    },
+    {
+      "no": 33,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Play",
+      "cevirisi": "Oyna",
+      "bos_mu": false
+    },
+    {
+      "no": 34,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Play Game",
+      "cevirisi": "Oyunu Oyna",
+      "bos_mu": false
+    },
+    {
+      "no": 35,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Load Game",
+      "cevirisi": "Oyunu Yükle",
+      "bos_mu": false
+    },
+    {
+      "no": 36,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Settings",
+      "cevirisi": "Ayarlar",
+      "bos_mu": false
+    },
+    {
+      "no": 37,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Quit",
+      "cevirisi": "Çıkış",
+      "bos_mu": false
+    },
+    {
+      "no": 38,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Voice",
+      "cevirisi": "Konuşma",
+      "bos_mu": false
+    },
+    {
+      "no": 39,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Music",
+      "cevirisi": "Müzik",
+      "bos_mu": false
+    },
+    {
+      "no": 40,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Sound",
+      "cevirisi": "Ses",
+      "bos_mu": false
+    },
+    {
+      "no": 41,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Full Screen",
+      "cevirisi": "Tam Ekran",
+      "bos_mu": false
+    },
+    {
+      "no": 42,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Resolution",
+      "cevirisi": "Çözünürlük",
+      "bos_mu": false
+    },
+    {
+      "no": 43,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Apply",
+      "cevirisi": "Uygula",
+      "bos_mu": false
+    },
+    {
+      "no": 44,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Sound Settings",
+      "cevirisi": "Ses Ayarları",
+      "bos_mu": false
+    },
+    {
+      "no": 45,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Graphics Settings",
+      "cevirisi": "Grafik Ayarları",
+      "bos_mu": false
+    },
+    {
+      "no": 46,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Off",
+      "cevirisi": "Kapalı",
+      "bos_mu": false
+    },
+    {
+      "no": 47,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "On",
+      "cevirisi": "Açık",
+      "bos_mu": false
+    },
+    {
+      "no": 48,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Delete Game",
+      "cevirisi": "Oyunu Sil",
+      "bos_mu": false
+    },
+    {
+      "no": 49,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Exit 'Delete' Mode",
+      "cevirisi": "'Silme' Modundan Çık",
+      "bos_mu": false
+    },
+    {
+      "no": 50,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Are you sure you want to delete this game?",
+      "cevirisi": "Bu oyunu silmek istediğine emin misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 51,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Wait!",
+      "cevirisi": "Dur!",
+      "bos_mu": false
+    },
+    {
+      "no": 52,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Are you sure you want to quit?",
+      "cevirisi": "Çıkmak istediğine emin misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 53,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Yep!",
+      "cevirisi": "Aynen!",
+      "bos_mu": false
+    },
+    {
+      "no": 54,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Nope.",
+      "cevirisi": "Yok.",
+      "bos_mu": false
+    },
+    {
+      "no": 55,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "rare",
+      "cevirisi": "nadir",
+      "bos_mu": false
+    },
+    {
+      "no": 56,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "occasional",
+      "cevirisi": "ara sıra",
+      "bos_mu": false
+    },
+    {
+      "no": 57,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "often",
+      "cevirisi": "sık",
+      "bos_mu": false
+    },
+    {
+      "no": 58,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "frequent",
+      "cevirisi": "çok sık",
+      "bos_mu": false
+    },
+    {
+      "no": 59,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "easy",
+      "cevirisi": "kolay",
+      "bos_mu": false
+    },
+    {
+      "no": 60,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "medium",
+      "cevirisi": "orta",
+      "bos_mu": false
+    },
+    {
+      "no": 61,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "hard",
+      "cevirisi": "zor",
+      "bos_mu": false
+    },
+    {
+      "no": 62,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "normal",
+      "cevirisi": "normal",
+      "bos_mu": false
+    },
+    {
+      "no": 63,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Continue Last Tournament",
+      "cevirisi": "Son Turnuvaya Devam Et",
+      "bos_mu": false
+    },
+    {
+      "no": 64,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Start New Tournament",
+      "cevirisi": "Yeni Turnuva Başlat",
+      "bos_mu": false
+    },
+    {
+      "no": 65,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Starting a new tournament will overwrite your existing saved game.\nDo you wish to continue?",
+      "cevirisi": "Yeni bir turnuva başlatmak mevcut kayıtlı oyununun üzerine yazacak.\nDevam etmek istiyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 66,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Effects",
+      "cevirisi": "Efektler",
+      "bos_mu": false
+    },
+    {
+      "no": 67,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Shadow Quality",
+      "cevirisi": "Gölge Kalitesi",
+      "bos_mu": false
+    },
+    {
+      "no": 68,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Graphics Quality",
+      "cevirisi": "Grafik Kalitesi",
+      "bos_mu": false
+    },
+    {
+      "no": 69,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Low",
+      "cevirisi": "Düşük",
+      "bos_mu": false
+    },
+    {
+      "no": 70,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Medium",
+      "cevirisi": "Orta",
+      "bos_mu": false
+    },
+    {
+      "no": 71,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "High",
+      "cevirisi": "Yüksek",
+      "bos_mu": false
+    },
+    {
+      "no": 72,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Very High",
+      "cevirisi": "Çok Yüksek",
+      "bos_mu": false
+    },
+    {
+      "no": 73,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Strong Language",
+      "cevirisi": "Argo ve Küfür",
+      "bos_mu": false
+    },
+    {
+      "no": 74,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Conversation",
+      "cevirisi": "Masa Muhabbeti",
+      "bos_mu": false
+    },
+    {
+      "no": 75,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Difficulty",
+      "cevirisi": "Zorluk",
+      "bos_mu": false
+    },
+    {
+      "no": 76,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Subtitles",
+      "cevirisi": "Alt Yazılar",
+      "bos_mu": false
+    },
+    {
+      "no": 77,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "strictly business",
+      "cevirisi": "sadece iş",
+      "bos_mu": false
+    },
+    {
+      "no": 78,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "pleasantries",
+      "cevirisi": "hal hatır",
+      "bos_mu": false
+    },
+    {
+      "no": 79,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "shootin' the ****",
+      "cevirisi": "bok püsür muhabbeti",
+      "bos_mu": false
+    },
+    {
+      "no": 80,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Idle chit chat",
+      "cevirisi": "Havadan sudan",
+      "bos_mu": false
+    },
+    {
+      "no": 81,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "stfu",
+      "cevirisi": "sus amk",
+      "bos_mu": false
+    },
+    {
+      "no": 82,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "considerable cock and bull",
+      "cevirisi": "bolca palavra",
+      "bos_mu": false
+    },
+    {
+      "no": 83,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "chewing the fat",
+      "cevirisi": "çene çalma",
+      "bos_mu": false
+    },
+    {
+      "no": 84,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Chewin' the fat",
+      "cevirisi": "Çene çalma",
+      "bos_mu": false
+    },
+    {
+      "no": 85,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "chatty",
+      "cevirisi": "geveze",
+      "bos_mu": false
+    },
+    {
+      "no": 86,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Mum's the word",
+      "cevirisi": "Çıt yok",
+      "bos_mu": false
+    },
+    {
+      "no": 87,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The gift of gab",
+      "cevirisi": "Çenesi düşük",
+      "bos_mu": false
+    },
+    {
+      "no": 88,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "1",
+      "cevirisi": "1",
+      "bos_mu": false
+    },
+    {
+      "no": 89,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "2",
+      "cevirisi": "2",
+      "bos_mu": false
+    },
+    {
+      "no": 90,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "3",
+      "cevirisi": "3",
+      "bos_mu": false
+    },
+    {
+      "no": 91,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "4",
+      "cevirisi": "4",
+      "bos_mu": false
+    },
+    {
+      "no": 92,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "5",
+      "cevirisi": "5",
+      "bos_mu": false
+    },
+    {
+      "no": 93,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "6",
+      "cevirisi": "6",
+      "bos_mu": false
+    },
+    {
+      "no": 94,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The Player",
+      "cevirisi": "Oyuncu",
+      "bos_mu": false
+    },
+    {
+      "no": 95,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "SIDE POT:",
+      "cevirisi": "YAN POT:",
+      "bos_mu": false
+    },
+    {
+      "no": 96,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Split Pot!",
+      "cevirisi": "Pot Bölündü!",
+      "bos_mu": false
+    },
+    {
+      "no": 97,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "10 HIGH",
+      "cevirisi": "10 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 98,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "9 HIGH",
+      "cevirisi": "9 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 99,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "8 HIGH",
+      "cevirisi": "8 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 100,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "7 HIGH",
+      "cevirisi": "7 YÜKSEK",
+      "bos_mu": false
+    }
+  ]
+}

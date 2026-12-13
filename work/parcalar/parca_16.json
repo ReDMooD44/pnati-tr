@@ -1,0 +1,808 @@
+{
+  "parca_no": 16,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1501,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{enthused}Perhaps our newcomer would like to set the stakes for tonight's game?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1502,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Oh, just because you're the manager, you get to make the rules?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1503,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}That will be ten thousand. {sarcastic}I hope each of you brought your billfolds.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1504,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}I just see to it that everybody has a good time.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1505,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}Tonight's stakes will be ten thousand dollars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1506,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Manager? Ha, no, I am not under the employ of The Inventory.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1507,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}Tonight's buy in {sarcastic}is ten thousand dollars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1508,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{enthused}The game will be No Limit Texas Hold 'Em.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1509,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}I will periodically raise the blinds.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1510,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}May the best player win!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1511,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{upset1}I am sorry.  I do not have this money.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1512,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I did.  But Sasha has been very good lately.  {pleased1}And I wanted to get her gifts.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1513,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sad1}The money is gone.  {upset1}I have no choice...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1514,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "You gotta play!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1515,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I have no choice {pleased1}but to buy in with Sasha, {intimidating1}so I can keep honor.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1516,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I hope this is alright.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1517,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Ha, I see no problem with it!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1518,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "[doesnt have 10 thousand dollars to buy into the tourney] Oh... {annoyed1}uh... I couldn't fit my briefcase full of cash in these pants, on account of {Default1}my ample hind-bosom.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1519,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}[is putting glasses down as his buy in] But I do have these cool-cool-fady-shady Dangeresque glasses.  {default1}They're worth like five ten thousand dollars.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1520,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "[confirming everyone is cool with his glasses as buy in] {annoyed1}So {default1}we're good, right?  You guys bought that?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1521,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{suspicious}If nobody else has a problem with it, {sarcastic}Strong Bad will be buying in with collateral.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1522,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Chump change, I say. {angry1}Chump change!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1523,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Here ya go!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1524,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I have this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1525,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}It's...it's...beautiful.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1526,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic1}Would you settle for a travel pack of tissues and a half-eaten jar of maraschino cherries?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1527,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}Hmm. I do relish a good cherry.  {concerned}But I'm afraid there may be an issue of parity.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1528,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{confused1}I don't have any pears, either.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1529,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy1}Oh, I've also got thirty eight to forty K in uncut diamonds.  But how about my gun and badge?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1530,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic1}You know you can't put a price on a license to maim!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1531,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Very well.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1532,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}The player to eliminate Max from the game will receive a pistol {cocky}and a freelance police badge.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1533,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Remember kids, crime is an invitation to the crypt!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1534,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Congratulations, you are truly a world class cardsman with an icy cold stare!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1535,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "You have managed to best each of your opponents.  This is--",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1536,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Oh no.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1537,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Back, stand back!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1538,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Excuse me!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1539,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "It appears there has been a murrrder!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1540,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Just goes to show that ANYTHING can happen... at the INVENTORY!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1541,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Uh, you know there's an actual dead guy here?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1542,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{surprised}Oh, {happy}hello there!  {sarcastic}Another enthusiast, I presume?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1543,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{cocky}How good it is to see a fresh face {happy}here at The Inventory!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1544,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I imagine you're here for the card game with the fellows downstairs?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1545,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Let me lead you down there.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1546,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "A first timer, hmm? {cocky}I'm a bit more familiar with the...benefactions of the club.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1547,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}That key in your pocket is a real egg in one's beer, friend!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1548,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}The club was founded in 1919 in response to an early draft of the 18th Amendment.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1549,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Through...{concerned}back channels, it was learned that this {stern}vile piece of legislation would not only outlaw libations, but games and amusements that could also \"threaten the world-renowned determination and productivity of the American work-force.\"  Ha! Can you IMAGINE? Games OUTLAWED?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1550,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Nevertheless, this club has been here in secret ever since, just in case {stern}those \"in charge,\" get another bee in their bonnet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1551,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{happy}So, welcome, {sarcastic}and enjoy yourself.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1552,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "Ah, your table!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1553,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{sarcastic}Here is your game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1554,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "I've got five on it.  And by five {frustrated1}I mean a modest sum.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1555,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{worried1}The die has been cast.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1556,
+      "kaynak_dosya": "host_english.landb",
+      "konusmacı": "Host (Sunucu)",
+      "orijinal": "{concerned} Not to be confused with Bahamian Stud or Albequrque High-Low.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1557,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1558,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1559,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1560,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm out.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1561,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1562,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Thoughtful] I... fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1563,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "These are fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1564,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am out.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1565,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am folding.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1566,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Nope!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1567,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I don't think so.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1568,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ok,{aloof1} I fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1569,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Yeah, fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1570,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I'm folding!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1571,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1572,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1573,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok, I check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1574,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "All right, I check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1575,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1576,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I check this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1577,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "These are check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1578,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am not betting. But I do not quit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1579,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}All right, {happy1}I check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1580,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1581,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}I'll check that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1582,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Checking.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1583,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}Oooh, check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1584,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1585,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1586,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1587,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok.  I call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1588,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I will call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1589,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1590,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1591,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ok, I call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1592,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1593,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll call that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1594,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1595,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am betting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1596,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ohhh, I bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1597,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am bet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1598,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, I bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1599,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I bet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1600,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm betting.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

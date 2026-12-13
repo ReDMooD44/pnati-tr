@@ -1,0 +1,808 @@
+{
+  "parca_no": 34,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 3301,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}[To Heavy] So what do you do for fun, Heavy?",
+      "cevirisi": "{sarcastic1}[To Heavy] Eee, eğlenmek için ne yaparsın Heavy?",
+      "bos_mu": false
+    },
+    {
+      "no": 3302,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}Clean Sasha.  Use Sasha... {Stumped1}Clean Sasha again.",
+      "cevirisi": "{thinking1}Sasha'yı temizlerim.  Sasha'yı kullanırım... {Stumped1}Sasha'yı tekrar temizlerim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3303,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Proper maintenance is crucial.",
+      "cevirisi": "Düzenli bakım elzemdir.",
+      "bos_mu": false
+    },
+    {
+      "no": 3304,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}I also collect old coins--",
+      "cevirisi": "{pleased1}Ayrıca eski madeni para da toplarım--",
+      "bos_mu": false
+    },
+    {
+      "no": 3305,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}A fellow numismatist!",
+      "cevirisi": "{happy1}Vay, bir nümizmat meslektaş daha!",
+      "bos_mu": false
+    },
+    {
+      "no": 3306,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "...Of course you do.",
+      "cevirisi": "...Tabii ki öylesin.",
+      "bos_mu": false
+    },
+    {
+      "no": 3307,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Observing, casual] You have hands like young girl.",
+      "cevirisi": "[Observing, casual] Genç kız gibi ellerin var.",
+      "bos_mu": false
+    },
+    {
+      "no": 3308,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "What my hands may lack in trogoldytic brutishness, they make up for in dexterity.",
+      "cevirisi": "Ellerimin mağara adamı kabalığından yoksun olduğu kısmı, maharetle fazlasıyla telafi ediyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3309,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So you are more of sneaky, stabbing type.",
+      "cevirisi": "Demek sen daha çok sinsi, bıçaklayan tiptensin.",
+      "bos_mu": false
+    },
+    {
+      "no": 3310,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "In an extreme circumstance maybe; or if someone is being a real asshole.",
+      "cevirisi": "Çok ekstrem bir durumda belki; ya da biri tam bir göt kafalı gibi davranıyorsa.",
+      "bos_mu": false
+    },
+    {
+      "no": 3311,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I keep my eye on you.",
+      "cevirisi": "Gözüm üstünde.",
+      "bos_mu": false
+    },
+    {
+      "no": 3312,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No, sir, I wasn't implying...",
+      "cevirisi": "Hayır efendim, öyle bir şey ima etmiyordum...",
+      "bos_mu": false
+    },
+    {
+      "no": 3313,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Fuck.",
+      "cevirisi": "Siktir.",
+      "bos_mu": false
+    },
+    {
+      "no": 3314,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}You wear BLU sweater.",
+      "cevirisi": "{confused1}Sen BLU kazak giyiyorsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 3315,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Yep, pretty much all the time.  {sarcastic1}And I mean ALL the time.",
+      "cevirisi": "Aynen, neredeyse her zaman.  {sarcastic1}Hem de HER ZAMAN derken ciddiyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3316,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ask the wife.",
+      "cevirisi": "Hanıma sor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3317,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}What ARE you?",
+      "cevirisi": "{angry1}NESİN sen?",
+      "bos_mu": false
+    },
+    {
+      "no": 3318,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Haven't we been over this?  {sarcastic1}I know your head is the size of a grapefruit, but come on.",
+      "cevirisi": "Bunun üstünden geçmemiş miydik?  {sarcastic1}Kafanın greyfurt kadar olduğunu biliyorum ama yapma be.",
+      "bos_mu": false
+    },
+    {
+      "no": 3319,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}You are not scout. {thinking1}Maybe very tricky BLU spy. {Stumped1} Maybe... new class?",
+      "cevirisi": "{confused1}Sen Scout değilsin. {thinking1}Belki çok kurnaz BLU Spy. {Stumped1} Belki... yeni sınıf?",
+      "bos_mu": false
+    },
+    {
+      "no": 3320,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}Yes, I'm a new class.  I have a technical prowess beyond your wildest imagination.",
+      "cevirisi": "{psycho1}Evet, yeni bir sınıfım.  Hayal gücünün sınırlarını aşan teknik bir ustalığım var.",
+      "bos_mu": false
+    },
+    {
+      "no": 3321,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{shocked1}This is true?",
+      "cevirisi": "{shocked1}Bu doğru?",
+      "bos_mu": false
+    },
+    {
+      "no": 3322,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}I can use a keyboard to sabotage your team, steal your intelligence and mail order your sister to my goddamn doorstep {mocking1}all in an afternoon.",
+      "cevirisi": "{psycho1}Bir klavyeyle takımını sabote edebilir, istihbaratınızı çalabilir ve kız kardeşini postayla lanet kapıma kadar getirtebilirim; {mocking1}hem de tek bir öğleden sonrada.",
+      "bos_mu": false
+    },
+    {
+      "no": 3323,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Recognize.",
+      "cevirisi": "{mocking1}Saygı duy.",
+      "bos_mu": false
+    },
+    {
+      "no": 3324,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}So, is there a Mrs. Weapons Guy?",
+      "cevirisi": "{sarcastic1}Peki, bir Bayan Weapons Guy var mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3325,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No. Sasha is my only love.",
+      "cevirisi": "Hayır. Sasha tek aşkımdır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3326,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Sasha kills people, I presume.",
+      "cevirisi": "Sasha insanları öldürüyor, tahmin edeyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3327,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No. [She doesn't]",
+      "cevirisi": "Hayır. [She doesn't]",
+      "bos_mu": false
+    },
+    {
+      "no": 3328,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Oh?",
+      "cevirisi": "{confused1}Öyle mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3329,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}WE kill people.",
+      "cevirisi": "{intimidating1}BİZ insan öldürürüz.",
+      "bos_mu": false
+    },
+    {
+      "no": 3330,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Tycho, {confused1}this sweater is special equipment?",
+      "cevirisi": "Tycho, {confused1}bu kazak özel ekipman mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3331,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No, it's standard issue.  Since 1998.",
+      "cevirisi": "Hayır, standart donanım.  1998'den beri.",
+      "bos_mu": false
+    },
+    {
+      "no": 3332,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}You have no class-specific headgear?",
+      "cevirisi": "{confused1}Sınıfa özel başlığın yok mu?",
+      "bos_mu": false
+    },
+    {
+      "no": 3333,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}I've got a motorcycle helmet that gives me 100% defense against flesh-searing UV rays.",
+      "cevirisi": "{sarcastic1}Et kavuran UV ışınlarına karşı %100 savunma sağlayan bir motosiklet kaskım var.",
+      "bos_mu": false
+    },
+    {
+      "no": 3334,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}This sounds beneficial.",
+      "cevirisi": "{pleased1}Bu kulağa faydalı geliyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3335,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Especially for my skin.",
+      "cevirisi": "{mocking1}Özellikle cildim için.",
+      "bos_mu": false
+    },
+    {
+      "no": 3336,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{embarassed1}If I needed someone snuffed out, Heavy Weapons Guy, what's your going rate?",
+      "cevirisi": "{embarassed1}Birini ortadan kaldırmam gerekse, Heavy Weapons Guy, tarifen ne kadar?",
+      "bos_mu": false
+    },
+    {
+      "no": 3337,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Five hundred thousand US dollars.",
+      "cevirisi": "Beş yüz bin Amerikan doları.",
+      "bos_mu": false
+    },
+    {
+      "no": 3338,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{stunned1}Steep.",
+      "cevirisi": "{stunned1}Tuzluymuş.",
+      "bos_mu": false
+    },
+    {
+      "no": 3339,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Cash.",
+      "cevirisi": "Nakit.",
+      "bos_mu": false
+    },
+    {
+      "no": 3340,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}And you can do this...discreetly?",
+      "cevirisi": "{confused1}Peki bunu... sessiz sedasız halledebilir misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 3341,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{stumped1}Sasha {thinking1}not so discreet.",
+      "cevirisi": "{stumped1}Sasha {thinking1}pek sessiz değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 3342,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "That's fine actually.",
+      "cevirisi": "Aslında sorun değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 3343,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}Don't judge me.",
+      "cevirisi": "{pissed1}Beni yargılama.",
+      "bos_mu": false
+    },
+    {
+      "no": 3344,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So, Heavy, {sarcastic1}find any rare drops lately?",
+      "cevirisi": "Ee Heavy, {sarcastic1}son zamanlarda nadir bir ganimet düşürdün mü?",
+      "bos_mu": false
+    },
+    {
+      "no": 3345,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}When you get a kill, sometimes you get a present, right?",
+      "cevirisi": "{sarcastic1}Birini öldürdüğünde bazen hediye düşüyor, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3346,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}When I get kill, I get honor of team.",
+      "cevirisi": "{happy1}Ben adam öldürünce, takımın onurunu kazanırım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3347,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Sometimes I also get nightmares.  A man does not go home to his wife and children.",
+      "cevirisi": "Bazen kabuslar da görürüm.  Bir adam evine, karısına ve çocuklarına dönemez.",
+      "bos_mu": false
+    },
+    {
+      "no": 3348,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{embarassed1}[Awkward] Sooooo... no loot then.",
+      "cevirisi": "{embarassed1}[Awkward] Eeeee... ganimet yok yani.",
+      "bos_mu": false
+    },
+    {
+      "no": 3349,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{shocked1}Oh! You mean hat! {happy1}Yes, I love hats!  Sometimes, I get these.",
+      "cevirisi": "{shocked1}Ha! Şapka diyorsun! {happy1}Evet, şapkaları severim!  Bazen bunlardan bulurum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3350,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{ecstatic1}They are da best.",
+      "cevirisi": "{ecstatic1}Onlar en iyisi.",
+      "bos_mu": false
+    },
+    {
+      "no": 3351,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}You ever listen to music while you work, Heavy?",
+      "cevirisi": "{confused1}Çalışırken hiç müzik dinler misin Heavy?",
+      "bos_mu": false
+    },
+    {
+      "no": 3352,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Yes, I just buy new walkman.",
+      "cevirisi": "{happy1}Evet, yeni walkman aldım daha.",
+      "bos_mu": false
+    },
+    {
+      "no": 3353,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}What gets you in the killin' mood?  {psycho1}Ride of the Valkyries?  Icelandic death metal?",
+      "cevirisi": "{frustrated1}Seni öldürme havasına ne sokuyor?  {psycho1}Valkürlerin Uçuşu mu?  İzlanda death metali mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3354,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}I just get Huey Lewis tape.  {ecstatic1}He keep spirits up on battlefield.",
+      "cevirisi": "{happy1}Yeni Huey Lewis kaseti aldım.  {ecstatic1}Savaş alanında morali yüksek tutuyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3355,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{upset1}I am hungry for sandvich.",
+      "cevirisi": "{upset1}Canım sandviç istiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3356,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So order a \"sandvich,\" man. {sarcastic1}Your stomach sounds like a sarlacc or some ****.",
+      "cevirisi": "E bir \"sandvich\" söyle o zaman abi. {sarcastic1}Miden Sarlacc gibi gurulduyor ya da ne boksa işte.",
+      "bos_mu": false
+    },
+    {
+      "no": 3357,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{shocked1}I can not have sandvich. I become unstoppable killing machine.",
+      "cevirisi": "{shocked1}Sandviç yiyemem. Durdurulamaz ölüm makinesine dönüşürüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 3358,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{worried1}Yeah, maybe order a water?",
+      "cevirisi": "{worried1}Evet, bir su söylesen daha iyi olur sanki?",
+      "bos_mu": false
+    },
+    {
+      "no": 3359,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}Is best.",
+      "cevirisi": "{thinking1}En iyisi bu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3360,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}Blu man.",
+      "cevirisi": "{thinking1}BLU adam.",
+      "bos_mu": false
+    },
+    {
+      "no": 3361,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Tycho.",
+      "cevirisi": "Tycho.",
+      "bos_mu": false
+    },
+    {
+      "no": 3362,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}Tycho.  What college do you go to?  You are educated, no?",
+      "cevirisi": "{thinking1}Tycho.  Hangi üniversiteye gittin?  Eğitimlisin, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3363,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Actually...no.",
+      "cevirisi": "{confused1}Aslında... hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3364,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}No?",
+      "cevirisi": "{confused1}Hayır mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3365,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I studied at Gygax Polyhedral if you catch my drift.",
+      "cevirisi": "{mocking1}Gygax Polyhedral'da okudum, ne demek istediğimi anlarsın ya.",
+      "bos_mu": false
+    },
+    {
+      "no": 3366,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}I do not.  This is good school?",
+      "cevirisi": "{thinking1}Anlamadım.  İyi okul mu bu?",
+      "bos_mu": false
+    },
+    {
+      "no": 3367,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}The best.",
+      "cevirisi": "{mocking1}En iyisi.",
+      "bos_mu": false
+    },
+    {
+      "no": 3368,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}I went to Soviet College of Mines Farm and Science.  {pleased1}I have PhD in Russian Literature.",
+      "cevirisi": "{happy1}Ben Sovyet Maden, Tarım ve Bilim Koleji'ne gittim.  {pleased1}Rus Edebiyatı doktoram var.",
+      "bos_mu": false
+    },
+    {
+      "no": 3369,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}Do you use that in your line of work?",
+      "cevirisi": "{sarcastic1}Senin iş kolunda işe yarıyor mu bari?",
+      "bos_mu": false
+    },
+    {
+      "no": 3370,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}More than you think.",
+      "cevirisi": "{pleased1}Sandığından daha çok.",
+      "bos_mu": false
+    },
+    {
+      "no": 3371,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[To Tycho] You have woman?",
+      "cevirisi": "[To Tycho] Kadının var mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3372,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Not with me, no.",
+      "cevirisi": "Yanımda değil, hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3373,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm not holding her against her will though.  She can leave whenever she likes.",
+      "cevirisi": "Zorla tutmuyorum ama.  Ne zaman isterse gidebilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 3374,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}She is pretty?",
+      "cevirisi": "{confused1}Güzel mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3375,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Yeah!  Cute, glasses. {sarcastic1}Red hair.",
+      "cevirisi": "{exuberant1}Evet!  Tatlı, gözlüklü. {sarcastic1}Kızıl saçlı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3376,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{shocked1}[Gasp] She has the red hair?",
+      "cevirisi": "{shocked1}[Gasp] Saçları kızıl mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3377,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{worried1}No, no, no.  Heavy.  She is not on the other team.",
+      "cevirisi": "{worried1}Hayır, hayır, hayır.  Heavy.  O karşı takımda değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 3378,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{worried1}YOU DON'T HAVE TO KILL HER.",
+      "cevirisi": "{worried1}ONU ÖLDÜRMEK ZORUNDA DEĞİLSİN.",
+      "bos_mu": false
+    },
+    {
+      "no": 3379,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No... {ecstatic1}but I LOVE the red hair.",
+      "cevirisi": "Hayır... {ecstatic1}ama ben kızıl saça BAYILIRIM.",
+      "bos_mu": false
+    },
+    {
+      "no": 3380,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Well you can't have her, either.",
+      "cevirisi": "{frustrated1}Eh, ona da sahip olamazsın.",
+      "bos_mu": false
+    },
+    {
+      "no": 3381,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{embarassed1}Maybe we can work something out.",
+      "cevirisi": "{embarassed1}Belki bir orta yol bulabiliriz.",
+      "bos_mu": false
+    },
+    {
+      "no": 3382,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Heavy Weapons Guy, I bet you and I can talk Tetris.",
+      "cevirisi": "Heavy Weapons Guy, bahse girerim seninle Tetris muhabbeti yapabiliriz.",
+      "bos_mu": false
+    },
+    {
+      "no": 3383,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hmmph. Tetris is baby game.",
+      "cevirisi": "Hıh. Tetris bebek oyunu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3384,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Did you ever played Tetris Attack? That game does not mess.",
+      "cevirisi": "Hiç Tetris Attack oynadın mı? O oyunun şakası yoktur.",
+      "bos_mu": false
+    },
+    {
+      "no": 3385,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[To the player] Am I right?",
+      "cevirisi": "[To the player] Haklı değil miyim?",
+      "bos_mu": false
+    },
+    {
+      "no": 3386,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Why does everyone think I love this Tetris?  It is just stacking.",
+      "cevirisi": "Herkes neden şu Tetris'i sevdiğimi sanıyor?  Sadece üst üste dizmek.",
+      "bos_mu": false
+    },
+    {
+      "no": 3387,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You make a decent point.  It is just stacking.",
+      "cevirisi": "Mantıklı bir noktaya değindin.  Sadece üst üste dizmek.",
+      "bos_mu": false
+    },
+    {
+      "no": 3388,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}Hey Heavy, I bet you and I can talk Tetris.",
+      "cevirisi": "{sarcastic1}Hey Heavy, bahse girerim seninle Tetris muhabbeti yapabiliriz.",
+      "bos_mu": false
+    },
+    {
+      "no": 3389,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}Hmmph. Tetris is baby game.",
+      "cevirisi": "{pleased1}Hıh. Tetris bebek oyunu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3390,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}You ever play Tetris Attack? {psycho1}That game keeps it hood.",
+      "cevirisi": "{frustrated1}Hiç Tetris Attack oynadın mı? {psycho1}O oyun harbi sokak işi serttir.",
+      "bos_mu": false
+    },
+    {
+      "no": 3391,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}[To the player] Am I right?",
+      "cevirisi": "{mocking1}[To the player] Haklı değil miyim?",
+      "bos_mu": false
+    },
+    {
+      "no": 3392,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}Why does everyone think I love this Tetris?  {confused1}It is just stacking.",
+      "cevirisi": "{angry1}Herkes neden şu Tetris'i sevdiğimi sanıyor?  {confused1}Sadece üst üste dizmek.",
+      "bos_mu": false
+    },
+    {
+      "no": 3393,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}You make a decent point.  It is just stacking.",
+      "cevirisi": "{confused1}Mantıklı bir noktaya değindin.  Sadece üst üste dizmek.",
+      "bos_mu": false
+    },
+    {
+      "no": 3394,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Humor me for a moment.  I'd like to talk Tetris Attack.",
+      "cevirisi": "{mocking1}Bir saniye suyuma git.  Tetris Attack hakkında konuşmak istiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3395,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ok.",
+      "cevirisi": "Tamam.",
+      "bos_mu": false
+    },
+    {
+      "no": 3396,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Imagine you are in a pit.",
+      "cevirisi": "{mocking1}Bir çukurda olduğunu hayal et.",
+      "bos_mu": false
+    },
+    {
+      "no": 3397,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Gravel Pit?",
+      "cevirisi": "{confused1}Gravel Pit mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3398,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Stay with me.  The crushing weight of stone blocks rains down upon you.",
+      "cevirisi": "{frustrated1}Beni takip et.  Taş blokların ezici ağırlığı üstüne yağıyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3399,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}Your life depends on your ability to destroy these blocks.",
+      "cevirisi": "{pissed1}Hayatın bu blokları yok etme becerine bağlı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3400,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{stumped1}I can imagine this.",
+      "cevirisi": "{stumped1}Bunu hayal edebiliyorum.",
+      "bos_mu": false
+    }
+  ]
+}

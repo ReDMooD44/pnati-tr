@@ -1,0 +1,808 @@
+{
+  "parca_no": 22,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 2101,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "That pot is like {angry1}half of the gross domestic product of Strongbadia. {default1}And our chief export {happy1}potash.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2102,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{excited0}Ooh, I could buy a new compy with that pot.  One with a half-core processor.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2103,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{psycho1}The gauntlet hath been thrown the **** DOWN.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2104,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Best to not be pushed around.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2105,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Peace out.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2106,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "See ya around.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2107,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Man, if I were you I'd be sweating hate.{psycho1} It would froth from my mouth and nose. It would be like that movie, \"There Will Be Froth.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2108,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Maybe you could circle 'round for some Poker Tips later?  Cool, cool.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2109,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Out, huh? {sarcastic1}What's next for ya?  Curl up with an adventure game, perhaps? {mocking1}Or are you just headed straight to a brothel?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2110,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devastated1}Ugh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2111,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{frustrated1}Filth.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2112,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pissed1}God Damnit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2113,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{frustrated1}Jesus jumped up {pissed1}CHRIST.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2114,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pissed1}Aw, ****.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2115,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pissed1}Hell no.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2116,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stunned1}Whoa!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2117,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Damn!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2118,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}****!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2119,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{mocking1}Yowza!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2120,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Yeah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2121,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{mocking1}Twist!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2122,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "GG. {sarcastic1}Whaddya say you and I roll out, stop by the OG -- your treat -- and then drop the rest of that money on some new procs?  {mocking1}They got the spinners on there now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2123,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Tight, lets go.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2124,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Well, Strong Bad didn't win, {sarcastic1}which pleases me. {mocking1} He needs to be taken down a peg.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2125,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Well, I suppose the other potential outcomes of this tourney had this money being spent on corndogs, 8-bit video games or bullets.  {dejected1}All worthy purchases, actually.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2126,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "I have to say, I appreciate your restraint.  {sarcastic1}Gabriel would be showing me his balls right now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2127,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused1}Unless you're about to do that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2128,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Well done! {mocking1}Your victory is quite an achievement given this game's impeccable AI programming.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2129,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{psycho1}Look who's wearing the daddy pants.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2130,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{psycho1}That'll do cards.  That'll do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2131,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{psycho1}Those cards WILL do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2132,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Good hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2133,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "An ostentatious sum.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2134,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{aloof1}Don't say ostentatious.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2135,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "I like it!  The word ostentatious is ITSELF ostentatious!  Man, I'm gonna think about this all day.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2136,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Think of all the games, occult artifacts and trips to the petting zoo {exuberant1}that could be bought with that pot...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2137,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pissed0}Oh, so that's how it's going to be, huh?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2138,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{default0}You should know that my first response to an inveterate raiser {frustrated0}is to shove chips down his or her throat until they {pissed1}**** like a slot machine.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2139,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "I guess you don't **** around.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2140,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Savory.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2141,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{sarcastic1}Juicy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2142,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stunned1}Damn, son!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2143,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{pissed1}F-ing A.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2144,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stunned1}**** hot!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2145,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Bold.  {psycho1}I endorse your strategy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2146,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Alright.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2147,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Hmm.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2148,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{psycho1}Interesting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2149,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Hmph.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2150,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[if player folds] That's pretty much what a loser would do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2151,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[if player folds] That's cool.  If you're concerned with{angry1} NOT impressing the ladies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2152,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[if player folds] Wow, impressive folding something face.  {scheming1}Can I get you to fold my laundry.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2153,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Folding like origami, huh?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2154,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{mocking1}I wouldn't classify folding as \"balla' behavior.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2155,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{mocking1}Pacifism is sometimes a viable option.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2156,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish0}Oooooh, that's what I'm talking about!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2157,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{devilish0}I hope this ends in a shootout!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2158,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[If someone else calls a big bet] I totally would have called that bet for twice as much.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2159,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[If someone else calls a big bet] If you love your cards so much why don't you MARRY THEM and have three kids and not give the middle one enough attention.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2160,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[Response to player check] Watch out everyone! Huge check!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2161,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[Response to player check] You keep checking and {happy1}I'll keep checking out the layyyyydays.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2162,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[Response to player check] Thank God you're here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2163,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[Response to player check] You must have CHECKED your coolness at the door. {Happy1}Huh? Huuh?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2164,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{mocking1}Easy there, don't want to hurt yourself.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2165,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Check! {mocking1}Wow! What a move!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2166,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Checking is lame.  {mocking1}Unless you are Czech.  {sarcastic1}Which I would find amusing.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2167,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[generic] OK.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2168,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[generic] OK...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2169,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{thinking1}[generic] Hmm...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2170,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{thinking1}[generic] Interesting...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2171,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[generic] Heh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2172,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}Come on... Come on....",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2173,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{stern1}Come on... Come on....",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2174,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}I lose? [Confused]{confused1} I do not understand this burning I feel.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2175,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "No! This is why I settle argument with GUNS,{angry1} not lucky cards.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2176,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Well, that was unpleasant.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2177,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{dejected1}Ugh, I needed that one.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2178,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "[To player] I owe, man.  {dejected1}I owe money to some very bad people.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2179,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{frustrated1}If I bend over to pick up this chip off the floor, are you going to bury your entire foot in my ass?  This is an honest question.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2180,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{aloof1}Ohhh so THOSE are the sorts of cards I'm supposed to have.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2181,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{Stern1}Hey, no fair, you're playing for reals!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2182,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[lose w/ great hand, big pot]NO! NO! NO! Plain old simple, middle-American values NO.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2183,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[lose w/ great hand, big pot]CHEAT! YOU ARE THE CHEAT!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2184,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[opponent had shit cards and won]I just hate you so much.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2185,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}[opponent had shit cards and won]That's just great. Tooooootal crap.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2186,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[folding]These cards suck harder than the King of Town at the bottom of a seventy-two ounce melt-shake.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2187,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[folding]I'm not even going to dignify these cards with my sweet touch in order to fold them.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2188,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[folding]These cards are like the ladies: they wish {happy1}they were getting played by me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2189,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[folding]Maybe Homestar would be dumb enough to play these.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2190,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[folding][Singing] I'm gonna fold these real easily...or they're gonnagonna make me real queasily.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2191,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[folding]No way, man.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2192,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[folding]These aren’t awesome.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2193,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[folding]I’m gonna fold and then sit here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2194,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[folding]Uhhh no. Uhhh no. Uh no.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2195,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[getting bad hole cards consec.]Come oooooon! These cards is bloke.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2196,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[getting bad hole cards consec.]I guess cheating is cool. {scheming1}You want to make sure I don’t win every hand by giving me crap cards every time.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2197,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[getting bad hole cards consec.]Don’t worry about me not playing guys, {happy1}I’m going to keep folding so you don't have to! You can thank me later.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2198,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[getting bad hole cards consec.]This sucks.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2199,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[getting bad hole cards consec.]Hey, look, {angry1}more cards that smell like week-old  dump cake!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2200,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[bad flop]Ohhhh... it's the worst three cards I ever sawww!",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

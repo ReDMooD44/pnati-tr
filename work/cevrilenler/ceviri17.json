@@ -1,0 +1,808 @@
+{
+  "parca_no": 17,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1601,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Oh, I bet.",
+      "cevirisi": "{sarcastic1}Ooh, bahis yapıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1602,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm gonna bet!",
+      "cevirisi": "Bahis yapacağım!",
+      "bos_mu": false
+    },
+    {
+      "no": 1603,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok, I bet.",
+      "cevirisi": "Tamam, bahis yapıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1604,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Raise.",
+      "cevirisi": "Artır.",
+      "bos_mu": false
+    },
+    {
+      "no": 1605,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am raising.",
+      "cevirisi": "Artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1606,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, I raise.",
+      "cevirisi": "Evet, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1607,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "All right, I raise.",
+      "cevirisi": "Pekâlâ, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1608,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Raising!",
+      "cevirisi": "Artırıyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1609,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm raising.",
+      "cevirisi": "Artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1610,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Oh, I raise.",
+      "cevirisi": "Ooh, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1611,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "All in.",
+      "cevirisi": "Rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 1612,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm all in.",
+      "cevirisi": "Rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1613,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I bet all of it.",
+      "cevirisi": "Hepsini ortaya koyuyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1614,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes, I am all in.",
+      "cevirisi": "Evet, rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1615,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Heavy goes all in.",
+      "cevirisi": "Heavy rest çekiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 1616,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I bet all chips.",
+      "cevirisi": "Tüm fişleri sürüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1617,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I go all in.",
+      "cevirisi": "Rest diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1618,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}All in.",
+      "cevirisi": "{happy1}Rest.",
+      "bos_mu": false
+    },
+    {
+      "no": 1619,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I'm betting it all.",
+      "cevirisi": "{happy1}Hepsini basıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1620,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Okie dokie smokey, I'm all in.",
+      "cevirisi": "{sarcastic1}Tamamdır koçum, rest çekiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1621,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Time to go all in.",
+      "cevirisi": "{aloof1}Rest çekme vakti.",
+      "bos_mu": false
+    },
+    {
+      "no": 1622,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}I'm doing it. All in!",
+      "cevirisi": "{devilish1}Yapıyorum bunu. Rest!",
+      "bos_mu": false
+    },
+    {
+      "no": 1623,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Watch out, I'm all in!",
+      "cevirisi": "{devilish1}Sıkı durun, rest çekiyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1624,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}[Sassy]  I'm alllllllllll in. {happy1} I'm also all lagomorph.  {incredulous1}Mostly.",
+      "cevirisi": "{sarcastic1}[Sassy]  Reeeeeeest çekiyorum. {happy1} Ayrıca tepeden tırnağa tavşansıyım.  {incredulous1}Çoğunlukla.",
+      "bos_mu": false
+    },
+    {
+      "no": 1625,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok.",
+      "cevirisi": "Tamam.",
+      "bos_mu": false
+    },
+    {
+      "no": 1626,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok...",
+      "cevirisi": "Tamam...",
+      "bos_mu": false
+    },
+    {
+      "no": 1627,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Max:",
+      "cevirisi": "Max:",
+      "bos_mu": false
+    },
+    {
+      "no": 1628,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Interesting...",
+      "cevirisi": "İlginç...",
+      "bos_mu": false
+    },
+    {
+      "no": 1629,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Heh.",
+      "cevirisi": "Heh.",
+      "bos_mu": false
+    },
+    {
+      "no": 1630,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Hmm...",
+      "cevirisi": "Hmm...",
+      "bos_mu": false
+    },
+    {
+      "no": 1631,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{Stern1}Yuck!",
+      "cevirisi": "{Stern1}Öğk!",
+      "bos_mu": false
+    },
+    {
+      "no": 1632,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Since I can't choose between all the horrific things I want to do to these cards, {happy1}I suppose I'll just fold.",
+      "cevirisi": "{devilish1}Bu kartlara yapmak istediğim korkunç şeyler arasında seçim yapamadığım için, {happy1}sanırım sadece pas diyeceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1633,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}At least real garbage has the potential to contain corndog scraps or incriminating DNA. {happy1}Sometimes a combination of both!",
+      "cevirisi": "{stern1}En azından gerçek çöplerin içinde sosisli artığı ya da suç kanıtı DNA çıkma ihtimali vardır. {happy1}Bazen ikisi birden!",
+      "bos_mu": false
+    },
+    {
+      "no": 1634,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Maybe I'll just shoot these cards.",
+      "cevirisi": "Belki de bu kartları kurşuna dizerim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1635,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Didn't they make you check your gun at the door?",
+      "cevirisi": "Kapıda silahını emanete bırakmanı istemediler mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 1636,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "My gun's impossible to find and I'm an over-enthusiastic frisk-ee.",
+      "cevirisi": "Silahımı bulmak imkânsızdır, üstelik üstüm aranırken fazla hevesli davranırım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1637,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Phhhhhbt. [Makes a raspberry/fart noise]",
+      "cevirisi": "{stern1}Pırrrrt. [Makes a raspberry/fart noise]",
+      "bos_mu": false
+    },
+    {
+      "no": 1638,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}There's something about the rotting, acrid smell of bad hole cards that makes me want to bet huge.  {aloof1}But I'll fold.",
+      "cevirisi": "{sarcastic1}Kötü el kartlarının o çürümüş, geniz yakan kokusu içimde devasa bahis oynama isteği uyandırıyor.  {aloof1}Ama pas diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1639,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Flint Paper once told me, and I quote, {sarcastic1}\"bad cards are no reason to get beaten up by a bunch'a humps.\"",
+      "cevirisi": "Flint Paper bana bir keresinde, aynen aktarıyorum, {sarcastic1}\"kötü kartlar bir sürü hödükten dayak yemek için sebep değildir\" demişti.",
+      "bos_mu": false
+    },
+    {
+      "no": 1640,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}I raise! I raise it all! {worried1}No wait, this is a gruesome hand. {happy1}I fold.",
+      "cevirisi": "{devilish1}Artırıyorum! Hepsini artırıyorum! {worried1}Yok dur, bu korkunç bir el. {happy1}Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1641,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{Stern1}What a depressing run of bad cards.  It's enough to make me gorge myself on pub cheese or commit a federal offense.",
+      "cevirisi": "{Stern1}Ne iç karartıcı bir kötü kart serisi. İnsanı bar peynirine gömülmeye ya da federal suç işlemeye iter.",
+      "bos_mu": false
+    },
+    {
+      "no": 1642,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'd be bored to tears from getting unplayble hands {sarcastic1}if I didn't blackout every couple of minutes and forget why I was here.",
+      "cevirisi": "Oynanamaz eller gelip durduğu için sıkıntıdan ağlayabilirdim, {sarcastic1}tabii birkaç dakikada bir bilincimi kaybedip buraya niye geldiğimi unutmasaydım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1643,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I actually like getting unplayable cards -- it gives me time to daydream of busty women and all of my favorite breakfast cereals that have been recalled due to digestive safety concerns.",
+      "cevirisi": "{happy1}Aslında oynanamaz kartlar gelmesi hoşuma gidiyor; iri göğüslü kadınları ve sindirim sağlığı gerekçesiyle piyasadan toplatılan en sevdiğim kahvaltılık gevrekleri hayal etmek için vaktim oluyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 1644,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sad1}Oooh!  These cards actually smell like detritus!",
+      "cevirisi": "{sad1}Öf! Bu kartlar bildiğin çürük döküntü kokuyor!",
+      "bos_mu": false
+    },
+    {
+      "no": 1645,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}If I was capable of lucid frustration I'd take the dealer out into the alley and give'im what for.",
+      "cevirisi": "{happy1}Aklı başında sinirlenebilme yetim olsaydı krupiyeyi arka sokağa çekip ağzını burnunu dağıtırdım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1646,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}What a flop! {suspicious1}It burns my eyes worse than when I dipped my aviators in sodium hydroxide!",
+      "cevirisi": "{incredulous1}Bu ne biçim Flop be! {suspicious1}Gözlerimi, pilot gözlüklerimi sodyum hidroksite daldırdığım zamankinden daha fena yakıyor!",
+      "bos_mu": false
+    },
+    {
+      "no": 1647,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I haven't seen a flop that bad since Sam tossed Waldo the Walrus Worthington out a six-story window.",
+      "cevirisi": "{sarcastic1}Sam'in \"Mors\" Waldo Worthington'ı altıncı kattan aşağı attığından beri bu kadar kötü bir Flop görmemiştim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1648,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ha! That flop makes me want to kill myself.  Or {devilish1}pack my stomach full of salt water taffy.",
+      "cevirisi": "{happy1}Ha! Bu Flop yüzünden kendimi öldüresim geldi. Ya da {devilish1}midemi tıka basa tuzlu karamel şekeriyle doldurasım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1649,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{suspicious1}Well these cards were going to buy me unspeakable amounts of vice before{angry1} those hit the table.",
+      "cevirisi": "{suspicious1}Valla bu kartlar bana akıl almaz miktarda ahlaksızlık satın alacaktı, ta ki{angry1} şunlar masaya inene kadar.",
+      "bos_mu": false
+    },
+    {
+      "no": 1650,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{Sad1}Aww man, I fold.  These were good ones, too.",
+      "cevirisi": "{Sad1}Ah be, pas. Bunlar da iyi kartlardı hâlbuki.",
+      "bos_mu": false
+    },
+    {
+      "no": 1651,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}That card ruined my day like a bad rash between my...{aloof1}ears.",
+      "cevirisi": "{stern1}O kart günümü mahvetti, tıpkı...{aloof1} kulaklarımın arasındaki o fena pişik gibi.",
+      "bos_mu": false
+    },
+    {
+      "no": 1652,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Aww shucks, fold.",
+      "cevirisi": "{sarcastic1}Hay aksi, pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1653,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}[Gasp with delight] {aloof1}Fold!",
+      "cevirisi": "{happy1}[Gasp with delight] {aloof1}Pas!",
+      "bos_mu": false
+    },
+    {
+      "no": 1654,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Oooh NOW I get to fold!",
+      "cevirisi": "{happy1}Oooh, ŞİMDİ pas diyebilirim işte!",
+      "bos_mu": false
+    },
+    {
+      "no": 1655,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}It's entirely out of character for me to walk away from a scrape with multiple foes.",
+      "cevirisi": "{aloof1}Birden fazla düşmanla kavgadan kaçmak hiç karakterime uymuyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 1656,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "In this rare instance might be more fun to watch others slug it out than to participate.",
+      "cevirisi": "Bu nadir durumda, bizzat dalmaktansa başkalarının birbirini pataklamasını izlemek daha eğlenceli olabilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 1657,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "How about you guys just play?{sarcastic1} I'm going to sit back and watch like I'm at an underground stote fight.",
+      "cevirisi": "Siz kendi aranızda oynasanıza?{sarcastic1} Ben arkama yaslanıp yeraltı gelincik dövüşündeymişim gibi izleyeceğim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1658,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Well if everyone's going to play it's going to be a lot harder to win through blind luck.",
+      "cevirisi": "{stern1}Eh, herkes oynayacaksa kör talihle kazanmak çok daha zor olacak.",
+      "bos_mu": false
+    },
+    {
+      "no": 1659,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "What do you think I am, made of money?",
+      "cevirisi": "Beni ne sanıyorsun, paradan mı yapıldım ben?",
+      "bos_mu": false
+    },
+    {
+      "no": 1660,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No, you are made of fur and rabbit.",
+      "cevirisi": "Hayır, sen kürkten ve tavşandan yapılmasın.",
+      "bos_mu": false
+    },
+    {
+      "no": 1661,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Remember that part of him IS actually made of money] Actually, my small intestine IS clogged with a roll of Sacajawea dollars I wanted to smuggle into Canada...",
+      "cevirisi": "[Remember that part of him IS actually made of money] Aslında ince bağırsağım Kanada'ya kaçırmak istediğim bir rulo Sacajawea dolarıyla tıkalı...",
+      "bos_mu": false
+    },
+    {
+      "no": 1662,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Nope, {sarcastic1}I've got to save some money to feed my crippling circus peanut addiction.",
+      "cevirisi": "Yok, {sarcastic1}beni bitiren o sirk fıstığı şekeri bağımlılığımı beslemek için biraz para biriktirmem lazım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1663,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{shocked1}What sort of degenerate gambler {stern1}do you think I am?",
+      "cevirisi": "{shocked1}Beni nasıl bir sefil kumarbaz {stern1}sanıyorsun sen?",
+      "bos_mu": false
+    },
+    {
+      "no": 1664,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I do not know.",
+      "cevirisi": "Ben bilmem.",
+      "bos_mu": false
+    },
+    {
+      "no": 1665,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm not sure.",
+      "cevirisi": "Emin değilim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1666,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Uhh...the calling sort?",
+      "cevirisi": "Eee... gören cinsinden?",
+      "bos_mu": false
+    },
+    {
+      "no": 1667,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "The reckless and forgetful sort! I call!",
+      "cevirisi": "Pervasız ve unutkan cinsinden! Görüyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1668,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Hmm, I'm going to fold.  {happy1}I'm saving up for a fancy pair of loris hair ear warmers.",
+      "cevirisi": "{confused1}Hmm, pas diyorum.  {happy1}Loris tüyünden şık bir kulaklık için para biriktiriyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1669,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}Oh, it's only money...{devilish1}that I could use to buy Mexican fireworks!",
+      "cevirisi": "{worried1}Aman, alt tarafı para...{devilish1} Meksika havai fişeği alabileceğim para!",
+      "bos_mu": false
+    },
+    {
+      "no": 1670,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Mexican wrestling fireworks?  Illegal in forty-two states.",
+      "cevirisi": "Meksika güreşi havai fişekleri mi? Kırk iki eyalette yasak onlar.",
+      "bos_mu": false
+    },
+    {
+      "no": 1671,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Take it.",
+      "cevirisi": "{aloof1}Al senin olsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 1672,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}You can have it!",
+      "cevirisi": "{aloof1}Senin olsun!",
+      "bos_mu": false
+    },
+    {
+      "no": 1673,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}I want you to have all that beautiful money.",
+      "cevirisi": "{incredulous1}O güzelim paranın hepsi senin olsun istiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1674,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You can have the pot {sarcastic1}if you promise to do something nice with it, like burn it in a barrel to warm the heart of a lovable hobo.",
+      "cevirisi": "Pot senin olsun, {sarcastic1}tabii onunla güzel bir şey yapacağına söz verirsen; mesela sevimli bir evsizin içini ısıtmak için varilde yakmak gibi.",
+      "bos_mu": false
+    },
+    {
+      "no": 1675,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll check too.",
+      "cevirisi": "Ben de kontrol diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1676,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Checking, {happy1}it's the cool thing to do!",
+      "cevirisi": "Kontrol, {happy1}havalı olan bu!",
+      "bos_mu": false
+    },
+    {
+      "no": 1677,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}Cheeeeck. [Like a zombie]",
+      "cevirisi": "{incredulous1}Kontroooool. [Like a zombie]",
+      "bos_mu": false
+    },
+    {
+      "no": 1678,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm in.",
+      "cevirisi": "Varım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1679,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}I can't stand to be left out.",
+      "cevirisi": "{worried1}Dışlanmaya hiç dayanamam.",
+      "bos_mu": false
+    },
+    {
+      "no": 1680,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm in and {happy1}tingling with excitment.",
+      "cevirisi": "Varım ve {happy1}heyecandan kıpır kıpırım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1681,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I'm in like Florence Nightingale.",
+      "cevirisi": "{happy1}Florence Nightingale gibi varım.",
+      "bos_mu": false
+    },
+    {
+      "no": 1682,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sad1}Aww... I hate to call without the thrill of financial recklessness.",
+      "cevirisi": "{sad1}Öf... Finansal pervasızlığın heyecanı olmadan görmekten nefret ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1683,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Call! There's the financial recklessness I crave!",
+      "cevirisi": "{devilish1}Görüyorum! İşte aradığım finansal pervasızlık bu!",
+      "bos_mu": false
+    },
+    {
+      "no": 1684,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sad1}I hate the responsibilty that comes along with fiscal capabilities!{happy1} I call!",
+      "cevirisi": "{sad1}Mali imkânların getirdiği sorumluluktan nefret ediyorum!{happy1} Görüyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 1685,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Alright, it's time to expose our...{aloof1}cards.",
+      "cevirisi": "{stern1}Pekâlâ, artık açıp gösterme vakti...{aloof1} kartlarımızı.",
+      "bos_mu": false
+    },
+    {
+      "no": 1686,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}I hope you can beat five nines!",
+      "cevirisi": "{devilish1}Umarım beş tane dokuzluyu yenebilirsin!",
+      "bos_mu": false
+    },
+    {
+      "no": 1687,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Whenever I hear the word \"showdown,\"{happy1} my trigger finger does a tiny dance!",
+      "cevirisi": "{devilish1}Ne zaman \"hesaplaşma\" lafını duysam,{happy1} tetik parmağım minik bir dans ediyor!",
+      "bos_mu": false
+    },
+    {
+      "no": 1688,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Okey dokey, I call.",
+      "cevirisi": "{happy1}Tamamdır, görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1689,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I love to call like I love to receive calls from the commissioner after reducing a gang of hedge fun mangers to a bloody and bruised heap of tears.",
+      "cevirisi": "{happy1}Görmeye bayılırım, tıpkı bir çete serbest fon yöneticisini kan revan içinde ağlayan bir yığına çevirdikten sonra komiserden telefon almaya bayıldığım gibi.",
+      "bos_mu": false
+    },
+    {
+      "no": 1690,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Even on a paltry freelance salary, {happy1}I can call bets like this all day.",
+      "cevirisi": "Üç kuruşluk serbest polis maaşıyla bile, {happy1}böyle bahisleri akşama kadar görürüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 1691,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual, Quick] Bet.",
+      "cevirisi": "[Casual, Quick] Bahis.",
+      "bos_mu": false
+    },
+    {
+      "no": 1692,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual, Quick] I bet.",
+      "cevirisi": "[Casual, Quick] Bahis yapıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1693,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual and Quick] Call.",
+      "cevirisi": "[Casual and Quick] Gör.",
+      "bos_mu": false
+    },
+    {
+      "no": 1694,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual and Quick]I call.",
+      "cevirisi": "[Casual and Quick]Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1695,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual and Quick] Check.",
+      "cevirisi": "[Casual and Quick] Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 1696,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual and Quick]I check.",
+      "cevirisi": "[Casual and Quick]Kontrol diyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 1697,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual and Quick] Fold.",
+      "cevirisi": "[Casual and Quick] Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 1698,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual and Quick]I'm out.",
+      "cevirisi": "[Casual and Quick]Çekildim.",
+      "bos_mu": false
+    },
+    {
+      "no": 1699,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Let's make it interesting! {devilish1}Like playing Russian Roulette with a crossbow!",
+      "cevirisi": "{aloof1}İşleri biraz renklendirelim! {devilish1}Arbaletle Rus Ruleti oynamak gibi!",
+      "bos_mu": false
+    },
+    {
+      "no": 1700,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Strike first and go for the throat!",
+      "cevirisi": "İlk sen vur ve doğrudan boğazına yapış!",
+      "bos_mu": false
+    }
+  ]
+}

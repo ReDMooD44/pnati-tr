@@ -1,0 +1,398 @@
+{
+  "yildizli_parcalar": {
+    "parca_01.json": [
+      {
+        "no": 79,
+        "metin": "shootin' the ****"
+      }
+    ],
+    "parca_05.json": [
+      {
+        "no": 460,
+        "metin": "You want to get up there, and just sway in the ****ing wind."
+      }
+    ],
+    "parca_06.json": [
+      {
+        "no": 539,
+        "metin": "I got a regimen, yo.  {psycho1}I keep them ****s MOIST."
+      },
+      {
+        "no": 545,
+        "metin": "{dejected1}****."
+      },
+      {
+        "no": 562,
+        "metin": "So order a \"sandvich,\" man. {sarcastic1}Your stomach sounds like a sarlacc or some ****."
+      }
+    ],
+    "parca_08.json": [
+      {
+        "no": 750,
+        "metin": "{frustrated1}[Dismissive, almost to himself] ******* chuwero."
+      }
+    ],
+    "parca_09.json": [
+      {
+        "no": 826,
+        "metin": "{sarcastic1}In Strong Badia? Somewhere between an old tire and a pile of dog****?"
+      }
+    ],
+    "parca_14.json": [
+      {
+        "no": 1328,
+        "metin": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simp"
+      },
+      {
+        "no": 1331,
+        "metin": "These cards is **** hot.  {frustrated1}And I will bet accordingly."
+      },
+      {
+        "no": 1355,
+        "metin": "[Big raise] Raise.  {mocking1}That's no moon, **********ers."
+      }
+    ],
+    "parca_20.json": [
+      {
+        "no": 1906,
+        "metin": "{mocking1}**** son, I got that."
+      },
+      {
+        "no": 1908,
+        "metin": "{frustrated1}**** me running! I'll call."
+      },
+      {
+        "no": 1914,
+        "metin": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simp"
+      },
+      {
+        "no": 1917,
+        "metin": "These cards is **** hot.  {frustrated1}And I will bet accordingly."
+      },
+      {
+        "no": 1939,
+        "metin": "[Big raise] Raise.  {mocking1}That's no moon, **********ers."
+      }
+    ],
+    "parca_22.json": [
+      {
+        "no": 2103,
+        "metin": "{psycho1}The gauntlet hath been thrown the **** DOWN."
+      },
+      {
+        "no": 2114,
+        "metin": "{pissed1}Aw, ****."
+      },
+      {
+        "no": 2118,
+        "metin": "{sarcastic1}****!"
+      },
+      {
+        "no": 2138,
+        "metin": "{default0}You should know that my first response to an inveterate raiser {frustrated0}is to shove chips down his or her "
+      },
+      {
+        "no": 2139,
+        "metin": "I guess you don't **** around."
+      },
+      {
+        "no": 2144,
+        "metin": "{stunned1}**** hot!"
+      }
+    ],
+    "parca_24.json": [
+      {
+        "no": 2384,
+        "metin": "{frustrated1}The **** you will."
+      }
+    ],
+    "parca_26.json": [
+      {
+        "no": 2518,
+        "metin": "{mocking1}**** son, I got that."
+      },
+      {
+        "no": 2520,
+        "metin": "{frustrated1}**** me running! I'll call."
+      },
+      {
+        "no": 2525,
+        "metin": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simp"
+      },
+      {
+        "no": 2528,
+        "metin": "These cards is **** hot.  {frustrated1}And I will bet accordingly."
+      },
+      {
+        "no": 2547,
+        "metin": "[Big raise] Raise.  {mocking1}That's no moon, **********ers."
+      }
+    ],
+    "parca_28.json": [
+      {
+        "no": 2778,
+        "metin": "{sarcastic1}In Strong Badia? Somewhere between an old tire and a pile of dog****?"
+      }
+    ],
+    "parca_29.json": [
+      {
+        "no": 2825,
+        "metin": "{frustrated1}[Dismissive, almost to himself] ******* chuwero."
+      }
+    ],
+    "parca_31.json": [
+      {
+        "no": 3012,
+        "metin": "I'm not sure what I did deserve these cards. ...{dejected1}Perhaps calling that lady a mega**** yesterday has had some k"
+      },
+      {
+        "no": 3014,
+        "metin": "{frustrated1}This is like when you draw like nine mana in a ****ing row.  {worried1}Anybody?"
+      },
+      {
+        "no": 3015,
+        "metin": "{pissed1}**** this ****."
+      },
+      {
+        "no": 3018,
+        "metin": "As **** flops go, {frustrated1}that one is conclusively ****."
+      },
+      {
+        "no": 3020,
+        "metin": "Well it has to do with getting ****ed by a reversal of fortune.  {frustrated1}Similar to this flop. {default1}I fold."
+      },
+      {
+        "no": 3026,
+        "metin": "In the early 1600's it was when the King would take a **** on a peasant. {frustrated1}I fold."
+      },
+      {
+        "no": 3029,
+        "metin": "Think of how boring this game would be if I didn't know I was going to get ****ed til the END."
+      },
+      {
+        "no": 3036,
+        "metin": "Oh, the big man thinks he can push me off the pot, huh? {pissed1}Well, he ****ING CAN."
+      },
+      {
+        "no": 3042,
+        "metin": "That money is poxed, you know.  {sarcastic1}You're going to get green spots all over your ****.  So, you know,{frustrate"
+      },
+      {
+        "no": 3053,
+        "metin": "{mocking1}**** son, I got that."
+      },
+      {
+        "no": 3055,
+        "metin": "{frustrated1}**** me running! I'll call."
+      },
+      {
+        "no": 3066,
+        "metin": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simp"
+      },
+      {
+        "no": 3069,
+        "metin": "These cards is **** hot.  {frustrated1}And I will bet accordingly."
+      },
+      {
+        "no": 3074,
+        "metin": "[Big raise] Raise.  {mocking1}That's no moon, **********ers."
+      },
+      {
+        "no": 3086,
+        "metin": "Check this **** out."
+      }
+    ],
+    "parca_32.json": [
+      {
+        "no": 3133,
+        "metin": "{exuberant1}Oh, I see what you're doing. You've attended the Jonathan Gabriel School of Playing Total **** And Then Seei"
+      },
+      {
+        "no": 3151,
+        "metin": "{frustrated1}Can you make a \"hurry the **** up\" roll?"
+      },
+      {
+        "no": 3159,
+        "metin": "Come the {pissed1}**** on!"
+      },
+      {
+        "no": 3160,
+        "metin": "{exuberant1}**** yeah!"
+      },
+      {
+        "no": 3166,
+        "metin": "Well, you're clearly a lying sack of dog ****.  Right?..."
+      },
+      {
+        "no": 3171,
+        "metin": "{frustrated1}You should know that I have no qualms with ****ing both of you. {embarrassed1}In the hand. This hand. Of po"
+      },
+      {
+        "no": 3185,
+        "metin": "{frustrated1}These cards ain't nothin' to **** with."
+      },
+      {
+        "no": 3200,
+        "metin": "{exuberant1}Goddamn! I took this **** down."
+      }
+    ],
+    "parca_33.json": [
+      {
+        "no": 3202,
+        "metin": "{exuberant1}Ding, mother****as."
+      },
+      {
+        "no": 3209,
+        "metin": "{happy1}Ladies, gents, it's been a pleasure.  {frustrated1}Also, go **** your respective selves."
+      },
+      {
+        "no": 3252,
+        "metin": "{pissed1}Do NOT **** me.  DO YOU HEAR ME CARDS? I AM YOUR LIEGE."
+      },
+      {
+        "no": 3256,
+        "metin": "{sarcastic1}****!"
+      },
+      {
+        "no": 3260,
+        "metin": "{stunned1}**** hot!"
+      },
+      {
+        "no": 3265,
+        "metin": "{pissed1}Aw, ****."
+      },
+      {
+        "no": 3271,
+        "metin": "{pissed1}Some kinda card-counter, astrophysicist mother******?  Am I close?"
+      },
+      {
+        "no": 3278,
+        "metin": "That's ****ing rich.  That's just great."
+      },
+      {
+        "no": 3279,
+        "metin": "{frustrated1}Son of a ****ing lagomorph."
+      },
+      {
+        "no": 3288,
+        "metin": "I got a regimen, yo.  {psycho1}I keep them ****s MOIST."
+      },
+      {
+        "no": 3294,
+        "metin": "{dejected1}****."
+      }
+    ],
+    "parca_34.json": [
+      {
+        "no": 3356,
+        "metin": "So order a \"sandvich,\" man. {sarcastic1}Your stomach sounds like a sarlacc or some ****."
+      }
+    ],
+    "parca_36.json": [
+      {
+        "no": 3540,
+        "metin": "You want to get up there, and just sway in the ****ing wind."
+      },
+      {
+        "no": 3579,
+        "metin": "That's ****ing rich.  That's just great."
+      },
+      {
+        "no": 3580,
+        "metin": "{frustrated1}Son of a ****ing lagomorph."
+      },
+      {
+        "no": 3584,
+        "metin": "{pissed1}Some kinda card-counter, astrophysicist mother******?  Am I close?"
+      }
+    ]
+  },
+  "acik_kufurlu_parcalar": {
+    "shit": {
+      "parca_22.json": [
+        {
+          "no": 2184,
+          "metin": "{angry1}[opponent had shit cards and won]I just hate you so much."
+        },
+        {
+          "no": 2185,
+          "metin": "{angry1}[opponent had shit cards and won]That's just great. Tooooootal crap."
+        }
+      ],
+      "parca_25.json": [
+        {
+          "no": 2403,
+          "metin": "{angry1}[opponent had shit cards and won]That's just great. Tooooootal crap."
+        },
+        {
+          "no": 2404,
+          "metin": "{angry1}[opponent had shit cards and won]I just hate you so much."
+        }
+      ],
+      "parca_31.json": [
+        {
+          "no": 3091,
+          "metin": "Shit hot!"
+        },
+        {
+          "no": 3096,
+          "metin": "You should know that my first response to an inveterate raiser is to shove chips down his or her throat until they shit "
+        }
+      ],
+      "parca_32.json": [
+        {
+          "no": 3113,
+          "metin": "Shit!"
+        }
+      ],
+      "parca_36.json": [
+        {
+          "no": 3571,
+          "metin": "Yeah man, zombie brains -- you can't Oxyclean that shit."
+        }
+      ]
+    },
+    "asshole": {
+      "parca_24.json": [
+        {
+          "no": 2319,
+          "metin": "I would say being a bad poker player comes second to {pissed1}being a four foot tall asshole with no evidence of anatomy"
+        }
+      ],
+      "parca_34.json": [
+        {
+          "no": 3310,
+          "metin": "In an extreme circumstance maybe; or if someone is being a real asshole."
+        }
+      ]
+    },
+    "fuck": {
+      "parca_31.json": [
+        {
+          "no": 3092,
+          "metin": "I guess you do not fuck around."
+        }
+      ],
+      "parca_32.json": [
+        {
+          "no": 3121,
+          "metin": "Aw, FUCK."
+        },
+        {
+          "no": 3128,
+          "metin": "The gauntlet hath been thrown the fuck DOWN."
+        }
+      ],
+      "parca_34.json": [
+        {
+          "no": 3313,
+          "metin": "Fuck."
+        }
+      ]
+    }
+  },
+  "ikisi_birlikte_parcalar": {},
+  "toplam_yildizli": 68,
+  "toplam_acik": 14,
+  "toplam_ikisi_birlikte": 0
+}

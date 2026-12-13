@@ -1,0 +1,808 @@
+{
+  "parca_no": 32,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 3101,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "That'll do cards.  That'll do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3102,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Those cards WILL do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3103,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Good hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3104,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "GG. Whaddya say you and I roll out, stop by the OG -- your treat -- and then drop the rest of that money on some new procs?  They got the spinners on there now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3105,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Tight, lets go.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3106,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well, Strong Bad didn't win, which pleases me.  He needs to be taken down a peg.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3107,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well, I suppose the other potential outcomes of this tourney had this money being spent on corndogs, 8-bit video games or bullets.  All worthy purchases, actually.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3108,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I have to say, I appreciate your restraint.  Gabriel would be showing me his balls right now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3109,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Unless you're about to do that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3110,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well done! Your victory is quite an achievement given this game's impeccable AI programming.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3111,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Whoa!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3112,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Damn!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3113,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Shit!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3114,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Yowza!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3115,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Yeah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3116,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Twist!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3117,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ugh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3118,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Filth.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3119,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "God Damnit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3120,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Jesus jumped up CHRIST.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3121,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Aw, FUCK.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3122,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hell no.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3123,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Peace out.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3124,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "See ya around.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3125,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Man, if I were you I'd be sweating hate. It would froth from my mouth and nose. It would be like that movie, \"There Will Be Froth.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3126,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Maybe you could circle 'round for some Poker Tips later?  Cool, cool.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3127,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Out, huh? What's next for you?  Perhaps curl up with an adventure game? Or are you just headed straight to a brothel?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3128,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "The gauntlet hath been thrown the fuck DOWN.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3129,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Best to not be pushed around.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3130,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You ARE aware that the goal of this game is to have the best cards?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3131,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "If you're going to play cards like that {mocking1}you may want to navigate a menu to confirm a low difficulty setting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3132,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You are playing rubbish, you know.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3133,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Oh, I see what you're doing. You've attended the Jonathan Gabriel School of Playing Total **** And Then Seeing What Happens.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3134,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm enrolled in their extension program!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3135,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You're playing those cards, huh?  {mocking1}You should come to our high-stakes feathers on the forehead night sometime.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3136,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}You MUST call this hobo.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3137,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I love hobos!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3138,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "If by hobo you mean lovable scamp and not crazy beardo eating canned dog-food by oil drum firelight, then yes, call me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3139,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}[To himself] My uncle is hobo.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3140,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Call, lest you be called a pansy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3141,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}He's clearly a filthy liar.  Call it.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3142,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Oh, no he di'int.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3143,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You've got a serious decision to make here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3144,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "It's important for you to know, up front, that {mocking1}I've got your ass kicked preemptively.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3145,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm going to be one hundred percent honest with you.  You should call me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3146,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Face down in front of me is the cardbeast of your worst poker nightmare. {default1} Just something to consider.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3147,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Hey! Chuwero!  Look lively.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3148,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "We don't have all day, {frustrated1}or night for that matter.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3149,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I have it on good authority that playing cards {frustrated1}don't improve with age.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3150,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "If I was DM'ing this poker tournament, {frustrated1}you'd be eaten alive by Displacer Beasts by now.   I wouldn't even roll.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3151,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Can you make a \"hurry the **** up\" roll?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3152,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}Play! I got kids at home.  {frustrated1}Alone.  With easy access to KNIVES.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3153,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "But THIS will.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3154,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Neither does dead body.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3155,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Maybe just hit the pause button?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3156,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}If you don't play soon, Max is going to start shoving things, including human limbs, into his mouth {default1}indiscriminately.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3157,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "HEY! I take note of the things I shove blindly into my mouth.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3158,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "This might get interesting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3159,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Come the {pissed1}**** on!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3160,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}**** yeah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3161,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Blech.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3162,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Can't I just tap one of these and be done with it?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3163,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}What would Gabe do...? {Stunned1} No, best leave the pants on.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3164,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Is this hand worth my coin?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3165,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Bet? Check? {pissed1}I just don't KNOW!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3166,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well, you're clearly a lying sack of dog ****.  Right?...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3167,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Pot like that could buy man a little giraffe time...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3168,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{Frustrated1}Money does have the ability to cloud one's judgment.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3169,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "My general philosophy on menage a trois doesn't really apply here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3170,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So you guys want to party up?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3171,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}You should know that I have no qualms with ****ing both of you. {embarrassed1}In the hand. This hand. Of poker.  Which is a card game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3172,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I'm going to get a repetitive stress injury raking in all these chips.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3173,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I suppose it's only natural that I win every hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3174,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You would think it would get tiring {mocking1}winning all these pots.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3175,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}It's pretty tiring hearing about it.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3176,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}Do frail arms get tired?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3177,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}Yeah! Bringing home some bacon.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3178,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Delicious.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3179,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I dedicate this one to all the laydays.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3180,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I was holding the cards that time.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3181,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I wasn't holding Pokemon cards over here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3182,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}It's like spotting a solo lvl 5 on a PVP server and then rolling up on your flying mount, {worried1}only to realize that he's being escorted by a cadre of stealthed level 80 rogues. {mocking1}Am-I-right?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3183,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I figured you weren't going to like these cards.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3184,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}See, I actually know how to play this game.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3185,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}These cards ain't nothin' to **** with.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3186,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ah, finally.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3187,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Dry spell, {exuberant1}over.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3188,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Alright, let's keep it going.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3189,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Neither of us really deserves to win this one.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3190,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Hm.  I was hoping for a clash with a little more valor.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3191,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ah, figures.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3192,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "If we meet again, on the field of battle, {pissed1}it's going down.  {default1}Just a heads up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3193,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Thanks, everybody.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3194,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "If you all could just keep giving me the money, I'd be alright with that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3195,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm just going to turn my DS on, and you guys keep giving me your money.  {mocking1}This is an incredible system we've got here.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3196,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I fold too. {exuberant1} I mean, I win.  Tight.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3197,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Just keep buying in and folding, all right? Buying in, and folding.  That's what we're looking for.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3198,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "In case you were wondering, yes.  I am the Kwisatz Haderach.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3199,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I wouldn't feel too bad about losing.  I do play a lot of games.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 3200,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Goddamn! I took this **** down.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

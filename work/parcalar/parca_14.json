@@ -1,0 +1,808 @@
+{
+  "parca_no": 14,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1301,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quicker, Quieter] Call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1302,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quicker, Quieter] I call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1303,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quick, quiet] Bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1304,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quick, quiet] I bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1305,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I feel confident having put NEW WEAPON on the line.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1306,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}I am all in!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1307,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Hahaha, I will put this in my box of things collected from bodies of my enemies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1308,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Anyway,",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1309,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "So I was saying,",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1310,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Where was I? Oh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1311,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "So anyway,",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1312,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Back to what I was saying.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1313,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Oh, so,",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1314,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Anyway, I was saying...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1315,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "What was I saying? Oh, right.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1316,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Anyway, back to me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1317,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}Where was I? {shocked1}Oh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1318,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}So anyway,",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1319,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}Oh, so,",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1320,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Anyway, I was saying...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1321,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{stumped1}What was I saying? Oh,{default1} right.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1322,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Goodbye, my love.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1323,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}I am putting you all-in.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1324,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{intimidating1}You must bet the rest of your chips to match this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1325,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sad0}[Scared] Ahh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1326,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quieter, quick] I bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1327,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pissed1}THIS BET IS REAL!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1328,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1329,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I apologize for dropping dollars as though they were hot.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1330,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{exuberant1}It's on, like...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1331,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1332,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I've got five on it.  And by five {frustrated1}I mean a modest sum.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1333,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sarcastic1}I'll stoke some action.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1334,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "These chips are made for betting, {pissed1}and that's just what they'll do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1335,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I'll open it up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1336,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}No need to get crazy, {frustrated1}despite what Seal might say.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1337,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I'm betting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1338,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I'll bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1339,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Betting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1340,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Quieter, quick] I raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1341,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}I'll reraise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1342,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "You raise?  {mocking1}I am also capable of this action.  Where is your God now?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1343,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{frustrated1}Sometimes, in order to deal with an aggressive man, one must respond with {pissed1}unspeakable aggression.  {default1}In this instance, I actually just re-raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1344,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}I'm gon' reraise your FACE.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1345,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I'm putting you all-in.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1346,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "How much do you have left?  Actually, don't even bother.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1347,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I'm raising.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1348,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}Yeah, I'll raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1349,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Ok, I raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1350,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}Raising it up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1351,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "I'm going to throw a little more on that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1352,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}That bet needs a little company. I raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1353,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}Hell, I'll raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1354,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}I'm raising a few more pogs.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1355,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1356,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}[Big raise] Time to make a fortitude check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1357,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}Your party enters the Chamber of Futility.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1358,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}This raise should be indicative of the strength of my cards.  Which is to say, very strong.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1359,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}[Disgusted] Ugh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1360,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{upset1}[Disgusted] Oh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1361,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}[Disgusted] What is this?!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1362,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{upset1}[Disgusted] Very bad!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1363,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{upset1}[Disgusted] Ah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1364,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}Very good!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1365,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}Yes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1366,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Hah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1367,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{ecstatic1}Horosho! [excellent!]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1368,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}Good!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1369,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}OK!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1370,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{mocking1}I'm just gonna put this out there: {sarcastic1}Strong Bad.  Just grab an arm, and start pullin'.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1371,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}[responding to threat to tear his arms off] Good luck trying to separate me from these guns.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1372,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{furious1}These cards make me want to rip off man's arms!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1373,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}[If he wins gun] It’s...it’s...BEAUTIFUL.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1374,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}[If he wins gun] I suppose I can find uses for this that aren’t limited to murder.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1375,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}[If he wins gun] I’ll put this on the wall next to my chainsaw Lancer replica.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1376,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[wins gear]Maybe I’ll use this to bribe The Cheat into doing something {happy1}hilariously illegal.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1377,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "AHHHHHHHH!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1378,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{happy1}",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1379,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sarcastic1}Really?  I heard that there was shame.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1380,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}In Russia it is no shame to try and fail.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1381,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}Can feel no shame if dead.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1382,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{thinking1}Once, I see Red Doctor walk up to me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1383,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "Yes.  {intimidating1}But I pull trigger and kill him with many bullets.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1384,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{confused1}You do this a lot.  Why would you do that to a friend?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1385,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}He was not Doctor.  He was {intimidating1}[emphasis] BLUFFING.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1386,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{sad1}I am stupid, stupid, stupid Heavy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1387,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[Sincere-ish] Don't beat yourself up, Heavyman.  {Annoyed1}I don't think you'd survive.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1388,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{pleased1}[Sincere] Thank you, tiny heavy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1389,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "[commenting on Heavy considering his hand]Don't hurt yourself there Comrade Smart-insky...lov.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1390,
+      "kaynak_dosya": "heavy_english.landb",
+      "konusmacı": "Heavy",
+      "orijinal": "{angry1}Come on... Come on....",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1391,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Mr. Weapons, how do you like your line of work?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1392,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "It is good.  {intimidating1}There are many benefits.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1393,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Like a free pass to snuff out bad guys or a waffle bar in the commissary?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1394,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{intimidating1}Both. {pleased1}And full dental.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1395,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Mr. Weapons, do you have any interest in moonlighting?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1396,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{furious1}[Offended, no one knows why] WHAT?! I AM NOT MOONLIGHTER!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1397,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}I'm just talking about a little work on the side!  {sarcastic1}Maybe hang out with Sam and I two nights a week and beat up goons.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1398,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}Oh.  {stumped1}I can not do this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1399,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Come on, it's fun! And free!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1400,
+      "kaynak_dosya": "heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{upset1}No, I am sure it is.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

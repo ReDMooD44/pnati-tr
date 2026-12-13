@@ -1,0 +1,808 @@
+{
+  "parca_no": 4,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 301,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $10,000 (Default)",
+      "cevirisi": "Giriş Ücreti: $10.000 (Varsayılan)",
+      "bos_mu": false
+    },
+    {
+      "no": 302,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $20,000",
+      "cevirisi": "Giriş Ücreti: $20.000",
+      "bos_mu": false
+    },
+    {
+      "no": 303,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $50,000",
+      "cevirisi": "Giriş Ücreti: $50.000",
+      "bos_mu": false
+    },
+    {
+      "no": 304,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $100,000",
+      "cevirisi": "Giriş Ücreti: $100.000",
+      "bos_mu": false
+    },
+    {
+      "no": 305,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $200,000",
+      "cevirisi": "Giriş Ücreti: $200.000",
+      "bos_mu": false
+    },
+    {
+      "no": 306,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Auto Deal Next Hand:",
+      "cevirisi": "Sonraki Eli Otomatik Dağıt:",
+      "bos_mu": false
+    },
+    {
+      "no": 307,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Toggle the option to deal the next hand automatically",
+      "cevirisi": "Sonraki elin otomatik dağıtılması seçeneğini aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 308,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Pause When in Background:",
+      "cevirisi": "Arka Planda Duraklat:",
+      "bos_mu": false
+    },
+    {
+      "no": 309,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Toggle the option to pause when the game window loses focus",
+      "cevirisi": "Oyun penceresi arka plana alındığında duraklatma seçeneğini aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 310,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Repeat Item Buy-Ins:",
+      "cevirisi": "Tekrarlı Eşya Girişleri:",
+      "bos_mu": false
+    },
+    {
+      "no": 311,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Toggle the option to allow NPCs to buy in with an item more than once",
+      "cevirisi": "NPC'lerin oyuna birden fazla kez eşyayla girmesine izin verme seçeneğini aç veya kapat",
+      "bos_mu": false
+    },
+    {
+      "no": 312,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Ambience:",
+      "cevirisi": "Atmosfer:",
+      "bos_mu": false
+    },
+    {
+      "no": 313,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the atmosphere",
+      "cevirisi": "Atmosferi değiştir",
+      "bos_mu": false
+    },
+    {
+      "no": 314,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Clean",
+      "cevirisi": "Temiz",
+      "bos_mu": false
+    },
+    {
+      "no": 315,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Stank",
+      "cevirisi": "Kokuşmuş",
+      "bos_mu": false
+    },
+    {
+      "no": 316,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The Player",
+      "cevirisi": "Oyuncu",
+      "bos_mu": false
+    },
+    {
+      "no": 317,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "SIDE POT:",
+      "cevirisi": "YAN POT:",
+      "bos_mu": false
+    },
+    {
+      "no": 318,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Split Pot!",
+      "cevirisi": "Pot Bölündü!",
+      "bos_mu": false
+    },
+    {
+      "no": 319,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "10 HIGH",
+      "cevirisi": "10 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 320,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "9 HIGH",
+      "cevirisi": "9 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 321,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "8 HIGH",
+      "cevirisi": "8 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 322,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "7 HIGH",
+      "cevirisi": "7 YÜKSEK",
+      "bos_mu": false
+    },
+    {
+      "no": 323,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Total:",
+      "cevirisi": "Toplam:",
+      "bos_mu": false
+    },
+    {
+      "no": 324,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Blinds are now:",
+      "cevirisi": "Kör bahisler şimdi:",
+      "bos_mu": false
+    },
+    {
+      "no": 325,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Tap to skip",
+      "cevirisi": "Geçmek için dokun",
+      "bos_mu": false
+    },
+    {
+      "no": 326,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Game paused. Press space to continue.",
+      "cevirisi": "Oyun duraklatıldı. Devam etmek için Boşluk tuşuna bas.",
+      "bos_mu": false
+    },
+    {
+      "no": 327,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "What is poker?",
+      "cevirisi": "Poker nedir?",
+      "bos_mu": false
+    },
+    {
+      "no": 328,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "In poker, players create hands of five cards.\n\nPoker is played for money, goods and sometimes services.",
+      "cevirisi": "Pokerde oyuncular beş kartlık eller oluşturur.\n\nPoker para, mal ve bazen de çeşitli hizmetler uğruna oynanır.",
+      "bos_mu": false
+    },
+    {
+      "no": 329,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "What is Texas Hold 'Em?",
+      "cevirisi": "Texas Hold 'Em nedir?",
+      "bos_mu": false
+    },
+    {
+      "no": 330,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Texas Hold 'Em was created when the El Paso dealers' union complained of wrist strain when dealing a full five card hand. After a lengthy strike by the insufferable louts, this stately variation was born.",
+      "cevirisi": "Texas Hold 'Em, El Paso krupiyeler sendikasının beş kartlık tam el dağıtırken bileklerinin ağrımasından şikâyet etmesiyle ortaya çıkmıştır. O çekilmez hödüklerin uzun grevinin ardından bu pek asil varyasyon doğmuştur.",
+      "bos_mu": false
+    },
+    {
+      "no": 331,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The Blinds",
+      "cevirisi": "Kör Bahisler",
+      "bos_mu": false
+    },
+    {
+      "no": 332,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your Hand",
+      "cevirisi": "Eliniz",
+      "bos_mu": false
+    },
+    {
+      "no": 333,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your two cards are the basis of your hand. They are known as your \"hole cards.\"",
+      "cevirisi": "Size verilen iki kart elinizin temelini oluşturur. Bunlara \"kapalı kartlar\" denir.",
+      "bos_mu": false
+    },
+    {
+      "no": 334,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Playing with high pairs, high cards of the same suit, or cards in a sequence is prudent play, although any two cards have a chance of winning.",
+      "cevirisi": "Herhangi iki kartla kazanma şansı olsa da yüksek perlerle, aynı türden yüksek kartlarla veya sıralı kartlarla oynamak akıllıca bir tercihtir.",
+      "bos_mu": false
+    },
+    {
+      "no": 335,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Betting Your Hand",
+      "cevirisi": "Elinize Bahis Koymak",
+      "bos_mu": false
+    },
+    {
+      "no": 336,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Now comes time to bet your hand. If you haven't posted the blind, you can choose to match the blind or raise the bet. There is no limit to the amount you can bet.",
+      "cevirisi": "Şimdi elinize bahis koyma vakti. Kör bahis koymadıysanız kör bahsi görebilir veya bahsi artırabilirsiniz. Koyabileceğiniz bahis tutarında bir sınır yoktur.",
+      "bos_mu": false
+    },
+    {
+      "no": 337,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Going All In",
+      "cevirisi": "Rest Çekmek",
+      "bos_mu": false
+    },
+    {
+      "no": 338,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "During any betting round, you can bet all of your chips and go ALL IN.",
+      "cevirisi": "Herhangi bir bahis turunda tüm fişlerinizi ortaya koyup REST çekebilirsiniz.",
+      "bos_mu": false
+    },
+    {
+      "no": 339,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The Flop",
+      "cevirisi": "Flop",
+      "bos_mu": false
+    },
+    {
+      "no": 340,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "After a round of betting the first three community cards are placed face up in the center of the table.",
+      "cevirisi": "Bir bahis turunun ardından ilk üç ortak kart masanın ortasına açık şekilde dizilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 341,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Another round of betting occurs.",
+      "cevirisi": "Yeni bir bahis turu daha oynanır.",
+      "bos_mu": false
+    },
+    {
+      "no": 342,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The Turn",
+      "cevirisi": "Turn",
+      "bos_mu": false
+    },
+    {
+      "no": 343,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A fourth card is added to the community cards.",
+      "cevirisi": "Ortak kartlara dördüncü bir kart eklenir.",
+      "bos_mu": false
+    },
+    {
+      "no": 344,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The River",
+      "cevirisi": "River",
+      "bos_mu": false
+    },
+    {
+      "no": 345,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The final card is added to the community cards.",
+      "cevirisi": "Ortak kartlara son kart eklenir.",
+      "bos_mu": false
+    },
+    {
+      "no": 346,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The final round of betting occurs.",
+      "cevirisi": "Son bahis turu oynanır.",
+      "bos_mu": false
+    },
+    {
+      "no": 347,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Showdown",
+      "cevirisi": "Kart Açma",
+      "bos_mu": false
+    },
+    {
+      "no": 348,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "When all betting is finished, or players have gone \"All In,\" each player must show his or her cards and a winner is determined.",
+      "cevirisi": "Tüm bahisler bittiğinde veya oyuncular \"Rest\" çektiğinde herkes kartlarını açar ve kazanan belirlenir.",
+      "bos_mu": false
+    },
+    {
+      "no": 349,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Satisfaction",
+      "cevirisi": "Tatmin",
+      "bos_mu": false
+    },
+    {
+      "no": 350,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Collect your winnings with dapper confidence or sure-handed elegance, whichever you prefer.",
+      "cevirisi": "Kazancınızı ister şık bir öz güvenle ister usta bir zarafetle toplayın; tercih sizin.",
+      "bos_mu": false
+    },
+    {
+      "no": 351,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Betting round two",
+      "cevirisi": "İkinci bahis turu",
+      "bos_mu": false
+    },
+    {
+      "no": 352,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Betting round 3",
+      "cevirisi": "3. bahis turu",
+      "bos_mu": false
+    },
+    {
+      "no": 353,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Betting round 4",
+      "cevirisi": "4. bahis turu",
+      "bos_mu": false
+    },
+    {
+      "no": 354,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Congrats! You've knocked out the Heavy and won The Iron Curtain, a minigun adorned with the finest of Soviet irons and mahoganies.",
+      "cevirisi": "Tebrikler! Heavy'yi eledin ve en kaliteli Sovyet demiri ile maun ağacından süslenmiş makineli tüfek The Iron Curtain'ı kazandın.",
+      "bos_mu": false
+    },
+    {
+      "no": 355,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Hey, a watch! Traditionally acquired strictly through amicicide, the Enthusiast's Timepiece is now yours to cherish, simply for knocking a man out of a poker tournament.",
+      "cevirisi": "Hey, bir kol saati! Geleneksel olarak yalnızca dost katli yoluyla edinilen Enthusiast's Timepiece, sadece bir adamı poker turnuvasından elediğin için artık senin.",
+      "bos_mu": false
+    },
+    {
+      "no": 356,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Well done! With Max out of the way nothing stands between you and your life-long dream of being a Freelance Police officer. The Lugermorph and License to Maim are yours.",
+      "cevirisi": "Aferin! Max aradan çekildiğine göre ömürlük Serbest Polis olma hayalinin önünde artık hiçbir engel kalmadı. Lugermorph ve License to Maim artık senin.",
+      "bos_mu": false
+    },
+    {
+      "no": 357,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Looks like you're going to have to jump ... into a hot new look! With this brand new pair of Dangeresque shades, you'll always look and feel your best.",
+      "cevirisi": "Görünüşe göre atlamak zorundasın ... yepyeni ve yakıcı bir tarza! Bu gıcır gıcır Dangeresque güneş gözlükleriyle her zaman en iyi halinde görünecek ve hissedeceksin.",
+      "bos_mu": false
+    },
+    {
+      "no": 358,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Maybe next time!",
+      "cevirisi": "Belki bir dahaki sefere!",
+      "bos_mu": false
+    },
+    {
+      "no": 359,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Looks like someone else grabbed that item before you could. Don't worry, it'll come around again in a later game.",
+      "cevirisi": "Görünüşe göre o eşyayı senden önce başkası kaptı. Merak etme, sonraki bir oyunda tekrar karşına çıkacaktır.",
+      "bos_mu": false
+    },
+    {
+      "no": 360,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Too bad, that item went to the winner of the larger side pot. Don't worry, it'll come around again in a later game.",
+      "cevirisi": "Şansına küs, o eşya daha büyük yan potu kazanana gitti. Merak etme, sonraki bir oyunda tekrar karşına çıkacaktır.",
+      "bos_mu": false
+    },
+    {
+      "no": 361,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Okay!",
+      "cevirisi": "Tamam!",
+      "bos_mu": false
+    },
+    {
+      "no": 362,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Cancel",
+      "cevirisi": "İptal",
+      "bos_mu": false
+    },
+    {
+      "no": 363,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your Stats",
+      "cevirisi": "İstatistiklerin",
+      "bos_mu": false
+    },
+    {
+      "no": 364,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Next",
+      "cevirisi": "İleri",
+      "bos_mu": false
+    },
+    {
+      "no": 365,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Texas Hold 'Em players are dealt two cards, and make hands using five community cards dealt face-up in the center of the table.",
+      "cevirisi": "Texas Hold 'Em oyuncularına iki kart dağıtılır ve eller, masanın ortasına açık şekilde dizilen beş ortak kart kullanılarak oluşturulur.",
+      "bos_mu": false
+    },
+    {
+      "no": 366,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Use the best five cards out of the seven to create your hand.",
+      "cevirisi": "Elinizi oluşturmak için bu yedi kart arasından en iyi beşini kullanın.",
+      "bos_mu": false
+    },
+    {
+      "no": 367,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The two players to the left of the dealer post the blinds, small antes that all players must match to stay in the hand.",
+      "cevirisi": "Dağıtıcının solundaki iki oyuncu kör bahis koyar; bunlar, oyunda kalmak için tüm oyuncuların karşılaması gereken ufak zorunlu bahislerdir.",
+      "bos_mu": false
+    },
+    {
+      "no": 368,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Look around you. Are nearby women experiencing the vapors? Are men clutching their billfolds like scrimping scallywags? Yes? Then you've probably gone all in.",
+      "cevirisi": "Etrafınıza bir bakın. Civardaki hanımefendiler baygınlık mı geçiriyor? Beyefendiler pinti keratalar gibi cüzdanlarına mı sarılmış? Evet mi? O halde muhtemelen rest çekmişsinizdir.",
+      "bos_mu": false
+    },
+    {
+      "no": 369,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "If at any time during the flop you \"make\" your hand, refrain from chortles, smirks or flatulence.",
+      "cevirisi": "Flop sırasında herhangi bir anda elinizi \"oturtursanız\" kıkırdamaktan, sırıtışlardan ve gaz çıkarmaktan imtina ediniz.",
+      "bos_mu": false
+    },
+    {
+      "no": 370,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "After a particularly saucy night at The Inventory, I demanded a gin-soaked sixth card be added to the table and was asked to leave my own game.",
+      "cevirisi": "The Inventory'de bilhassa edepsiz geçen bir gecenin ardından, masaya cine bulanmış altıncı bir kart eklenmesini talep ettim ve kendi oyunumdan kovuldum.",
+      "bos_mu": false
+    },
+    {
+      "no": 371,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Item acquired!",
+      "cevirisi": "Eşya kazanıldı!",
+      "bos_mu": false
+    },
+    {
+      "no": 372,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Item acquired",
+      "cevirisi": "Eşya kazanıldı",
+      "bos_mu": false
+    },
+    {
+      "no": 373,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Done",
+      "cevirisi": "Bitti",
+      "bos_mu": false
+    },
+    {
+      "no": 374,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Yes",
+      "cevirisi": "Evet",
+      "bos_mu": false
+    },
+    {
+      "no": 375,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "No",
+      "cevirisi": "Hayır",
+      "bos_mu": false
+    },
+    {
+      "no": 376,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Tournaments Won",
+      "cevirisi": "Kazanılan Turnuvalar",
+      "bos_mu": false
+    },
+    {
+      "no": 377,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Most Money Lost at Once",
+      "cevirisi": "Tek Seferde Kaybedilen En Yüksek Para",
+      "bos_mu": false
+    },
+    {
+      "no": 378,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "ALL-TIME",
+      "cevirisi": "TÜM ZAMANLAR",
+      "bos_mu": false
+    },
+    {
+      "no": 379,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Hands Won/Dealt",
+      "cevirisi": "Kazanılan / Dağıtılan El",
+      "bos_mu": false
+    },
+    {
+      "no": 380,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Percent of Hands Won",
+      "cevirisi": "Kazanılan El Yüzdesi",
+      "bos_mu": false
+    },
+    {
+      "no": 381,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Showdowns Won",
+      "cevirisi": "Kazanılan Kart Açmalar",
+      "bos_mu": false
+    },
+    {
+      "no": 382,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Not Yet Obtained",
+      "cevirisi": "Henüz Kazanılmadı",
+      "bos_mu": false
+    },
+    {
+      "no": 383,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Percentage of Flops seen",
+      "cevirisi": "Görülen Flop Yüzdesi",
+      "bos_mu": false
+    },
+    {
+      "no": 384,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "All Ins Won/Played",
+      "cevirisi": "Kazanılan / Oynanan Restler",
+      "bos_mu": false
+    },
+    {
+      "no": 385,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Current Balance",
+      "cevirisi": "Mevcut Bakiye",
+      "bos_mu": false
+    },
+    {
+      "no": 386,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Players Knocked Out",
+      "cevirisi": "Elenen Oyuncular",
+      "bos_mu": false
+    },
+    {
+      "no": 387,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "How's it going?",
+      "cevirisi": "Nasıl gidiyor?",
+      "bos_mu": false
+    },
+    {
+      "no": 388,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "BLINDS ARE NOW $%d / $%d",
+      "cevirisi": "KÖR BAHİSLER ŞİMDİ $%d / $%d",
+      "bos_mu": false
+    },
+    {
+      "no": 389,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "WATCH THE REST OF THIS GAME",
+      "cevirisi": "BU OYUNUN GERİ KALANINI İZLE",
+      "bos_mu": false
+    },
+    {
+      "no": 390,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your Poker Name:",
+      "cevirisi": "Poker Adın:",
+      "bos_mu": false
+    },
+    {
+      "no": 391,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Game Statistics and Ledger",
+      "cevirisi": "Oyun İstatistikleri ve Kayıt Defteri",
+      "bos_mu": false
+    },
+    {
+      "no": 392,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Unlocks",
+      "cevirisi": "Açılanlar",
+      "bos_mu": false
+    },
+    {
+      "no": 393,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Stats",
+      "cevirisi": "İstatistikler",
+      "bos_mu": false
+    },
+    {
+      "no": 394,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Menu",
+      "cevirisi": "Menü",
+      "bos_mu": false
+    },
+    {
+      "no": 395,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Quit",
+      "cevirisi": "Çıkış",
+      "bos_mu": false
+    },
+    {
+      "no": 396,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Deck",
+      "cevirisi": "Deste",
+      "bos_mu": false
+    },
+    {
+      "no": 397,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table",
+      "cevirisi": "Masa",
+      "bos_mu": false
+    },
+    {
+      "no": 398,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Next deck in 1 win!",
+      "cevirisi": "Sonraki deste için 1 galibiyet!",
+      "bos_mu": false
+    },
+    {
+      "no": 399,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Next deck in 2 wins!",
+      "cevirisi": "Sonraki deste için 2 galibiyet!",
+      "bos_mu": false
+    },
+    {
+      "no": 400,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Next deck in 3 wins!",
+      "cevirisi": "Sonraki deste için 3 galibiyet!",
+      "bos_mu": false
+    }
+  ]
+}

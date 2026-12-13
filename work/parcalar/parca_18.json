@@ -1,0 +1,808 @@
+{
+  "parca_no": 18,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1701,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}I don't even know how many chips I'm betting!  Hahaha!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1702,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Have you ever danced with a lagomorph in three inches of water with an exposed electric socket dangerously nearby?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1703,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}All in! {sarcastic1}...the Family is Sam's favorite Norman Lear comedy, I think.  Well, I'm willing to wager this much that it is.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1704,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}[Yawwwwwn] I beeeeeeet...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1705,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "The thing about everyone thinking you're a sociopath is you can bet obscene amounts of money {happy1}and people think you're just having an episode.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1706,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}This reminds me of that time in Season 2 when I bought bought Bob Hope's nose on eBay with my life savings.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1707,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}I don't remember that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1708,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{angry1}Don't spoil my memories!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1709,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Global economic crises are for sissies! I bet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1710,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Feast your eyes on my obscene gesture of economic squandering!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1711,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual, Quick] Raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1712,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Casual, Quick] Raising it.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1713,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I'll see that, {shocked1}woah whoa whoa who...{devilish1} and raise ya.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1714,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I would raise every time it's my turn but that just seems classless. [BURPS LOUDLY]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1715,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Fold! {worried1}Raise! {Stern1}Fold! {worried1}Raise! [pants, out of breath]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1716,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}So that's a raise then?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1717,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Sure!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1718,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Sprinkling a few chips into the pot reminds me of feeding mini-sausages to the alligators that live in the Manhattan sewer system.  I raise!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1719,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}I'm just going to put in the same amount of chips as you did, {devilish1}but also a lot more.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1720,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}I raise this much!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1721,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "This is big raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1722,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Putting it on, like a girl wearing a dress] Aww, this lil' old thing?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1723,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Nobody ever suspects the lagomorphic inquistion! I raise!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1724,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{Stern1}Hey, that's not a real bet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1725,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}In lieu of needlessly violent outbursts, I've taken to reraising.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1726,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}I'll reraise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1727,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Your raise has inspired ME to raise! You're an inspiration to us all.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1728,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}[Sincere] You don't mind if I reraise do you? [Beat] {confused1}Ooh... being polite is weird.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1729,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}[Struggling] Must...go...all...in. So...many...chips...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1730,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I fold. {stern1}Wait. {confused1}What's the one where I bet all of my stupidly large pile of chips?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1731,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}That's \"all In.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1732,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Yeah, that! I want to do that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1733,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Oooh, that's exactly what I'd do.  Of course, I've been known to shoot at strange noises in the night with my eyes closed.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1734,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Whoa!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1735,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ooooh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1736,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ehh...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1737,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Money!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1738,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Take it off!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1739,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I hate prudence!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1740,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "What if each of those chips represented a human SOUL?  It would be [relishing] horrible.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1741,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Diabolical!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1742,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Devious] Excellent!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1743,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "When I see that many chips in one place I want to coat my slick fur in cooking grease and roll around in them!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1744,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Guys, how about we just stop playing the hand and use all that money in the middle to buy a wax sculpture of Aretha Franklin? I get the legs!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1745,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Are those good ones?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1746,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm supposed to tell you that is a great hand but all I want to do is this:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1747,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Hehe, you crack me up tiny bunny.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1748,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Exquisite.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1749,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Reacting to an armpit fart] Real nice.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1750,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Hey, what do those numbers on the cards mean?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1751,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Oooh YAHTZEE!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1752,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Congratulations!  That was the hairiest game of hearts I've ever played!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1753,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Wakes up from a stupor] Waa! What happened? I astral projected into the mind of a stampeding wildebeast for forty five minutes or so.  What did I miss?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1754,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Let's be friends and go spend your winnings in morally questionable ways!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1755,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You should know that most of my chips were purchased with blighted gold bouillion.  So there's a decent chance you're cursed now.  Congratulations though!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1756,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You won!  I was going to buy clothes with my winning, but only so I could experience the thrill of flashing passerby.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1757,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1758,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Wahoo!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1759,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Yow!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1760,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Alllllright!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1761,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sweet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1762,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Hip hip!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1763,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Does not approve] Hey!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1764,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Delighted] Frustration!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1765,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[not happy] What?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1766,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Lame!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1767,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Displeased] Hmmph.  [Looking around] Did that sound like I care?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1768,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "But think of all the adventures we could've had!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1769,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[lewd] I wonder if his seat is still warm...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1770,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Don't forget to write! Preferably on the pelt of a protected animal!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1771,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I hate goodbyes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1772,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Aww... remember when this was a full table, full of possibilities, packed to the brim with potential friendships and felonies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1773,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You're just gonna fold?  But now I can't guilt you into over-betting bad cards by putting on my cute rabbit face.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1774,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You should know that I've been using my latent psychic abilities to see everyone's cards this entire time and I agree your decision.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1775,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "It's not the cards' fault, you know.  Now they've got nobody to love them and will fall in with all the other discards of society; wallowing around in a lawless life of deviance! [Happy sigh]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1776,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Sarcastic]  Ooh a spine tingling check!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1777,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I would check those cards too. Am I in your head??",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1778,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll tell you someone you don't want to give a BAD check to... Flint Paper.  Fiscal disturbances make that man do horrible things.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1779,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ooh, reminds me of the time I played checkers with Superball in the Oval Office with a board made of human-looking bone.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1780,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Those are cards I would play!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1781,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ooooh worthless cards! I like your strategy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1782,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Yeah, I'm not capable of prolonged lucid thought, but what's your excuse for playing cards like that?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1783,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ahh, the old \"bet with random cards and hope for the best\" strategy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1784,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}You're lucky Flint Paper's not here -- he's a stickler for quality poker hands.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1785,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{Stern1}Call him! Raise him! Tear his kneecaps out! Not in that order!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1786,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "There's always more money! {happy1}But how often do you get the chance to {devilish1}coldly squash a man's hubris?!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1787,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Break his spirit! Shatter his will to live!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1788,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}[Maniacal] Make a calm and rational decision!!!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1789,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}I hope you can beat{devilish1} all REDS!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1790,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Remember my latent psychic powers? {happy1}They're back.  Not that I've been using them...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1791,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}Yeah, I'd ask you if you felt lucky but I've been trying to cut cliches out of my life for a few months now.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1792,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}[Like a schoolgirl]  Ooh I hope he calls, I HOPE HE CALLS!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1793,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}You have to call because you know what nefarious things I'll find to do with the money if you fold.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1794,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Snores]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1795,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{angry1}Now look! Bunny is SLEEPING! {furious1}Play cards!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1796,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}I can't imagine the horror of his dreams.  Let's speed it up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1797,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}[Wakes up from a ridgid stare] How long was I out?  Sometimes I just black out when life reaches a peak level of boredom.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1798,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "This prolonged silence {happy1}reminds me of the time I bought that spotting scope and watched our semi-attractive single neighbor sleep for an entire night.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1799,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}It's boring times like these that I like to kick back and ponder the intricacies of existence.  Like, {confused1}why do my nipples exist? I don't even use them that much anymore.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1800,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Well this is grrreat, {sarcastic1}all that brain power I was using playing cards can now be put towards imagining unique ways for all of us to meet our slow and painful demise.",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

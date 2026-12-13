@@ -1,0 +1,20 @@
+import json, os
+tr = json.load(open(r"C:\Users\harun\dev\pnati-tr\work\dialog_tr.json", encoding="utf-8"))
+total = len(tr)
+empty = sum(1 for v in tr.values() if v == "")
+filled = sum(1 for v in tr.values() if v != "")
+print("=== DIALOG TRANSLATION STATUS ===")
+print(f"Total entries: {total}")
+print(f"Filled: {filled}")
+print(f"Empty: {empty}")
+print()
+landb_dir = r"C:\Users\harun\dev\pnati-tr\build\landb"
+landb_files = [f for f in os.listdir(landb_dir) if f.endswith(".landb")]
+print("=== FILES READY FOR INSTALL ===")
+print(f"build/landb/ : {len(landb_files)} patched .landb files")
+print("build/patch/ : patched .landb + .font files copied from build/landb/")
+print("build/0.ttarch : patch archive ready")
+print()
+print("=== NEXT STEP (requires admin) ===")
+print("Run: powershell -ExecutionPolicy Bypass -File C:\\Users\\harun\\dev\\pnati-tr\\kur.ps1")
+print("Then approve the UAC prompt to install to game Pack directory.")

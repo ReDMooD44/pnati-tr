@@ -1,0 +1,808 @@
+{
+  "parca_no": 7,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 601,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}A fellow numismatist!",
+      "cevirisi": "{happy1}Vay, bir nümismat meslektaşım!",
+      "bos_mu": false
+    },
+    {
+      "no": 602,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{intimidating1}Which I melt down to make custom bullets.",
+      "cevirisi": "{intimidating1}Onları eritip özel mermi yaparım.",
+      "bos_mu": false
+    },
+    {
+      "no": 603,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "...Of course you do.",
+      "cevirisi": "...Tabii ki yaparsın.",
+      "bos_mu": false
+    },
+    {
+      "no": 604,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}So, is there a Mrs. Weapons Guy?",
+      "cevirisi": "{sarcastic1}Peki bir Bayan Weapons Guy var mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 605,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "No. Sasha is my only love.",
+      "cevirisi": "Yok. Tek aşkım Sasha.",
+      "bos_mu": false
+    },
+    {
+      "no": 606,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Sasha kills people, I presume.",
+      "cevirisi": "Sasha insan öldürüyor, tahmin edeyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 607,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "No. [She doesn't]",
+      "cevirisi": "Hayır. [She doesn't]",
+      "bos_mu": false
+    },
+    {
+      "no": 608,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Oh?",
+      "cevirisi": "{confused1}Öyle mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 609,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{intimidating1}WE kill people.",
+      "cevirisi": "{intimidating1}BİZ insan öldürüyoruz.",
+      "bos_mu": false
+    },
+    {
+      "no": 610,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{embarassed1}If I needed someone snuffed out, Heavy Weapons Guy, what's your going rate?",
+      "cevirisi": "{embarassed1}Birini ortadan kaldırmam gerekse, Heavy Weapons Guy, tarifen nedir?",
+      "bos_mu": false
+    },
+    {
+      "no": 611,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Five hundred thousand US dollars.",
+      "cevirisi": "Beş yüz bin Amerikan doları.",
+      "bos_mu": false
+    },
+    {
+      "no": 612,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{stunned1}Steep.",
+      "cevirisi": "{stunned1}Tuzluymuş.",
+      "bos_mu": false
+    },
+    {
+      "no": 613,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Cash.",
+      "cevirisi": "Nakit.",
+      "bos_mu": false
+    },
+    {
+      "no": 614,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}And you can do this...discreetly?",
+      "cevirisi": "{confused1}Peki bunu... sessiz sedasız halledebilir misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 615,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{stumped1}Sasha {thinking1}not so discreet.",
+      "cevirisi": "{stumped1}Sasha {thinking1}pek sessiz sedasız değildir.",
+      "bos_mu": false
+    },
+    {
+      "no": 616,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "That's fine actually.",
+      "cevirisi": "Aslında sorun değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 617,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pissed1}Don't judge me.",
+      "cevirisi": "{pissed1}Beni yargılama.",
+      "bos_mu": false
+    },
+    {
+      "no": 618,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "So, Heavy, {sarcastic1}find any rare drops lately?",
+      "cevirisi": "Ee Heavy, {sarcastic1}son zamanlarda nadir düşen bir eşya buldun mu?",
+      "bos_mu": false
+    },
+    {
+      "no": 619,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}When you get a kill, sometimes you get a present, right?",
+      "cevirisi": "{sarcastic1}Birini öldürdüğünde bazen hediye düşüyor, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 620,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}When I get kill, I get honor of team.",
+      "cevirisi": "{happy1}Adam öldürünce takımın onurunu kazanırım.",
+      "bos_mu": false
+    },
+    {
+      "no": 621,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Sometimes I also get nightmares.  A man does not go home to his wife and children.",
+      "cevirisi": "Bazen kabuslar da görürüm.  Bir adam karısına ve çocuklarına dönemez.",
+      "bos_mu": false
+    },
+    {
+      "no": 622,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{embarassed1}[Awkward] Sooooo... no loot then.",
+      "cevirisi": "{embarassed1}[Awkward] Yaniiii... ganimet yok diyorsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 623,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{shocked1}Oh! You mean hat! {happy1}Yes, I love hats!  Sometimes, I get these.",
+      "cevirisi": "{shocked1}Ha! Şapka diyorsun! {happy1}Evet, şapkalara bayılırım!  Bazen onlardan çıkar.",
+      "bos_mu": false
+    },
+    {
+      "no": 624,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{ecstatic1}They are da best.",
+      "cevirisi": "{ecstatic1}En iyisidir.",
+      "bos_mu": false
+    },
+    {
+      "no": 625,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}You ever listen to music while you work, Heavy?",
+      "cevirisi": "{confused1}Çalışırken hiç müzik dinler misin, Heavy?",
+      "bos_mu": false
+    },
+    {
+      "no": 626,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Yes, I just buy new walkman.",
+      "cevirisi": "{happy1}Evet, yeni walkman aldım.",
+      "bos_mu": false
+    },
+    {
+      "no": 627,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{frustrated1}What gets you in the killin' mood?  {psycho1}Ride of the Valkyries?  Icelandic death metal?",
+      "cevirisi": "{frustrated1}Seni katliam havasına ne sokuyor?  {psycho1}Valkürlerin Uçuşu mu?  İzlanda death metali mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 628,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}I just get Huey Lewis tape.  {ecstatic1}He keep spirits up on battlefield.",
+      "cevirisi": "{happy1}Yeni Huey Lewis kaseti aldım.  {ecstatic1}Savaş alanında moralleri yüksek tutuyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 629,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Hey Heavy, I bet you and I can talk Tetris.",
+      "cevirisi": "{sarcastic1}Hey Heavy, bahse girerim seninle Tetris muhabbeti yapabiliriz.",
+      "bos_mu": false
+    },
+    {
+      "no": 630,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pleased1}Hmmph. Tetris is baby game.",
+      "cevirisi": "{pleased1}Hmmph. Tetris bebek oyunu.",
+      "bos_mu": false
+    },
+    {
+      "no": 631,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{frustrated1}You ever play Tetris Attack? {psycho1}That game keeps it hood.",
+      "cevirisi": "{frustrated1}Hiç Tetris Attack oynadın mı? {psycho1}O oyun tam sokak işi serttir.",
+      "bos_mu": false
+    },
+    {
+      "no": 632,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{mocking1}[To the player] Am I right?",
+      "cevirisi": "{mocking1}[To the player] Haklı mıyım?",
+      "bos_mu": false
+    },
+    {
+      "no": 633,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{angry1}Why does everyone think I love this Tetris?  {confused1}It is just stacking.",
+      "cevirisi": "{angry1}Neden herkes bu Tetris'i sevdiğimi sanıyor?  {confused1}Sadece blok dizmece.",
+      "bos_mu": false
+    },
+    {
+      "no": 634,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}You make a decent point.  It is just stacking.",
+      "cevirisi": "{confused1}Makul bir noktaya değindin.  Sadece blok dizmece.",
+      "bos_mu": false
+    },
+    {
+      "no": 635,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{mocking1}Humor me for a moment.  I'd like to talk Tetris Attack.",
+      "cevirisi": "{mocking1}Bir saniye suyuma git.  Tetris Attack'tan bahsetmek istiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 636,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Ok.",
+      "cevirisi": "Tamam.",
+      "bos_mu": false
+    },
+    {
+      "no": 637,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{mocking1}Imagine you are in a pit.",
+      "cevirisi": "{mocking1}Bir çukurda olduğunu hayal et.",
+      "bos_mu": false
+    },
+    {
+      "no": 638,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Gravel Pit?",
+      "cevirisi": "{confused1}Gravel Pit mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 639,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{frustrated1}Stay with me.  The crushing weight of stone blocks rains down upon you.",
+      "cevirisi": "{frustrated1}Benden ayrılma.  Ezici ağırlıktaki taş bloklar tepene yağıyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 640,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pissed1}Your life depends on your ability to destroy these blocks.",
+      "cevirisi": "{pissed1}Hayatın bu blokları yok etme becerine bağlı.",
+      "bos_mu": false
+    },
+    {
+      "no": 641,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{stumped1}I can imagine this.",
+      "cevirisi": "{stumped1}Bunu hayal edebilirim.",
+      "bos_mu": false
+    },
+    {
+      "no": 642,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pissed1}And as you smash and crush your way through these blocks, out of the corner of your eye, you see your enemy in a pit similar to your own.",
+      "cevirisi": "{pissed1}Sen bu blokları parçalayıp ezerek yolunu açarken, gözünün ucuyla tıpkı seninki gibi bir çukurda duran düşmanını görüyorsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 643,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "I can kill this enemy?",
+      "cevirisi": "Bu düşmanı öldürebiliyor muyum?",
+      "bos_mu": false
+    },
+    {
+      "no": 644,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{psycho1}Yes, Heavy.  Yes you can.  For every block you destroy will be re-delivered upon HIS head.",
+      "cevirisi": "{psycho1}Evet, Heavy.  Öldürebilirsin.  Çünkü senin yok ettiğin her blok doğrudan ONUN kafasına inecek.",
+      "bos_mu": false
+    },
+    {
+      "no": 645,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{psycho1}And if you manage to break many blocks in combination, the sheer volume of stone will overcome him.",
+      "cevirisi": "{psycho1}Ve eğer kombo yapıp bir sürü bloğu birden kırmayı başarırsan, o devasa taş kütlesi onu ezip geçecek.",
+      "bos_mu": false
+    },
+    {
+      "no": 646,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{exuberant1}You will hear his bones bend and snap beneath stone rain.",
+      "cevirisi": "{exuberant1}Taş yağmurunun altında kemiklerinin bükülüp çatırdayarak kırıldığını duyacaksın.",
+      "bos_mu": false
+    },
+    {
+      "no": 647,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{psycho1}Do you think you would like this game?",
+      "cevirisi": "{psycho1}Sence bu oyunu sever misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 648,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Yes.  I think so.  Very much.",
+      "cevirisi": "{happy1}Evet.  Sanırım severim.  Hem de çok.",
+      "bos_mu": false
+    },
+    {
+      "no": 649,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Heavy, {confused1}concerning your firearm, what sort of caliber are we talking?",
+      "cevirisi": "Heavy, {confused1}silahınla ilgili soruyorum, nasıl bir kalibreden bahsediyoruz?",
+      "bos_mu": false
+    },
+    {
+      "no": 650,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pleased1}Big.",
+      "cevirisi": "{pleased1}Büyük.",
+      "bos_mu": false
+    },
+    {
+      "no": 651,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Like what? Are we talking .300 Weatherby Mag here?",
+      "cevirisi": "{confused1}Ne kadar mesela? .300 Weatherby Magnum falan mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 652,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{intimidating1}Bigger.",
+      "cevirisi": "{intimidating1}Daha büyük.",
+      "bos_mu": false
+    },
+    {
+      "no": 653,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}.50 Cal? Thereabouts?",
+      "cevirisi": "{confused1}.50 kalibre? O civarlarda mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 654,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{intimidating1}Bigger than .50 caliber.  They are handmade, custom tooled cartridges with classified diameter.",
+      "cevirisi": "{intimidating1}.50 kalibreden de büyük.  Çapı gizli tutulan, el yapımı, özel işlenmiş fişekler.",
+      "bos_mu": false
+    },
+    {
+      "no": 655,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{psycho1}Why's that?",
+      "cevirisi": "{psycho1}Nedenmiş o?",
+      "bos_mu": false
+    },
+    {
+      "no": 656,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pleased1}So enemy cannot use ammunition. {intimidating1} But Sasha can chew through theirs.",
+      "cevirisi": "{pleased1}Düşman mühimmatımı kullanamasın diye. {intimidating1} Ama Sasha onlarınkini çatır çatır yer.",
+      "bos_mu": false
+    },
+    {
+      "no": 657,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{exuberant1}Diabolical!",
+      "cevirisi": "{exuberant1}Şeytanca!",
+      "bos_mu": false
+    },
+    {
+      "no": 658,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{pleased1}I think so.",
+      "cevirisi": "{pleased1}Bence de.",
+      "bos_mu": false
+    },
+    {
+      "no": 659,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Hey, Heavy. I just finished this Russian fantasy novel called The Dirge of the Moskva.  {mocking1}Ever read it?",
+      "cevirisi": "{sarcastic1}Hey Heavy. Moskva'nın Ağıtı diye bir Rus fantastik romanını yeni bitirdim.  {mocking1}Hiç okudun mu?",
+      "bos_mu": false
+    },
+    {
+      "no": 660,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "No.",
+      "cevirisi": "Hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 661,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Oh.  Well what's your favorite book?",
+      "cevirisi": "{confused1}Ha.  Peki en sevdiğin kitap hangisi?",
+      "bos_mu": false
+    },
+    {
+      "no": 662,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "I prefer war.",
+      "cevirisi": "Ben savaşı tercih ederim.",
+      "bos_mu": false
+    },
+    {
+      "no": 663,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{mocking1}Ah, War and Peace.  Tolstoy. {sarcastic1}Tasteful.",
+      "cevirisi": "{mocking1}Aa, Savaş ve Barış.  Tolstoy. {sarcastic1}Zevkli seçim.",
+      "bos_mu": false
+    },
+    {
+      "no": 664,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "No.  Just war.",
+      "cevirisi": "Hayır.  Sadece savaş.",
+      "bos_mu": false
+    },
+    {
+      "no": 665,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Art of War? Sun Tszu?",
+      "cevirisi": "{confused1}Savaş Sanatı mı? Sun Tzu?",
+      "bos_mu": false
+    },
+    {
+      "no": 666,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}I like \"Tsar Hunger,\" by Leonid Andreyev.  {thinking1}You know this?",
+      "cevirisi": "{happy1}Leonid Andreyev'in \"Çar Açlık\" eserini severim.  {thinking1}Bunu biliyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 667,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}I... hmm.  I'm afraid I don't.",
+      "cevirisi": "{confused1}Ben... hmm.  Korkarım bilmiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 668,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{ecstatic1}Is classic.",
+      "cevirisi": "{ecstatic1}Klasiktir.",
+      "bos_mu": false
+    },
+    {
+      "no": 669,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}This reminds me of the time Flint Paper beat the snot out of that poker instructor Artie Flopshark.",
+      "cevirisi": "{happy1}Bu bana Flint Paper'ın o poker hocası Artie Flopshark'ın pestilini çıkardığı zamanı hatırlattı.",
+      "bos_mu": false
+    },
+    {
+      "no": 670,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{stern1}He was a total scammer.",
+      "cevirisi": "{stern1}Tam bir dolandırıcıydı.",
+      "bos_mu": false
+    },
+    {
+      "no": 671,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "See, {suspicious1}Artie was squeezing our friend Jimmy Two Teeth for money after teaching him to play some game that didn't really exist.",
+      "cevirisi": "Bak şimdi, {suspicious1}Artie bizim arkadaş Jimmy Two Teeth'e aslında var olmayan bir oyunu öğrettikten sonra adamdan para koparmaya çalışıyormuş.",
+      "bos_mu": false
+    },
+    {
+      "no": 672,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "What was the game called?",
+      "cevirisi": "Oyunun adı neymiş?",
+      "bos_mu": false
+    },
+    {
+      "no": 673,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Omaha? {suspicious1}Maybe Topeka.  Some place horrible.",
+      "cevirisi": "{confused1}Omaha mıydı? {suspicious1}Belki de Topeka.  Berbat bir yer işte.",
+      "bos_mu": false
+    },
+    {
+      "no": 674,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Omaha's a real thing, Max.",
+      "cevirisi": "{confused1}Omaha diye bir oyun gerçekten var, Max.",
+      "bos_mu": false
+    },
+    {
+      "no": 675,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Well don't tell that to Artie Flopshark.  {happy1}Flint socked him until he promised he'd never play or teach it ever again.",
+      "cevirisi": "{sarcastic1}Eh, bunu Artie Flopshark'a söyleme bari.  {happy1}Flint herifi bir daha ne oynayacağına ne de öğreteceğine yemin edene kadar yumrukladı.",
+      "bos_mu": false
+    },
+    {
+      "no": 676,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Did I tell you about the time Flint caught Artie Flopshark, the poker instructor, taking money from all the tenants in the building next door to our office?",
+      "cevirisi": "{happy1}Flint'in, o poker hocası Artie Flopshark'ı ofisimizin yanındaki binada oturan bütün kiracılardan para toplarken yakaladığı zamanı anlatmış mıydım?",
+      "bos_mu": false
+    },
+    {
+      "no": 677,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "No, {happy1}but this Floppyshark sounds like my type of dude.",
+      "cevirisi": "Yok, {happy1}ama bu Floppyshark tam benim kafadan bir herife benziyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 678,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Flint saw Artie going door to door, {stern1}telling some stupid story about having to run really far or a bunch of people were going to die.",
+      "cevirisi": "Flint, Artie'nin kapı kapı dolaşıp {stern1}çok uzun mesafe koşması gerektiğini, yoksa bir sürü insanın öleceğini falan söylediği saçma bir hikaye uydurduğunu görmüş.",
+      "bos_mu": false
+    },
+    {
+      "no": 679,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{shocked1}And people were just handing him stacks of cash!",
+      "cevirisi": "{shocked1}Millet de herife deste deste nakit veriyormuş!",
+      "bos_mu": false
+    },
+    {
+      "no": 680,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "That actually sounds like a charity thing.",
+      "cevirisi": "Bu aslında hayır işi gibi bir şeye benziyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 681,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{suspicious1}Then why,  praytell, throughout his entire vicious pummeling, did Artie insist he needed \"10k.\"",
+      "cevirisi": "{suspicious1}O zaman söyle bakalım, o feci dayağı yerken Artie niye durmadan \"10k\" lazım deyip duruyormuş?",
+      "bos_mu": false
+    },
+    {
+      "no": 682,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{frustrated1}He didn't need 10k. He was RUNNING 10 k-lometers. {pissed1}FOR CHARITY.",
+      "cevirisi": "{frustrated1}10k lazım değildi. 10 KİLOMETRE koşuyordu. {pissed1}HAYIR İŞİ İÇİN.",
+      "bos_mu": false
+    },
+    {
+      "no": 683,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Well, long story short, {happy1}Flint broke both of his legs and beat him to within an inch of his life, so... he wasn't running anywhere after that.",
+      "cevirisi": "{sarcastic1}Neyse, lafın kısası, {happy1}Flint herifin iki bacağını da kırıp canını çıkana kadar dövdü, yani... ondan sonra hiçbir yere koşacak hali kalmadı.",
+      "bos_mu": false
+    },
+    {
+      "no": 684,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Any of you guys ever listen to Limozeen or {annoyed1}are they still too cool and underground?",
+      "cevirisi": "Aranızda hiç Limozeen dinleyen var mı yoksa {annoyed1}size hala fazla havalı ve yeraltı mı geliyorlar?",
+      "bos_mu": false
+    },
+    {
+      "no": 685,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{frustrated1}Ugh.",
+      "cevirisi": "{frustrated1}Öff.",
+      "bos_mu": false
+    },
+    {
+      "no": 686,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Sam and I spend a lot of time listening to our police scanner or the Johnny Cash stuck into the Desoto tape deck.",
+      "cevirisi": "{happy1}Sam'le ben genelde polis telsizini ya da DeSoto'nun teybinde sıkışıp kalmış Johnny Cash kasetini dinliyoruz.",
+      "bos_mu": false
+    },
+    {
+      "no": 687,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Whatever, {scheming1}in like five years when everybody listens to them and they've {excited1}crowned me offical tour sloppy-seconds haver, {scheming1}you guys are gonna be begging me for a back-stage pass. Just beggin'.",
+      "cevirisi": "Aman neyse, {scheming1}beş sene sonra herkes onları dinlemeye başlayınca ve beni {excited1}resmi turne artıkçısı ilan ettiklerinde, {scheming1}kulise girmek için bana yalvaracaksınız. Bayağı yalvaracaksınız hem de.",
+      "bos_mu": false
+    },
+    {
+      "no": 688,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "I hear the cold ones are pretty good here.",
+      "cevirisi": "Buranın buz gibi biraları bayağı iyiymiş diye duydum.",
+      "bos_mu": false
+    },
+    {
+      "no": 689,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Aren't you, like, ten?",
+      "cevirisi": "{sarcastic1}Sen on yaşında falan değil misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 690,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{angry1}You shut face. {default1}They also shake up some decent bananag.",
+      "cevirisi": "{angry1}Kapa çeneni sen. {default1}Ayrıca fena bananag çalkalıyorlar.",
+      "bos_mu": false
+    },
+    {
+      "no": 691,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Banang.",
+      "cevirisi": "Banang.",
+      "bos_mu": false
+    },
+    {
+      "no": 692,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Banaaaaaanang.",
+      "cevirisi": "Banaaaaaanang.",
+      "bos_mu": false
+    },
+    {
+      "no": 693,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Baaaaa--",
+      "cevirisi": "Baaaaa--",
+      "bos_mu": false
+    },
+    {
+      "no": 694,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{angry1}STOP IT!!!",
+      "cevirisi": "{angry1}KES ŞUNU!!!",
+      "bos_mu": false
+    },
+    {
+      "no": 695,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{annoyed1}Nang.",
+      "cevirisi": "{annoyed1}Nang.",
+      "bos_mu": false
+    },
+    {
+      "no": 696,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Alright {angry1}big pretend killer man -- {excited1}tell me the most awesome story you have with plenty of super cool senseless violence!",
+      "cevirisi": "Tamam {angry1}koca çakma katil herif... {excited1}anlat bakalım, içinde bolca süper havalı anlamsız şiddet olan en efsane hikayeni!",
+      "bos_mu": false
+    },
+    {
+      "no": 697,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{thinking1}When I was boy, I was at camp, being {stumped1}trained in many ways of combat.",
+      "cevirisi": "{thinking1}Çocukken kamptaydım, {stumped1}türlü dövüş yollarında eğitiliyordum.",
+      "bos_mu": false
+    },
+    {
+      "no": 698,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Assassination camp for kids! This is going to be good!",
+      "cevirisi": "{happy1}Çocuklar için suikast kampı! Bu çok iyi olacak!",
+      "bos_mu": false
+    },
+    {
+      "no": 699,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{thinking1}There was sparrow sitting on fence.  Snow falls quietly around me.",
+      "cevirisi": "{thinking1}Çitte bir serçe oturuyordu.  Etrafımda kar sessizce yağıyordu.",
+      "bos_mu": false
+    },
+    {
+      "no": 700,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{upset1}No, {angry1}[beat]it's not.",
+      "cevirisi": "{upset1}Hayır, {angry1}[beat]olmayacak.",
+      "bos_mu": false
+    }
+  ]
+}

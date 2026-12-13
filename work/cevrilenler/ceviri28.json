@@ -1,0 +1,808 @@
+{
+  "parca_no": 28,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 2701,
+      "kaynak_dosya": "strongbad_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Ooh, exploitation! Santa Claus subjugated an entire race of elves in Sam and Max Season Two AND Three!",
+      "cevirisi": "{happy1}Ooo, sömürü! Noel Baba, Sam and Max İkinci VE Üçüncü Sezon'da koca bir elf ırkını boyunduruk altına almıştı!",
+      "bos_mu": false
+    },
+    {
+      "no": 2702,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Tiny Heavy, who is your favorite to kill in war?",
+      "cevirisi": "Minik Heavy, savaşta en çok kimi öldürmeyi seviyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2703,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[context: who do you like killing?] Hmm, in WAR? Probably those Green-Helmets. You know, those guys who don't have any cool weapons or gimmicks, and come in a discount three-pack.",
+      "cevirisi": "[context: who do you like killing?] Hımm, SAVAŞTA mı? Muhtemelen şu Yeşil Miğferliler. Bilirsin işte, hiç havalı silahı veya numarası olmayan, indirimli üçlü paketlerde satılan tipler.",
+      "bos_mu": false
+    },
+    {
+      "no": 2704,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{ecstatic1}To kill spy is glorious thing.",
+      "cevirisi": "{ecstatic1}Spy öldürmek şanlı bir şey.",
+      "bos_mu": false
+    },
+    {
+      "no": 2705,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}How about you, Max? You are the killing type.",
+      "cevirisi": "{happy1}Peki ya sen, Max? Sen öldüren tiptensin.",
+      "bos_mu": false
+    },
+    {
+      "no": 2706,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}My favorite enemy? {worried1}That's like asking me to choose between my children!",
+      "cevirisi": "{confused1}En sevdiğim düşman mı? {worried1}Bu bana çocuklarım arasında seçim yap demek gibi bir şey!",
+      "bos_mu": false
+    },
+    {
+      "no": 2707,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{ecstatic1}Haha, you crack me up little bunny.",
+      "cevirisi": "{ecstatic1}Haha, beni gülmekten kırıyorsun küçük tavşan.",
+      "bos_mu": false
+    },
+    {
+      "no": 2708,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I wonder if this dump is haunted.",
+      "cevirisi": "Acaba bu çöplük perili mi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2709,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Oooh I hope so, {sarcastic1}there's something about being able to terrorize a spectral being without it up and dying on you{devilish1} that I just love!",
+      "cevirisi": "{happy1}Ooo, umarım öyledir; {sarcastic1}ruhsal bir varlığı elinde patlayıp ölmeden korkutup dehşete düşürebilmenin {devilish1}bayıldığım bir tadı var!",
+      "bos_mu": false
+    },
+    {
+      "no": 2710,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{upset1}[Scared] I do not like ghost.",
+      "cevirisi": "{upset1}[Scared] Hayalet sevmem.",
+      "bos_mu": false
+    },
+    {
+      "no": 2711,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}It's ok Mr. Weapons, I've got extensive experience with zombies and vampires.  I can handle a ghost!",
+      "cevirisi": "{sarcastic1}Sorun değil Bay Silahlar, zombiler ve vampirler konusunda engin tecrübem var. Bir hayaletin hakkından gelirim!",
+      "bos_mu": false
+    },
+    {
+      "no": 2712,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{shocked1}[Scared] You will take care of ghost for me?",
+      "cevirisi": "{shocked1}[Scared] Benim için hayaletin icabına bakar mısın?",
+      "bos_mu": false
+    },
+    {
+      "no": 2713,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}You betcha!",
+      "cevirisi": "{happy1}Hem de nasıl!",
+      "bos_mu": false
+    },
+    {
+      "no": 2714,
+      "kaynak_dosya": "strongbad_max_heavy_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}[Scared] I like you tiny rabbit.",
+      "cevirisi": "{happy1}[Scared] Seni sevdim minik tavşan.",
+      "bos_mu": false
+    },
+    {
+      "no": 2715,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}How do you do anything... you know, {mocking1}even remotely interesting with hands like that?",
+      "cevirisi": "{confused1}Öyle ellerle... bilirsin, {mocking1}uzaktan yakından ilginç sayılabilecek herhangi bir şeyi nasıl beceriyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2716,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[context: what can you do with hands like that?] You mean besides {angry1}punching your groin-face in the face-groin?",
+      "cevirisi": "[context: what can you do with hands like that?] Senin o kasık suratının {angry1}surat kasığına yumruğu gömmek dışında mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 2717,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}I mean, let's say you somehow get the opportunity with the ladies.",
+      "cevirisi": "{sarcastic1}Yani diyelim ki bir şekilde hanımlarla bir fırsat yakaladın.",
+      "bos_mu": false
+    },
+    {
+      "no": 2718,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}SOMEHOW? I had to cancel like five dates with nine super models just to be here!",
+      "cevirisi": "{angry1}BİR ŞEKİLDE Mİ? Sırf buraya gelmek için dokuz süper modelle beş tane randevuyu iptal etmek zorunda kaldım!",
+      "bos_mu": false
+    },
+    {
+      "no": 2719,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Right right right. But what about the bra-factor? {confused1}How do you work the clasp?",
+      "cevirisi": "Tabii, tabii, tabii. Peki ya sütyen faktörü? {confused1}Kopçayı nasıl açıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2720,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}[talking about bras]Ha, like they don't just fly off when the ladies enter {annoyed1}my natural musk fog.",
+      "cevirisi": "{excited1}[talking about bras]Ha, sanki hanımlar {annoyed1}doğal misk sisime girince kopçalar kendiliğinden fırlayıp uçmuyormuş gibi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2721,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{annoyed1}Hey, dork-take, {excited1}you can't be a video game fanboy without digging the complete library of Videlectrix titles, amiright?",
+      "cevirisi": "{annoyed1}Hey, ezik herif, {excited1}Videlectrix oyunlarının tüm arşivine hasta olmadan video oyunu fanboyu olunmaz, haksız mıyım?",
+      "bos_mu": false
+    },
+    {
+      "no": 2722,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I am a proponent of the classics, certainly.",
+      "cevirisi": "Klasiklerin sıkı bir savunucusuyumdur, elbette.",
+      "bos_mu": false
+    },
+    {
+      "no": 2723,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Classic? {excited1}I'm talking about Videlectrix's latest releases!",
+      "cevirisi": "Klasik mi? {excited1}Videlectrix'in en son çıkan oyunlarından bahsediyorum!",
+      "bos_mu": false
+    },
+    {
+      "no": 2724,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Like...?",
+      "cevirisi": "Mesela...?",
+      "bos_mu": false
+    },
+    {
+      "no": 2725,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}[feeder-- like...?] Like \"Snake Boxer 6: Now the Snakes Have Fists Too.\"",
+      "cevirisi": "{excited1}[feeder-- like...?] Mesela \"Snake Boxer 6: Artık Yılanların da Yumrukları Var.\"",
+      "bos_mu": false
+    },
+    {
+      "no": 2726,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}That would make the snakes a greater threat.",
+      "cevirisi": "{sarcastic1}Bu yılanları çok daha büyük bir tehdit haline getirir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2727,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[responding to the fact that snakes with fists are more dangerous] That's the point.",
+      "cevirisi": "[responding to the fact that snakes with fists are more dangerous] Olay da o zaten.",
+      "bos_mu": false
+    },
+    {
+      "no": 2728,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hey, nerd-rancher, how many hits does your little fan site-for-babies that I hate get a month?",
+      "cevirisi": "Hey, inek çobanı, nefret ettiğim o bebeklere yönelik ufak hayran siten ayda kaç tık alıyor?",
+      "bos_mu": false
+    },
+    {
+      "no": 2729,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}I don't really pay attention to that sort of thing.  {frustrated1}A couple million.",
+      "cevirisi": "{sarcastic1}O tür şeylere pek dikkat etmiyorum. {frustrated1}Birkaç milyon.",
+      "bos_mu": false
+    },
+    {
+      "no": 2730,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}[Shocked] HA! RIGHT...I get it.  A few blajillion.  Like on Monday, I'm sure you got seven ka-tillion hits; and on Tuesday, like half a blazillion.",
+      "cevirisi": "{excited1}[Shocked] HA! TABİİ... Anladım. Birkaç blazilyon. Mesela pazartesi kesin yedi ka-tilyon tık almışsındır; salı da yarım blazilyon falan.",
+      "bos_mu": false
+    },
+    {
+      "no": 2731,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[dismissive] Sure.  {angry1}Chump traffic.",
+      "cevirisi": "[dismissive] Tabii. {angry1}Enayi trafiği.",
+      "bos_mu": false
+    },
+    {
+      "no": 2732,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Those weren't even real numbers you just said.",
+      "cevirisi": "Az önce söylediklerin gerçek sayı bile değildi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2733,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}[accusatory] I'm not the only one making up numbers.",
+      "cevirisi": "{thinking1}[accusatory] Sayı uyduran tek kişi ben değilim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2734,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}No, for real, it's like millions. I don't know how many millions.",
+      "cevirisi": "{frustrated1}Hayır, cidden milyonlarca. Kaç milyon bilmiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2735,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{annoyed1}[defensive] Right.  {angry1}Well so does our website, bozo.",
+      "cevirisi": "{annoyed1}[defensive] Tabii. {angry1}Bizim site de o kadar alıyor, palyaço.",
+      "bos_mu": false
+    },
+    {
+      "no": 2736,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[talking about his fans]And so does Bozo's website.",
+      "cevirisi": "[talking about his fans]Palyaçonun sitesi de o kadar alıyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2737,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "They track that on Google Analytics?",
+      "cevirisi": "Bunu Google Analytics'ten mi takip ediyorlar?",
+      "bos_mu": false
+    },
+    {
+      "no": 2738,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}[talking about the number of swimsuit models who visit his site]WE HAVE THE DATA.",
+      "cevirisi": "{angry1}[talking about the number of swimsuit models who visit his site]ELİMİZDE VERİLER VAR.",
+      "bos_mu": false
+    },
+    {
+      "no": 2739,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hey dork. Hey dork. Hey dork.",
+      "cevirisi": "Hey ezik. Hey ezik. Hey ezik.",
+      "bos_mu": false
+    },
+    {
+      "no": 2740,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I assume you're talking to me.",
+      "cevirisi": "Bana hitap ettiğini varsayıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2741,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}You know it. {default1} What sort of chintzy setup do you have at home?",
+      "cevirisi": "{happy1}Aynen öyle. {default1} Evde ne tür dandik bir sistemin var bakalım?",
+      "bos_mu": false
+    },
+    {
+      "no": 2742,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Well, I built my desktop, it's pretty nice.  I've got uh... let's see [thinking]...",
+      "cevirisi": "{mocking1}Masaüstümü kendim topladım, epey sağlamdır. Şey var... dur bakayım [thinking]...",
+      "bos_mu": false
+    },
+    {
+      "no": 2743,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}[interputing] YEAH YEAH, I hate you whatever.  {excited1}I've got like like a 500cc super core Compe with like a tetra-bat of graphics and all the bells and whistles.",
+      "cevirisi": "{angry1}[interputing] HE HE, senden nefret ediyorum neyse. {excited1}Bende 500cc süper çekirdekli Compe var, bir tetra-bayt grafik kartı ve bilumum zil, düdük ne ararsan hepsi mevcut.",
+      "bos_mu": false
+    },
+    {
+      "no": 2744,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Actually, the entire computer is made out of bells and whistles.",
+      "cevirisi": "Aslında bilgisayarın tamamı zillerden ve düdüklerden yapılmış.",
+      "bos_mu": false
+    },
+    {
+      "no": 2745,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "So, it's completely custom.",
+      "cevirisi": "Yani tamamen özel yapım.",
+      "bos_mu": false
+    },
+    {
+      "no": 2746,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Yeah, yeah!  {excited1}And those bells and whistles are made out of flutes and oboes.",
+      "cevirisi": "{happy1}Aynen, aynen! {excited1}O zillerle düdükler de flütlerden ve obualardan yapılmış.",
+      "bos_mu": false
+    },
+    {
+      "no": 2747,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "It's ok to be jealous of my style.",
+      "cevirisi": "Tarzımı kıskanabilirsin, sorun değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 2748,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll keep that in mind.",
+      "cevirisi": "Aklımda bulundururum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2749,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hey, {angry1}four eyes.",
+      "cevirisi": "Hey, {angry1}dört göz.",
+      "bos_mu": false
+    },
+    {
+      "no": 2750,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Are you talking to me?",
+      "cevirisi": "{confused1}Bana mı diyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2751,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}[context: you talking to me?]What do you think?",
+      "cevirisi": "{angry1}[context: you talking to me?]Sence?",
+      "bos_mu": false
+    },
+    {
+      "no": 2752,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}I have no goddamn idea.",
+      "cevirisi": "{confused1}Lanet olası en ufak bir fikrim yok.",
+      "bos_mu": false
+    },
+    {
+      "no": 2753,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You're a total game-wad, right? {thinking1}Well what game are you playing right now?",
+      "cevirisi": "Sen tam bir oyun manyağısın, değil mi? {thinking1}Peki şu sıralar hangi oyunu oynuyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2754,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Couple betas, some Monday Night Combat.  New Rock Band oughta be pretty cool.",
+      "cevirisi": "{mocking1}Birkaç beta, biraz Monday Night Combat. Yeni Rock Band de epey iyi olacak gibi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2755,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{annoyed1}Oh, so baby games. Right, ya... mmgghm",
+      "cevirisi": "{annoyed1}Ha, yani bebek oyunları. Tabii ya... hımm.",
+      "bos_mu": false
+    },
+    {
+      "no": 2756,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Hehe, baby games...",
+      "cevirisi": "{happy1}Hehe, bebek oyunları...",
+      "bos_mu": false
+    },
+    {
+      "no": 2757,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}No baby has the hand-eye coordination to even CONSIDER...",
+      "cevirisi": "{frustrated1}Hiçbir bebekte bunu DÜŞÜNECEK el-göz koordinasyonu bile yok...",
+      "bos_mu": false
+    },
+    {
+      "no": 2758,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}Now, Blistergeist is a test of a real man's mettle.  It's a shoe-in for this year's Strong Bad GOTY [pronounced \"goatey\"] award.",
+      "cevirisi": "{excited1}Bak, Blistergeist gerçek bir erkeğin yüreğini sınar. Bu yılın Strong Bad GOTY [pronounced \"goatey\"] ödülünü şimdiden garantiledi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2759,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}That's a make believe thing.",
+      "cevirisi": "{frustrated1}Öyle bir şey yok, uyduruyorsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 2760,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{annoyed1}That's what I would say too if I lived a sad, sheltered life away from real videro-games.",
+      "cevirisi": "{annoyed1}Gerçek videro-oyunlarından uzak, acınası ve fanus içinde bir hayat yaşasam ben de öyle derdim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2761,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "At least this is better than poker night at Homestar's.",
+      "cevirisi": "En azından bu, Homestar'daki poker gecesinden iyidir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2762,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Marzipan is always walking around {angry1}au-natural trying to get us to play no-loser Candyland.",
+      "cevirisi": "Marzipan sürekli {angry1}çırılçıplak ortalıkta dolanıp bize \"kaybedeni olmayan Candyland\" oynatmaya çalışıyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2763,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}What's no-loser Candyland?",
+      "cevirisi": "{confused1}Kaybedeni olmayan Candyland de ne?",
+      "bos_mu": false
+    },
+    {
+      "no": 2764,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I don't know,{angry1} LOSER.",
+      "cevirisi": "Ne bileyim,{angry1} EZİK.",
+      "bos_mu": false
+    },
+    {
+      "no": 2765,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Your hair looks like a greasy hedgehog (un-associated with any video game license...) that went to the barber and said, {happy1}\"Just a little off the suck, please.\"",
+      "cevirisi": "Saçların (herhangi bir video oyunu lisansıyla ilgisi olmayan...) berbere gidip {happy1}\"Şu rezillikten biraz alıver lütfen\" demiş yağlı bir kirpiye benziyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2766,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "People always assume hedgehogs are greasy.  {sarcastic1}Members of the order erinaceamorpha are proud and extremely fastidious mammals.",
+      "cevirisi": "İnsanlar hep kirpilerin yağlı olduğunu varsayar. {sarcastic1}Erinaceomorpha takımının mensupları mağrur ve son derece titiz memelilerdir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2767,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You said it, not me.",
+      "cevirisi": "Bunu sen dedin, ben değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 2768,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}If one can overcome his trepidation at the sight of her spines, a hedgehog can make a wonderful pet.",
+      "cevirisi": "{mocking1}İnsan onun dikenlerini görünce duyduğu ürpertiyi aşabilirse, kirpi harika bir evcil hayvan olabilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2769,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Or {happy1}companion.",
+      "cevirisi": "{mocking1}Ya da {happy1}yoldaş.",
+      "bos_mu": false
+    },
+    {
+      "no": 2770,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Their spines are not spines at all. But, soft hairs, made firm with karatin.",
+      "cevirisi": "{exuberant1}Dikenleri aslında hiç de diken değildir. Keratinle sertleşmiş yumuşak tüylerdir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2771,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}At first she may bristle at your touch.",
+      "cevirisi": "{exuberant1}Başta dokunuşuna dikenlerini kabartabilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2772,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}But as she warms to you...",
+      "cevirisi": "{exuberant1}Ama sana ısındıkça...",
+      "bos_mu": false
+    },
+    {
+      "no": 2773,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}...she may place a tiny paw on the glass...",
+      "cevirisi": "{exuberant1}...cama minicik bir pati koyabilir...",
+      "bos_mu": false
+    },
+    {
+      "no": 2774,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Whispering, touch me. Touch me like no man ever could.",
+      "cevirisi": "{exuberant1}Fısıldayarak: Dokun bana. Hiçbir erkeğin dokunamadığı gibi dokun bana.",
+      "bos_mu": false
+    },
+    {
+      "no": 2775,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{embarassed1}[Snaps out of it] I'm sorry, you were saying?",
+      "cevirisi": "{embarassed1}[Snaps out of it] Affedersin, ne diyordun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2776,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[context: you were saying?] Oh nothing, just puking in my pants.",
+      "cevirisi": "[context: you were saying?] Yok bir şey, sadece pantolonuma kusuyordum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2777,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "This treehouse of{angry1} nerds {excited1}pales in comparison to an even more secret club that I go to.",
+      "cevirisi": "Bu {angry1}inekler ağaç evi, {excited1}benim gittiğim çok daha gizli bir kulübün yanında solda sıfır kalır.",
+      "bos_mu": false
+    },
+    {
+      "no": 2778,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}In Strong Badia? Somewhere between an old tire and a pile of dog****?",
+      "cevirisi": "{sarcastic1}Strong Badia'da mı? Eski bir lastikle bir yığın köpek boku arasında bir yerde mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 2779,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}Maybe you have to knock three times on the skull of a dead hobo in the bushes, perhaps.",
+      "cevirisi": "{sarcastic1}Belki de çalılıklardaki ölü bir serserinin kafatasına üç kez tıklatman gerekiyordur, kim bilir.",
+      "bos_mu": false
+    },
+    {
+      "no": 2780,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Ha, you wish you knew where it was.  And even if you did, they wouldn't let you in.",
+      "cevirisi": "{happy1}Ha, nerede olduğunu bilmeyi çok isterdin. Bilsen bile seni içeri almazlardı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2781,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Look at you.",
+      "cevirisi": "Şu haline bak.",
+      "bos_mu": false
+    },
+    {
+      "no": 2782,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "A fella's got to look dignified.  {excited1}And talk like a southern-fried-church picnic.",
+      "cevirisi": "İnsanın biraz vakur görünmesi lazım. {excited1}Bir de Güneyli kilise pikniği gibi konuşması.",
+      "bos_mu": false
+    },
+    {
+      "no": 2783,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Then you have to know four inside out passwords, an invisible handshake and a covered dish. MMM I love sweet yams.",
+      "cevirisi": "{happy1}Sonra dört tane ters yüz edilmiş parola, görünmez bir el sıkışma bilmen ve yanında üstü kapalı bir kap yemek getirmen lazım. MMM, tatlı patatese bayılırım.",
+      "bos_mu": false
+    },
+    {
+      "no": 2784,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm not sure we're talking about a real place.",
+      "cevirisi": "Gerçek bir yerden bahsettiğimizden emin değilim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2785,
+      "kaynak_dosya": "strongbad_tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Rejoice-aluejia, brethren.",
+      "cevirisi": "{happy1}Şükür-eluya, kardeşlerim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2786,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hey, Heavy --  you know any hot Russian spies?",
+      "cevirisi": "Hey Heavy -- hiç ateşli Rus casusu tanıyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2787,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{angry1}[Stern] I hate spies.",
+      "cevirisi": "{angry1}[Stern] Casuslardan nefret ederim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2788,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{excited1}But you gotta have the inside line on some deadly minxes named Natalya or Kruschevia, right?",
+      "cevirisi": "{excited1}Ama Natalya ya da Kruşçevya adında ölümcül afetlere ulaşabileceğin bir hattın vardır herhalde, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 2789,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Stern] You want hot spy?",
+      "cevirisi": "[Stern] Ateşli casus mu istiyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2790,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Am I not wrestle-man? {happy1}Do I not wrestle-BLEED?",
+      "cevirisi": "Ben güreş adamı değil miyim? {happy1}Güreş-KANIM akmaz mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 2791,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Stern] I have friend who gets you a hot spy.",
+      "cevirisi": "[Stern] Sana ateşli bir casus bulacak arkadaşım var.",
+      "bos_mu": false
+    },
+    {
+      "no": 2792,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Get him on the two-way, man!",
+      "cevirisi": "{happy1}Telsizden bağla şunu, dostum!",
+      "bos_mu": false
+    },
+    {
+      "no": 2793,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}His name is PYRO.",
+      "cevirisi": "{intimidating1}Adı PYRO.",
+      "bos_mu": false
+    },
+    {
+      "no": 2794,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}[Whispers] Just real quick: the spy is hot in this case, {default1}because it is on fire.",
+      "cevirisi": "{sarcastic1}[Whispers] Hızlıca bir not: Casus bu vakada ateşli, {default1}çünkü alev almış durumda.",
+      "bos_mu": false
+    },
+    {
+      "no": 2795,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sad1}Oh.  Not as good.",
+      "cevirisi": "{sad1}Ha. O kadar iyi değilmiş.",
+      "bos_mu": false
+    },
+    {
+      "no": 2796,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Hey Hefty Bag -- {thinking1}you ever play video games?",
+      "cevirisi": "Hey Battal Boy -- {thinking1}hiç video oyunu oynar mısın?",
+      "bos_mu": false
+    },
+    {
+      "no": 2797,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Just one.",
+      "cevirisi": "Sadece bir tane.",
+      "bos_mu": false
+    },
+    {
+      "no": 2798,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[asking heavy his favorite game] Oh yeah? What tickles your fancy?",
+      "cevirisi": "[asking heavy his favorite game] Öyle mi? Keyfini ne gıdıklıyor bakalım?",
+      "bos_mu": false
+    },
+    {
+      "no": 2799,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "It is called...",
+      "cevirisi": "Adı...",
+      "bos_mu": false
+    },
+    {
+      "no": 2800,
+      "kaynak_dosya": "strongbad_tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}WoW?",
+      "cevirisi": "{confused1}WoW mu?",
+      "bos_mu": false
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "parca_no": 5,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 401,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "New Unlock!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 402,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Settings",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 403,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "GAME SETTINGS",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 404,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "GRAPHICS SETTINGS",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 405,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "SOUND SETTINGS",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 406,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "DIALOG SETTINGS",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 407,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "CREDITS",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 408,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "NEW GAME",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 409,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Hey Max... {sarcastic1}remember when you found that time machine and went back to 1964 and met Momma Bosco?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 410,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Yeah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 411,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Out of curiosity... did anything ever... happen with that?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 412,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Well, Sam and I jumped through time and encountered a cow hybrid version of Bosco on a spaceship.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 413,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "No, I mean, with Momma Bosco. {sarcastic1}...Between you and her.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 414,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{suspicious1}Uhh...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 415,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Ya know; did you guys get down to anything untoward?  {confused1}Or toward even?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 416,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Maybe while Sam was in the time machine.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 417,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{exuberant1}You can tell me.  I'll put it in the vault.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 418,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{psycho1}Deep in the vault.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 419,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{worried1}[Horrified] Are you asking me if I ever schtupped Momma Bosco?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 420,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}No?  {default1}Never mind then.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 421,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "You know this place has been around for almost a hundred years?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 422,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{incredulous1}Wow, that's older than some frozen burritos I've sucked down.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 423,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}This was the original location of Dixon Kent's Games and Amusements Factory, founded in 1899.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 424,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}When Kent found out that an early draft of the 18th Amendment contained a clause outlawing the sale of games and amusements, {exuberant1}he opened this place in secret {sarcastic1}so makers and enthusiasts would always have a place to go.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 425,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{mocking1}Hence the tight security and pat down at the door.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 426,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}I just thought they were being courteous!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 427,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Max, {confused1}give me the skinny on your pockets.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 428,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{aloof1}Excuuuuse me?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 429,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}You know, where you keep all that stuff.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 430,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{mocking1}That's like Hollywood magic, right?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 431,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{aloof1}No, but that was a nickname of mine in college.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 432,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Really?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 433,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{aloof1}No, I never went to college.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 434,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Max, {confused1}how'd you learn to play cards?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 435,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Funny you should ask!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 436,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "This one time, {happy1}Sam and I were busting up a crime syndicate down in Atlantic City. A road job.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 437,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Indeed.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 438,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Yeah! So we're tailing this  {devilish1}low level mafia bum for an hour and {happy1}he pulls up outside of a casino and before he can go in Sam says {sarcastic1}\"Well little buddy, we better nab this guy quicker than a Pittsburgh driver taking a left on a green in rush hour.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 439,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{incredulous1}I couldn't have agreed more.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 440,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{devilish1}So I grab a tire iron out of the back seat, right, hop out of the Desoto, and {happy1}pummel this guy like a pinata.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 441,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{worried1}Yow!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 442,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Blindfold and all!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 443,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}...That doesn't really answer my question.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 444,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}You asked me a question?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 445,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Hey Max, {sarcastic1}how do you like being a freelance police officer?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 446,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}It's the best!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 447,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}I bet it is.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 448,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}But that's not all I do!  {happy1}I'm also available for babysitting, bat mitzvahs and general shakedowns. {confused1}Do you know anybody who needs work?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 449,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}See, this is why I think we get along -- {mocking1}you're a renaissance man.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 450,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Do you need anybody roughed up?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 451,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}There's a bird at the pet store that's been giving me a little beak,{frustrated1} yeah.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 452,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Ooh, putting a wiseacre in his place is my{happy1} speciality!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 453,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{suspicious1}The music in this joint reminds me of the time a bunch of hippos escaped the zoo, {incredulous1}fell into league with a criminal blues band and started transporting illicit goods across the East River.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 454,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{frustrated1}Ugh, hippos. Corpulent brigands; {happy1}nothing like their elegant ungulate sisters {exuberant1}the giraffes.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 455,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Huh?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 456,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}You know what I'm talking about.  Those slender necks?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 457,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{shocked1}HUH?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 458,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}So long and muscular...you just want to wrap your arms around them...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 459,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{exuberant1}And then maybe your legs... just to see what it feels like.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 460,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "You want to get up there, and just sway in the ****ing wind.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 461,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{embarassed1}No? Is that not...? {stunned1}Okay.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 462,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Tycho, that's a snazzy watch!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 463,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Thanks Max. {sarcastic1}It's what the Heavy might call a \"rare drop.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 464,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}How do you mean?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 465,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Sometimes, {psycho1}when you kill a man, his corpse can be looted for \"special items.\"",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 466,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Like kidneys to be sold on the black market!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 467,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Precisely.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 468,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}So you looted that off a bad guy?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 469,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Yeah, I had to tear it off the wrist{Default1} of a real bastard.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 470,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Tycho, is there a lot of criminal activity in the Pacific Northwest?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 471,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Same as anywhere else, I suppose. It has its douchers, sure, but there aren't any real villains.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 472,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}That's alright, Sam and I can subsist on a limitless supply of two-bit hoodlums.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 473,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Oh, or if you know of just one cabal of greedy corporate monsters, hell-bent on blanketing an entire generation in a deep, exploitative sadness that would do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 474,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Oh, so {Default1}chains of used videogame resellers? Yeah, we've got those.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 475,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Mr. Weapons, how do you like your line of work?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 476,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "It is good.  {intimidating1}There are many benefits.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 477,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Like a free pass to snuff out bad guys or a waffle bar in the commissary?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 478,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{intimidating1}Both. {pleased1}And full dental.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 479,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{aloof1}Mr. Weapons, do you have any interest in moonlighting?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 480,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{furious1}[Offended, no one knows why] WHAT?! I AM NOT MOONLIGHTER!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 481,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}I'm just talking about a little work on the side!  {sarcastic1}Maybe hang out with Sam and I two nights a week and beat up goons.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 482,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{thinking1}Oh.  {stumped1}I can not do this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 483,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}Come on, it's fun! And free!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 484,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{upset1}No, I am sure it is.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 485,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{confused1}Then what's the problem?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 486,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{upset1}I have non-compete.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 487,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{incredulous1}[Realizing] Ahh...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 488,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Mr. Weapons! {aloof1}I'm in the market for a new firearm.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 489,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Something classy and understated to supplement my daily driver.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 490,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{thinking1}Hmm, for you I would not recommend mini-gun then.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 491,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{default1}You know,{angry1} there is this fast baby man who annoys me greatly with shotgun.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 492,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Ooh! Ooh! What are the available options? I'll spring for leather!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 493,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Yes, this is good for you.  {pleased1}I suggest Force-A-Nature.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 494,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}Excellent! I'll head down to the dealership tomorrow and tell them Heavy Weapons Guy sent me.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 495,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "There is no need.  I know guy.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 496,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "I will make hat from you, little bunny.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 497,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{sarcastic1}How about I just sit on your head and shoot guys?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 498,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{thinking1}[Thoughtful] This is good idea.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 499,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "{happy1}[Singing to himself] Saaaandvich... saaaaaandvich... Iloveyousaaaaandvich...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 500,
+      "kaynak_dosya": "banter_english.landb",
+      "konusmacı": "Banter (Genel Sohbet)",
+      "orijinal": "Would you like someone to order you some food?",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+test_oyun/
+extract/
+*.ttarch
+*.ttarch2
+
+build/1_CelebrityPoker_pc_data.ttarch
+test_oyun/Pack/3_CelebrityPoker_pc_ms.ttarch
+test_oyun/Pack/4_CelebrityPoker_pc_tx.ttarch

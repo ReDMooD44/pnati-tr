@@ -1,0 +1,808 @@
+{
+  "parca_no": 35,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 3401,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}And as you smash and crush your way through these blocks, out of the corner of your eye, you see your enemy in a pit similar to your own.",
+      "cevirisi": "{pissed1}Ve sen bu blokları parçalayıp ezerek yolunu açarken, göz ucuyla düşmanını seninkine benzer bir çukurun içinde görüyorsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 3402,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I can kill this enemy?",
+      "cevirisi": "Bu düşmanı öldürebilir miyim?",
+      "bos_mu": false
+    },
+    {
+      "no": 3403,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}Yes, Heavy.  Yes you can.  For every block you destroy will be re-delivered upon HIS head.",
+      "cevirisi": "{psycho1}Evet, Heavy.  Hem de nasıl.  Çünkü yok ettiğin her blok doğrudan ONUN kafasına inecek.",
+      "bos_mu": false
+    },
+    {
+      "no": 3404,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}And if you manage to break many blocks in combination, the sheer volume of stone will overcome him.",
+      "cevirisi": "{psycho1}Üstelik birden fazla bloğu kombo yapıp kırabilirsen, yağan taşların muazzam kütlesi onu alt edecek.",
+      "bos_mu": false
+    },
+    {
+      "no": 3405,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}You will hear his bones bend and snap beneath stone rain.",
+      "cevirisi": "{exuberant1}Taş yağmurunun altında kemiklerinin bükülüp çıtırdadığını duyacaksın.",
+      "bos_mu": false
+    },
+    {
+      "no": 3406,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}Do you think you would like this game?",
+      "cevirisi": "{psycho1}Sence bu oyunu sever miydin?",
+      "bos_mu": false
+    },
+    {
+      "no": 3407,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}Yes.  I think so.  Very much.",
+      "cevirisi": "{happy1}Evet.  Öyle sanırım.  Hem de çok.",
+      "bos_mu": false
+    },
+    {
+      "no": 3408,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Heavy, {confused1}concerning your firearm, what sort of caliber are we talking?",
+      "cevirisi": "Heavy, {confused1}şu ateşli silahın hakkında, nasıl bir kalibreden bahsediyoruz?",
+      "bos_mu": false
+    },
+    {
+      "no": 3409,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}Big.",
+      "cevirisi": "{pleased1}Büyük.",
+      "bos_mu": false
+    },
+    {
+      "no": 3410,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Like what? Are we talking .300 Weatherby Mag here?",
+      "cevirisi": "{confused1}Ne kadar mesela? .300 Weatherby Mag ayarında bir şey mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3411,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}Bigger.",
+      "cevirisi": "{intimidating1}Daha büyük.",
+      "bos_mu": false
+    },
+    {
+      "no": 3412,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}.50 Cal? Thereabouts?",
+      "cevirisi": "{confused1}.50 kalibre mi? O civarlarda mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3413,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}Bigger than .50 caliber.  They are handmade, custom tooled cartridges with classified diameter.",
+      "cevirisi": "{intimidating1}.50 kalibreden büyük.  El yapımı, özel işlenmiş, çapı devlet sırrı olan fişekler.",
+      "bos_mu": false
+    },
+    {
+      "no": 3414,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{psycho1}Why's that?",
+      "cevirisi": "{psycho1}Neden peki?",
+      "bos_mu": false
+    },
+    {
+      "no": 3415,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}So enemy cannot use ammunition. {intimidating1} But Sasha can chew through theirs.",
+      "cevirisi": "{pleased1}Düşman mermimi kullanamasın diye. {intimidating1} Ama Sasha onlarınkini çatır çatır yer.",
+      "bos_mu": false
+    },
+    {
+      "no": 3416,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Diabolical!",
+      "cevirisi": "{exuberant1}Şeytanca!",
+      "bos_mu": false
+    },
+    {
+      "no": 3417,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}I think so.",
+      "cevirisi": "{pleased1}Bence de.",
+      "bos_mu": false
+    },
+    {
+      "no": 3418,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}Really?  I heard that there was shame.",
+      "cevirisi": "{sarcastic1}Cidden mi?  Ben utanç verici oluyor diye duymuştum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3419,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}In Russia it is no shame to try and fail.",
+      "cevirisi": "{thinking1}Rusya'da deneyip başarısız olmak ayıp değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 3420,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}Can feel no shame if dead.",
+      "cevirisi": "{pleased1}Ölüysen utanç hissedemezsin.",
+      "bos_mu": false
+    },
+    {
+      "no": 3421,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{thinking1}Once, I see Red Doctor walk up to me.",
+      "cevirisi": "{thinking1}Bir keresinde RED Doktoru'nun bana doğru yürüdüğünü gördüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 3422,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "A friend of yours?",
+      "cevirisi": "Arkadaşın mıydı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3423,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Yes.  {intimidating1}But I pull trigger and kill him with many bullets.",
+      "cevirisi": "Evet.  {intimidating1}Ama tetiği çektim ve bir sürü mermiyle öldürdüm onu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3424,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}You do this a lot.  Why would you do that to a friend?",
+      "cevirisi": "{confused1}Bunu çok sık yapıyorsun.  Bir arkadaşına neden böyle bir şey yapasın ki?",
+      "bos_mu": false
+    },
+    {
+      "no": 3425,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}He was not Doctor.  He was {intimidating1}[emphasis] BLUFFING.",
+      "cevirisi": "{pleased1}O Doktor değildi.  {intimidating1}[emphasis] BLÖF YAPIYORDU.",
+      "bos_mu": false
+    },
+    {
+      "no": 3426,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Don't crush your grape, Comrade Genius.",
+      "cevirisi": "Beynini fazla yorma, Yoldaş Dahi.",
+      "bos_mu": false
+    },
+    {
+      "no": 3427,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}Hey, Heavy. I just finished this Russian fantasy novel called The Dirge of the Moskva.  {mocking1}Ever read it?",
+      "cevirisi": "{sarcastic1}Hey, Heavy. Az önce \"Moskva Ağıtı\" diye bir Rus fantastik romanını bitirdim.  {mocking1}Hiç okudun mu?",
+      "bos_mu": false
+    },
+    {
+      "no": 3428,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No.",
+      "cevirisi": "Hayır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3429,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Oh.  Well what's your favorite book?",
+      "cevirisi": "{confused1}Ha.  Peki en sevdiğin kitap hangisi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3430,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I prefer war.",
+      "cevirisi": "Ben savaşı tercih ederim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3431,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Ah, War and Peace.  Tolstoy. {sarcastic1}Tasteful.",
+      "cevirisi": "{mocking1}Ah, Savaş ve Barış.  Tolstoy. {sarcastic1}Zevkli seçim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3432,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "No.  Just war.",
+      "cevirisi": "Hayır.  Sadece savaş.",
+      "bos_mu": false
+    },
+    {
+      "no": 3433,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}Art of War? Sun Tszu?",
+      "cevirisi": "{confused1}Savaş Sanatı? Sun Tzu?",
+      "bos_mu": false
+    },
+    {
+      "no": 3434,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{happy1}I like \"Tsar Hunger,\" by Leonid Andreyev.  {thinking1}You know this?",
+      "cevirisi": "{happy1}Leonid Andreyev'in \"Çar Açlık\" eserini severim.  {thinking1}Bunu biliyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3435,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{confused1}I... hmm.  I'm afraid I don't.",
+      "cevirisi": "{confused1}Ben... hım.  Korkarım bilmiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3436,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{ecstatic1}Is classic.",
+      "cevirisi": "{ecstatic1}Klasiktir.",
+      "bos_mu": false
+    },
+    {
+      "no": 3437,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{Happy1}This is good soldier...this one is good doctor... you are demolitions  man...",
+      "cevirisi": "{Happy1}Bu iyi bir asker... bu iyi bir doktor... sen de bomba uzmanısın...",
+      "bos_mu": false
+    },
+    {
+      "no": 3438,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Are you naming your chips?",
+      "cevirisi": "Fişlerine isim mi takıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3439,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pleased1}[Wistful] They all fight like good friends.",
+      "cevirisi": "{pleased1}[Wistful] Hepsi iyi dostlar gibi savaşır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3440,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{intimidating1}Which I melt down to make custom bullets.",
+      "cevirisi": "{intimidating1}Sonra eritip özel mermi yaparım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3441,
+      "kaynak_dosya": "tycho_heavy_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}But yeah, I have woman.",
+      "cevirisi": "{sarcastic1}Ama evet, bir kadınım var.",
+      "bos_mu": false
+    },
+    {
+      "no": 3442,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}[Singing to himself] Saaaandvich... saaaaaandvich... Iloveyousaaaaandvich...",
+      "cevirisi": "{happy1}[Singing to himself] Saaaandviç... saaaaaandviç... Seniseviyorumsaaaaandviç...",
+      "bos_mu": false
+    },
+    {
+      "no": 3443,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Would you like someone to order you some food?",
+      "cevirisi": "Birinin sana yiyecek bir şeyler sipariş etmesini ister misin?",
+      "bos_mu": false
+    },
+    {
+      "no": 3444,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "No, I am ok.  I bring my own.",
+      "cevirisi": "Hayır, iyiyim.  Kendi yemeğimi getirdim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3445,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}I don't want to know where you were keeping that.",
+      "cevirisi": "{confused1}Onu nerende sakladığını bilmek istemiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3446,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}[Excited, he knows the answer to a question] OOH I KNOW, I KNOW!",
+      "cevirisi": "{happy1}[Excited, he knows the answer to a question] OOH BEN BİLİYORUM, BEN BİLİYORUM!",
+      "bos_mu": false
+    },
+    {
+      "no": 3447,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}You look very familiar, bunny.",
+      "cevirisi": "{thinking1}Çok tanıdık geliyorsun, tavşancık.",
+      "bos_mu": false
+    },
+    {
+      "no": 3448,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}How closely do you follow the Manhattan crime blotter? {happy1}Wait -- you didn't go to the Spiro Agnew School of the Arts, did you?",
+      "cevirisi": "{confused1}Manhattan polis bültenini ne kadar yakından takip ediyorsun? {happy1}Dur bir saniye... yoksa Spiro Agnew Sanat Okulu'na mı gittin?",
+      "bos_mu": false
+    },
+    {
+      "no": 3449,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}You attended? Didn't take you for the book learnin' type.",
+      "cevirisi": "{confused1}Orada mı okudun? Seni hiç kitap kurdu tipine benzetmemiştim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3450,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}No, but Sam and I pinched their gym teacher in a black market jock strap ring in the 80's.",
+      "cevirisi": "{aloof1}Yok, ama Sam ile 80'lerde okulun beden eğitimi hocasını karaborsa kuki şebekesi kurmaktan enselemiştik.",
+      "bos_mu": false
+    },
+    {
+      "no": 3451,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I'd be surprised if any student didn't remember a man the size of a dog choking out a large man with a unibrow.",
+      "cevirisi": "{sarcastic1}Köpek boyutunda bir adamın tek kaşlı iri bir herifi boğazlamasını hatırlamayan öğrenci varsa şaşarım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3452,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Oh man, this reminds me of the time Artie Flopshark rigged an entire poker tournament so he could pay off his loan shark.",
+      "cevirisi": "{sarcastic1}Vay be, bu bana Artie Flopshark'ın tefeciye olan borcunu kapatmak için koskoca poker turnuvasına şike karıştırdığı zamanı hatırlattı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3453,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}I know of these.  This is respectable profession in motherland.",
+      "cevirisi": "{thinking1}Bilirim bunları.  Anavatanda saygın meslektir.",
+      "bos_mu": false
+    },
+    {
+      "no": 3454,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Yeah, well over here these scumbags have UNIONIZED.  Artie said he owed the credit union a heckuva lot of bread.",
+      "cevirisi": "{sarcastic1}Evet, ama burada bu pislikler SENDİKALAŞMIŞ.  Artie kredi sendikasına bir dünya papel borçlu olduğunu söyledi.",
+      "bos_mu": false
+    },
+    {
+      "no": 3455,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Did he say why?",
+      "cevirisi": "{confused1}Nedenini söyledi mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3456,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Just that they were going to put him under a bunch of water. {aloof1}Give him the ol' cement shoes. Drop him in the bay.",
+      "cevirisi": "Sadece onu suların altına gömeceklerini söyledi. {aloof1}Klasik beton ayakkabı muhabbeti. Körfeze atacaklarmış.",
+      "bos_mu": false
+    },
+    {
+      "no": 3457,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "It doesn't matter though, {sarcastic1}because Flint Paper got to him first.  {happy1}Oooh wee did he make him pay!",
+      "cevirisi": "Gerçi fark etmez, {sarcastic1}çünkü Flint Paper ona daha önce ulaştı.  {happy1}Vay anasını, fena benzetti herifi!",
+      "bos_mu": false
+    },
+    {
+      "no": 3458,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Maybe his mortgage was under water and {frustrated1}your friend injured a man trying to keep his HOME.",
+      "cevirisi": "{confused1}Belki de ev kredisi \"sular altındaydı\", yani batıktı ve {frustrated1}arkadaşın sadece EVİNİ kurtarmaya çalışan bir adamı sakatladı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3459,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}How did he rig the tourney anyway?",
+      "cevirisi": "{confused1}Turnuvaya nasıl şike karıştırmış peki?",
+      "bos_mu": false
+    },
+    {
+      "no": 3460,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}I dunno.  He won though.  So, you know, it was CLEARLY rigged. {sarcastic1} A guy can't just win a tournament.",
+      "cevirisi": "{confused1}Ne bileyim.  Ama kazandı işte.  Yani, anlarsın ya, BESBELLİ şike vardı. {sarcastic1} Bir adam öyle durduk yere turnuva kazanamaz.",
+      "bos_mu": false
+    },
+    {
+      "no": 3461,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Seeing all these Aces reminds me of this dream I had where I could use a playing card to read people's minds.",
+      "cevirisi": "Bunca As'ı görmek bana bir oyun kartıyla insanların zihnini okuyabildiğim o rüyayı hatırlattı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3462,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Do you ever have any weird dreams, Mr. Weapons?",
+      "cevirisi": "Hiç tuhaf rüyalar görür müsün Bay Weapons?",
+      "bos_mu": false
+    },
+    {
+      "no": 3463,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I sometimes dream that I am killed.  There is blood everywhere.",
+      "cevirisi": "Bazen öldürüldüğümü görürüm rüyamda.  Her yer kan içinde.",
+      "bos_mu": false
+    },
+    {
+      "no": 3464,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "But I wake up and realize this is ridiculous.  Nobody can kill Heavy Weapons Guy!",
+      "cevirisi": "Ama uyanıp bunun saçmalık olduğunu anlarım.  Kimse Heavy Weapons Guy'ı öldüremez!",
+      "bos_mu": false
+    },
+    {
+      "no": 3465,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Riiiiight...",
+      "cevirisi": "Tabiiiiii...",
+      "bos_mu": false
+    },
+    {
+      "no": 3466,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{suspicious1}Seeing all these Aces reminds me of this dream I had where I could use a playing card to read people's minds.",
+      "cevirisi": "{suspicious1}Bunca As'ı görmek bana bir oyun kartıyla insanların zihnini okuyabildiğim o rüyayı hatırlattı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3467,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}Do you ever have any weird dreams, Mr. Weapons?",
+      "cevirisi": "{confused1}Hiç tuhaf rüyalar görür müsün Bay Weapons?",
+      "bos_mu": false
+    },
+    {
+      "no": 3468,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stumped1}I sometimes dream that I am killed.  {thinking1}There is blood everywhere.",
+      "cevirisi": "{stumped1}Bazen öldürüldüğümü görürüm rüyamda.  {thinking1}Her yer kan içinde.",
+      "bos_mu": false
+    },
+    {
+      "no": 3469,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}But I wake up and realize {ecstatic1}this is ridiculous.  {happy1}Nobody can kill Heavy Weapons Guy!",
+      "cevirisi": "{happy1}Ama uyanıp {ecstatic1}bunun saçmalık olduğunu anlarım.  {happy1}Kimse Heavy Weapons Guy'ı öldüremez!",
+      "bos_mu": false
+    },
+    {
+      "no": 3470,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{embarassed1}Riiiiight...",
+      "cevirisi": "{embarassed1}Tabiiiiii...",
+      "bos_mu": false
+    },
+    {
+      "no": 3471,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Playing cards reminds me of the time Sam and I were hired to whack a guy for longshoreman's union and they invited us to their high-stakes hearts game.",
+      "cevirisi": "{happy1}Kağıt oynamak bana Sam ile liman işçileri sendikası adına bir herifi indirmek için tutulduğumuzda, bizi yüksek bahisli Kupa Kızı masalarına davet ettikleri zamanı hatırlattı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3472,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I am Union.  RED local 615.",
+      "cevirisi": "Ben de sendikalıyım.  RED 615 No'lu şube.",
+      "bos_mu": false
+    },
+    {
+      "no": 3473,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{confused1}You guys unionized?",
+      "cevirisi": "{confused1}Siz sendikalaştınız mı?",
+      "bos_mu": false
+    },
+    {
+      "no": 3474,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}Eh. It was necessity for group medical.",
+      "cevirisi": "{thinking1}Eh. Toplu sağlık sigortası için mecburduk.",
+      "bos_mu": false
+    },
+    {
+      "no": 3475,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{suspicious1}You know what I love?",
+      "cevirisi": "{suspicious1}Neye bayılıyorum biliyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3476,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}What's that?",
+      "cevirisi": "{sarcastic1}Neymiş o?",
+      "bos_mu": false
+    },
+    {
+      "no": 3477,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Destroying wave after wave of the undead.",
+      "cevirisi": "{devilish1}Dalga dalga gelen zombileri paramparça etmeye.",
+      "bos_mu": false
+    },
+    {
+      "no": 3478,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{psycho1}Word UP. How do you roll?",
+      "cevirisi": "{psycho1}Aynen ÖYLE. Sen ne tarz takılıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3479,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}With my trusty side-arm, of course.",
+      "cevirisi": "{aloof1}Emektar tabancamla, elbette.",
+      "bos_mu": false
+    },
+    {
+      "no": 3480,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{psycho1}I'm more of an auto-shotgun guy.",
+      "cevirisi": "{psycho1}Ben daha çok otomatik pompalı adamıyım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3481,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{incredulous1}Oooh.",
+      "cevirisi": "{incredulous1}Oooh.",
+      "bos_mu": false
+    },
+    {
+      "no": 3482,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{thinking1}[To Player] This is good weapon, no?",
+      "cevirisi": "{thinking1}[To Player] İyi silah, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3483,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sam and I had to limit ourselves to pistols when our cleaning bills started going {happy1}through the roof.",
+      "cevirisi": "Kuru temizleme faturalarımız {happy1}tavan yapınca Sam ile kendimizi tabancayla sınırlamak zorunda kaldık.",
+      "bos_mu": false
+    },
+    {
+      "no": 3484,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Tell me about it.  It's like, {mocking1}Ichor?  Oxyclean ain't cutting it.",
+      "cevirisi": "{sarcastic1}Bana mı söylüyorsun.  Yani, {mocking1}o iblis irini yok mu?  Oxyclean bile sökmüyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3485,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}This pelt is dry clean only.",
+      "cevirisi": "{aloof1}Bu kürk sadece kuru temizleme kabul ediyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3486,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You know what I love?",
+      "cevirisi": "Neye bayılıyorum biliyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3487,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "What's that?",
+      "cevirisi": "Neymiş o?",
+      "bos_mu": false
+    },
+    {
+      "no": 3488,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Destroying wave after wave of the undead.",
+      "cevirisi": "Dalga dalga gelen zombileri paramparça etmeye.",
+      "bos_mu": false
+    },
+    {
+      "no": 3489,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Word UP. How do you roll?",
+      "cevirisi": "Aynen ÖYLE. Sen ne tarz takılıyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3490,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "With my trusty side-arm, of course.",
+      "cevirisi": "Emektar tabancamla, elbette.",
+      "bos_mu": false
+    },
+    {
+      "no": 3491,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm more of an auto-shotgun guy.",
+      "cevirisi": "Ben daha çok otomatik pompalı adamıyım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3492,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Oooh.",
+      "cevirisi": "Oooh.",
+      "bos_mu": false
+    },
+    {
+      "no": 3493,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[To Player] This is good weapon, no?",
+      "cevirisi": "[To Player] İyi silah, değil mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3494,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sam and I had to limit ourselves to pistols when our cleaning bills started going through the roof.",
+      "cevirisi": "Kuru temizleme faturalarımız tavan yapınca Sam ile kendimizi tabancayla sınırlamak zorunda kaldık.",
+      "bos_mu": false
+    },
+    {
+      "no": 3495,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Tell me about it.  It's like, Ichor?  Oxyclean ain't cutting it.",
+      "cevirisi": "Bana mı söylüyorsun.  Yani, o iblis irini yok mu?  Oxyclean bile sökmüyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3496,
+      "kaynak_dosya": "tycho_heavy_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "This pelt is dry clean only.",
+      "cevirisi": "Bu kürk sadece kuru temizleme kabul ediyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3497,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Hey Max... {sarcastic1}remember when you found that time machine and went back to 1964 and met Momma Bosco?",
+      "cevirisi": "Hey Max... {sarcastic1}hani şu zaman makinesini bulup 1964'e gitmiş ve Momma Bosco'yla tanışmıştın ya, hatırlıyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 3498,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Yeah!",
+      "cevirisi": "{happy1}Evet!",
+      "bos_mu": false
+    },
+    {
+      "no": 3499,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}Out of curiosity... did anything ever... happen with that?",
+      "cevirisi": "{sarcastic1}Merakımdan soruyorum... oradan bir şeyler... çıktı mı hiç?",
+      "bos_mu": false
+    },
+    {
+      "no": 3500,
+      "kaynak_dosya": "tycho_max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Well, Sam and I jumped through time and encountered a cow hybrid version of Bosco on a spaceship.",
+      "cevirisi": "Şey, Sam ile zamanda atlayıp bir uzay gemisinde Bosco'nun inek melezi bir versiyonuyla karşılaştık.",
+      "bos_mu": false
+    }
+  ]
+}

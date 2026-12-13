@@ -1,0 +1,808 @@
+{
+  "parca_no": 24,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 2301,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Pow!",
+      "cevirisi": "Bam!",
+      "bos_mu": false
+    },
+    {
+      "no": 2302,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Lame!",
+      "cevirisi": "Dandik!",
+      "bos_mu": false
+    },
+    {
+      "no": 2303,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "The pits!",
+      "cevirisi": "Leş gibi!",
+      "bos_mu": false
+    },
+    {
+      "no": 2304,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "ARRRRG!",
+      "cevirisi": "ARRRRG!",
+      "bos_mu": false
+    },
+    {
+      "no": 2305,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "WHAT?!",
+      "cevirisi": "NE?!",
+      "bos_mu": false
+    },
+    {
+      "no": 2306,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Coooome ON.",
+      "cevirisi": "Haaadi AMA.",
+      "bos_mu": false
+    },
+    {
+      "no": 2307,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Later, hoser.",
+      "cevirisi": "Hadi eyvallah ezik.",
+      "bos_mu": false
+    },
+    {
+      "no": 2308,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Oh man, I'd feel like a real cheeser if I was knocked out by now.",
+      "cevirisi": "Of be dostum, şimdiden elenseydim kendimi harbi salak gibi hissederdim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2309,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Take it easy man, it's only a game.",
+      "cevirisi": "Sakin ol dostum, alt tarafı bir oyun.",
+      "bos_mu": false
+    },
+    {
+      "no": 2310,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[Pointing] Oh man, a loser!",
+      "cevirisi": "[Pointing] Vay be, bir ezik!",
+      "bos_mu": false
+    },
+    {
+      "no": 2311,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Ha, I've got your money money money... MONEY! [like that song]",
+      "cevirisi": "Ha, paraların bende para para para... PARA! [like that song]",
+      "bos_mu": false
+    },
+    {
+      "no": 2312,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[taunt] {annoyed1}Oh man, do you even know how to play?",
+      "cevirisi": "[taunt] {annoyed1}Of be dostum, sen bu oyunu oynamayı biliyor musun bari?",
+      "bos_mu": false
+    },
+    {
+      "no": 2313,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{confused1}No, not really.",
+      "cevirisi": "{confused1}Hayır, pek sayılmaz.",
+      "bos_mu": false
+    },
+    {
+      "no": 2314,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{frustrated1}Do you know what it feels like to have your spirit shattered over a bed of rusty nails?",
+      "cevirisi": "{frustrated1}Ruhunun paslı çivilerden oluşan bir yatak üzerinde paramparça edilmesinin nasıl bir his olduğunu biliyor musun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2315,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{confused1}A leetle.  I am better at shooting things.",
+      "cevirisi": "{confused1}Biiiraz. Ben bir şeyleri vurmakta daha iyiyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2316,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}These things are people.",
+      "cevirisi": "{thinking1}O şeyler insanlar.",
+      "bos_mu": false
+    },
+    {
+      "no": 2317,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[taunt] There's no quicker way to turn the hotties off than by being {angry1}a terrible poker player, man.",
+      "cevirisi": "[taunt] Ateşli hatunları soğutmanın {angry1}berbat bir poker oyuncusu olmaktan daha hızlı bir yolu yoktur dostum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2318,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}And yet the craziest ones can't keep their hands off of me.",
+      "cevirisi": "{happy1}Yine de en çatlak olanları ellerini üstümden çekemiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2319,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "I would say being a bad poker player comes second to {pissed1}being a four foot tall asshole with no evidence of anatomy.",
+      "cevirisi": "Kötü bir poker oyuncusu olmak, {pissed1}bir yirmi boyunda ve hiçbir anatomi belirtisi taşımayan bir göt lalesi olmanın yanında ikinci sırada kalır derim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2320,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{shocked1}*Gasp* This is true?",
+      "cevirisi": "{shocked1}*Nefes kesilir* Bu doğru mu?",
+      "bos_mu": false
+    },
+    {
+      "no": 2321,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "You probably compensate in other areas, Heavy Weapons Guy.",
+      "cevirisi": "Muhtemelen başka alanlarda telafi ediyorsundur, Heavy Weapons Guy.",
+      "bos_mu": false
+    },
+    {
+      "no": 2322,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[taunt] Those are your cards? I  feel bad for your mother.",
+      "cevirisi": "[taunt] Kartların bunlar mı? Annen adına üzüldüm.",
+      "bos_mu": false
+    },
+    {
+      "no": 2323,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[taunt] Maybe you're like color and number blind.  {annoyed1}Or just blind.  Or just...{default1}number?",
+      "cevirisi": "[taunt] Belki hem renk hem de sayı körüsündür. {annoyed1}Ya da dümdüz körsündür. Ya da sadece...{default1}sayısındır?",
+      "bos_mu": false
+    },
+    {
+      "no": 2324,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[taunt] You'd know exactly what to do here if you used {excited1}Strong Bad's Ultra System for Perfect Pokering.  {annoyed1}Illegal in 42 states.",
+      "cevirisi": "[taunt] Eğer {excited1}Strong Bad'in Kusursuz Pokercilik İçin Ultra Sistemi'ni kullansaydın burada tam olarak ne yapacağını bilirdin. {annoyed1}42 eyalette yasaklı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2325,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[taunt] I don't get pushed around, {angry1}but maybe you do.",
+      "cevirisi": "[taunt] Ben kimseye ezilmem, {angry1}ama belki sen ezilirsin.",
+      "bos_mu": false
+    },
+    {
+      "no": 2326,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[taunt] Just go for it.",
+      "cevirisi": "{angry1}[taunt] Yapıştır gitsin.",
+      "bos_mu": false
+    },
+    {
+      "no": 2327,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[taunt] Think of all the delicious pancakes that bet can buy.",
+      "cevirisi": "{happy1}[taunt] O bahisle alınabilecek nefis pankekleri bir düşünsene.",
+      "bos_mu": false
+    },
+    {
+      "no": 2328,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[taunt] Call it! Fold! Call it! Fold! {happy1}I'm INSIDE YOUR HEAD.",
+      "cevirisi": "{angry1}[taunt] Gör! Pas de! Gör! Pas de! {happy1}KAFANIN İÇİNDEYİM.",
+      "bos_mu": false
+    },
+    {
+      "no": 2329,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[taunt] Don't worry about your chippies.  Little chippies.",
+      "cevirisi": "{happy1}[taunt] Fişciklerini dert etme. Minik fişcikler.",
+      "bos_mu": false
+    },
+    {
+      "no": 2330,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}[taunt] Man, I would hate to play against me.",
+      "cevirisi": "{annoyed1}[taunt] Dostum, kendime karşı oynamaktan nefret ederdim.",
+      "bos_mu": false
+    },
+    {
+      "no": 2331,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[taunt] Looks like you're going to have to fooooooold. [juuuuuump]",
+      "cevirisi": "{excited1}[taunt] Görünüşe göre paaaaas diyeceksin. [juuuuuump]",
+      "bos_mu": false
+    },
+    {
+      "no": 2332,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[player is taking too long]Play!",
+      "cevirisi": "{angry1}[player is taking too long]Oyna artık!",
+      "bos_mu": false
+    },
+    {
+      "no": 2333,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[player is taking too long]Let's get this show on the road!",
+      "cevirisi": "{angry1}[player is taking too long]Hadi başlayalım artık şu şova!",
+      "bos_mu": false
+    },
+    {
+      "no": 2334,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[player is taking too long]Quit sweet timin'!",
+      "cevirisi": "{angry1}[player is taking too long]Keyif çata çata oyalanmayı bırak!",
+      "bos_mu": false
+    },
+    {
+      "no": 2335,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[player is taking too long]I've got like a million other places to be, like exclusive parties.  With models. The airplane and the fleshy kind.",
+      "cevirisi": "{angry1}[player is taking too long]Yetişmem gereken bir milyon yer var, mesela özel partiler. Modellerle. Hem maket uçak hem de etli canlı olanlarından.",
+      "bos_mu": false
+    },
+    {
+      "no": 2336,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}[player is taking too long]This is less fun than one of Homsar's late night Jenga-jams.",
+      "cevirisi": "{annoyed1}[player is taking too long]Bu, Homsar'ın gece yarısı Jenga partilerinden bile daha sıkıcı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2337,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}Uh, I'd have more fun playing a Telltale game. {angry1}Or should I say {annoyed1}\"listening TO and occasionally clicking ON a Telltale game.\"",
+      "cevirisi": "{annoyed1}Öf, bir Telltale oyunu oynasam daha çok eğlenirdim. {angry1}Ya da şöyle mi demeliyim, {annoyed1}\"bir Telltale oyununu DİNLEYİP arada bir üstüne TIKLASAM.\"",
+      "bos_mu": false
+    },
+    {
+      "no": 2338,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}[player is taking too long]This is as boring as hanging out with the tire when it's in one of its moods.",
+      "cevirisi": "{annoyed1}[player is taking too long]Bu, bizim lastik trip attığı zaman onunla takılmak kadar sıkıcı.",
+      "bos_mu": false
+    },
+    {
+      "no": 2339,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}[player is taking too long]I'm not getting any younger {happy1}but I'm probably getting more dignified.",
+      "cevirisi": "{annoyed1}[player is taking too long]Gençleşmiyorum {happy1}ama muhtemelen daha da karizmatikleşiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2340,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[player is taking too long]Hurry up! Before this Heavy guy jumps me into his gang.",
+      "cevirisi": "{angry1}[player is taking too long]Acele et! Şu Heavy denen herif beni çetesine katmak için pataklamadan önce.",
+      "bos_mu": false
+    },
+    {
+      "no": 2341,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[forced all in]So it's come to this.",
+      "cevirisi": "[forced all in]Demek iş bu noktaya geldi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2342,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[forced all in]Just...just...shut up. This is all I've got left, ok flapjack?",
+      "cevirisi": "{angry1}[forced all in]Sadece... sadece... kapa çeneni. Elimde kalan son şey bu, tamam mı pankek?",
+      "bos_mu": false
+    },
+    {
+      "no": 2343,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[forced all in]No whammies!",
+      "cevirisi": "{excited1}[forced all in]Haydi şans, yamuk yapma!",
+      "bos_mu": false
+    },
+    {
+      "no": 2344,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[forced all in]Let's do this, chippies.",
+      "cevirisi": "[forced all in]Hadi bakalım fişcikler, görelim sizi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2345,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Let’s do it.",
+      "cevirisi": "Yapalım şunu.",
+      "bos_mu": false
+    },
+    {
+      "no": 2346,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}Maybe I WON’T check? ...Ohhhhhhhhhhhhhhh, Check.",
+      "cevirisi": "{thinking1}Belki de kontrol DEMEM? ...Ooooooooooooooo, Kontrol.",
+      "bos_mu": false
+    },
+    {
+      "no": 2347,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[Freebird!] Free card!",
+      "cevirisi": "{happy1}[Freebird!] Beleş kart!",
+      "bos_mu": false
+    },
+    {
+      "no": 2348,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] This is a harder decision than that time Strong Sad AND Homestar asked me for dessert and I only had one laxative brownie left.",
+      "cevirisi": "{thinking1}[considering] Bu, hem Strong Sad'in HEM DE Homestar'ın benden tatlı istediği ve elimde sadece bir tane müshilli brovni kaldığı zamankinden bile daha zor bir karar.",
+      "bos_mu": false
+    },
+    {
+      "no": 2349,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] Hmm.  Whatever I choose is going to be awesome.",
+      "cevirisi": "{thinking1}[considering] Hımm. Ne seçersem seçeyim harika olacak.",
+      "bos_mu": false
+    },
+    {
+      "no": 2350,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] Maybe instead of doing anything I'll just go into a meditative state. Erinblarinthebigfatheron, Erinblarinthebigfatheron.",
+      "cevirisi": "{thinking1}[considering] Belki de bir şey yapmak yerine meditasyon moduna geçerim. Erinblarinthebigfatheron, Erinblarinthebigfatheron.",
+      "bos_mu": false
+    },
+    {
+      "no": 2351,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] Right about now somebody at the table should exhibit a painfully obvious tell.",
+      "cevirisi": "{thinking1}[considering] Tam şu sıralar masadan birinin acınası derecede bariz bir açık vermesi gerekiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2352,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] Let me just ask my two friends what they would do.",
+      "cevirisi": "{thinking1}[considering] Dur bakalım, iki dostuma ne yapacaklarını bir sorayım.",
+      "bos_mu": false
+    },
+    {
+      "no": 2353,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[talking to mucles]Gilbert, what do you think? How about you Montlick?",
+      "cevirisi": "{excited1}[talking to mucles]Gilbert, sen ne diyorsun? Ya sen Montlick?",
+      "bos_mu": false
+    },
+    {
+      "no": 2354,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] Do I bet now so I can get home for 227 or do I lull you into a false sense of secruity?",
+      "cevirisi": "{thinking1}[considering] 227 dizisine yetişmek için şimdi bahis mi koysam, yoksa sizi sahte bir güven duygusuna mı çeksem?",
+      "bos_mu": false
+    },
+    {
+      "no": 2355,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}[considering] Nothing intimidates your opponents like a heavy dose of THINK HARD. {angry1}GRRRRR...",
+      "cevirisi": "{thinking1}[considering] Hiçbir şey rakiplerinin gözünü ağır dozda SERT DÜŞÜNMEK kadar korkutamaz. {angry1}GRRRRR...",
+      "bos_mu": false
+    },
+    {
+      "no": 2356,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}Hmm.... let me just recall what to do from my patented Wagering System of the Stars.  [Goes through brain] {annoyed1}Ticka-ticka-ticka-ticka-ting!  {happy1}Ah, of course!",
+      "cevirisi": "{thinking1}Hımm.... patentli Yıldızların Bahis Sistemi'nden ne yapmam gerektiğini bir hatırlayayım. [Goes through brain] {annoyed1}Tıka-tıka-tıka-tıka-ting! {happy1}Hah, tabii ya!",
+      "bos_mu": false
+    },
+    {
+      "no": 2357,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}I don't even think that's a very big bet, I'm just trying to think as hard as {default1}my seven pack abs.",
+      "cevirisi": "{annoyed1}Bunun çok büyük bir bahis olduğunu bile düşünmüyorum, sadece {default1}yedi baklavalık karın kaslarım kadar sert düşünmeye çalışıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2358,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{thinking1}Hmm, luckily my da Cheat is covering me for any big bets that don't go my way.",
+      "cevirisi": "{thinking1}Hımm, neyse ki işler ters giderse bütün büyük bahislerde arkamı bizim The Cheat kolluyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2359,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Well, if you were to pick up a copy of What To Do When Calling Two Dummies, it would tell you exactly what to do when... {annoyed1}well, calling two dummies.",
+      "cevirisi": "Şey, İki Salağın Bahsini Görürken Ne Yapmalı kitabından bir tane edinsen, tam olarak ne yapman gerektiğini söylerdi... {annoyed1}yani iki salağın bahsini görürken.",
+      "bos_mu": false
+    },
+    {
+      "no": 2360,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}I don't like either of you, {thinking1}but maybe calling you both just cancels that out. Reflexive property.",
+      "cevirisi": "{angry1}İkinizi de sevmiyorum, {thinking1}ama belki ikinizi de görmek bunu birbirine götürür. Yansıma özelliği.",
+      "bos_mu": false
+    },
+    {
+      "no": 2361,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}This is like that secret level of Super Punch-Out where you have to fight Buster Douglas and an Ocelot at the same time.",
+      "cevirisi": "{excited1}Bu tıpkı Super Punch-Out'ta aynı anda hem Buster Douglas'la hem de bir oseloyla dövüşmek zorunda olduğun o gizli bölüm gibi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2362,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[win consec.][singing] Keep a'betting the mun-ney and no one can a'beat-a'me.",
+      "cevirisi": "{excited1}[win consec.][singing] Bastıkça paraları, kimse yenemez beni.",
+      "bos_mu": false
+    },
+    {
+      "no": 2363,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[win consec.]Just going to keep on winning.  {annoyed1}Same type deal. Twice times, twice times.",
+      "cevirisi": "[win consec.]Kazanmaya devam edeceğim işte. {annoyed1}Aynı tarife. İki kere iki, iki kere iki.",
+      "bos_mu": false
+    },
+    {
+      "no": 2364,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[win consec.]In your collective face, dorks.  Same goes for my previous wins, {happy1}which were up your collective BUTT.",
+      "cevirisi": "{excited1}[win consec.]Hepinizin suratına kapak olsun ezikler. Önceki galibiyetlerim için de aynısı geçerli, {happy1}ki onlar da hepinizin KIÇINA girsin.",
+      "bos_mu": false
+    },
+    {
+      "no": 2365,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[win consec., trying to get someone to tell him he's a winner]Oh, man, WHAAAAAT HAAAAAAPENED?",
+      "cevirisi": "[win consec., trying to get someone to tell him he's a winner]Vay canına, NEEEE OOOOLDU ÖYLE?",
+      "bos_mu": false
+    },
+    {
+      "no": 2366,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Do you want me to say you won again?",
+      "cevirisi": "Yine kazandığını söylememi mi istiyorsun?",
+      "bos_mu": false
+    },
+    {
+      "no": 2367,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[context: Do you want me to say you won again?]I guess so, I mean, if that's what happened, for real and for TRUE? RIIIIIGHT?",
+      "cevirisi": "{happy1}[context: Do you want me to say you won again?]Herhalde yani, gerçekten ve HARBİDEN olan buysa? Dİİİİ Mİİİ?",
+      "bos_mu": false
+    },
+    {
+      "no": 2368,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{pissed1}Die a sad, pitiful, painful death.",
+      "cevirisi": "{pissed1}Hüzünlü, acınası ve ıstırap dolu bir ölümle geber.",
+      "bos_mu": false
+    },
+    {
+      "no": 2369,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[win consec.]I win again! [To himself] {thinking1}Man I really hope this is all being recorded for a VHS box set.",
+      "cevirisi": "{happy1}[win consec.]Yine ben kazandım! [To himself] {thinking1}Dostum, umarım bütün bunlar bir VHS kutu seti için kaydediliyordur.",
+      "bos_mu": false
+    },
+    {
+      "no": 2370,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "I win again! [To himself] I really hope this is being recorded for the honies.",
+      "cevirisi": "Yine ben kazandım! [To himself] Umarım bunlar fıstıklar için kaydediliyordur.",
+      "bos_mu": false
+    },
+    {
+      "no": 2371,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[win consec.]Win again dot exe!  Dot gov... dot org.",
+      "cevirisi": "{excited1}[win consec.]Yine kazandım nokta exe! Nokta gov... nokta org.",
+      "bos_mu": false
+    },
+    {
+      "no": 2372,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "Oh man, {happy1}it feels so much cooler to flip over my cards to win all the big ones.",
+      "cevirisi": "Of dostum, {happy1}büyük potları kazanırken kartlarımı açmak çok daha havalı hissettiriyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2373,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}Of course I've got the best cards, man! That's what they call me! Got the Best Cards Man!",
+      "cevirisi": "{angry1}Tabii ki en iyi kartlar bende dostum! Bana boşuna En İyi Kartlar Adamı demiyorlar!",
+      "bos_mu": false
+    },
+    {
+      "no": 2374,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[revealing hand]All I gots is this... winning hand! Psyche! Face! WHOOP! PLOWWMPH!",
+      "cevirisi": "{happy1}[revealing hand]Elimdeki tek şey şu... kazanan el! Şaka yaptım! Kapak! VUP! PATTT!",
+      "bos_mu": false
+    },
+    {
+      "no": 2375,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "I only play red cards.  {annoyed1}I mean {default1}good cards.",
+      "cevirisi": "Ben sadece kırmızı kartlarla oynarım. {annoyed1}Yani {default1}iyi kartlarla.",
+      "bos_mu": false
+    },
+    {
+      "no": 2376,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[First Win In A While]Look who is back, ladies.",
+      "cevirisi": "{excited1}[First Win In A While]Bakın kim geri döndü, hanımlar.",
+      "bos_mu": false
+    },
+    {
+      "no": 2377,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[First Win In A While]Ohhhh I win.  What a welcome change of pace! Looks like SOMEBODY has decided to {angry1}stop cheating.  I'm looking at you, Weapons.",
+      "cevirisi": "{excited1}[First Win In A While]Oooo kazandım. Ne güzel bir değişiklik! Görünüşe göre BİRİLERİ {angry1}hile yapmayı bırakmaya karar vermiş. Sana bakıyorum, Silahlar.",
+      "bos_mu": false
+    },
+    {
+      "no": 2378,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[First Win In A While] ALRIGHT! FINALLY! {default1}I mean.  {annoyed1}Cool. Whatever.  I'm used to winning. All the time.",
+      "cevirisi": "{excited1}[First Win In A While] İŞTE BU! SONUNDA! {default1}Yani. {annoyed1}Havalı. Her neyse. Kazanmaya alışığım. Her zaman.",
+      "bos_mu": false
+    },
+    {
+      "no": 2379,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "What?! We're really going to let Talky Mc AFGNCAAP win the whole deal?",
+      "cevirisi": "Ne?! Gerçekten bütün turnuvayı Çenebaz Mc AFGNCAAP'a mı kaptıracağız?",
+      "bos_mu": false
+    },
+    {
+      "no": 2380,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{annoyed1}[Tie With A Weak Hand]Grr... {angry1}gimme back my chippies. Come back to poopaw.",
+      "cevirisi": "{annoyed1}[Tie With A Weak Hand]Grr... {angry1}fişciklerimi geri ver. Dedenize dönün bakalım.",
+      "bos_mu": false
+    },
+    {
+      "no": 2381,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[Tie With A Weak Hand]WHAT? This hand is way awesomer than yours. Don't I get a bonus for style points?",
+      "cevirisi": "{angry1}[Tie With A Weak Hand]NE? Bu el seninkinden katbekat daha süper. Tarz puanından bonus almıyor muyum ben?",
+      "bos_mu": false
+    },
+    {
+      "no": 2382,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[thinks he won]Alright, I'll just take all the chips then. {angry1}Someone want to get me some onion dip?",
+      "cevirisi": "[thinks he won]Pekâlâ, o zaman bütün fişleri alayım ben. {angry1}Biri bana biraz soğanlı dip sos getirebilir mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 2383,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "I do not think so.",
+      "cevirisi": "Hiç sanmıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 2384,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{frustrated1}The **** you will.",
+      "cevirisi": "{frustrated1}Bok alırsın.",
+      "bos_mu": false
+    },
+    {
+      "no": 2385,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[Tie With A Great Hand]WHHHAAAAAAT?! TIE? That's the biggest rip this side of Strong Mad's {annoyed1}grundies!",
+      "cevirisi": "{angry1}[Tie With A Great Hand]NEEEEEE?! BERABERE Mİ? Strong Mad'in {annoyed1}donunun yırtılmasından beri görülen en büyük kazık bu!",
+      "bos_mu": false
+    },
+    {
+      "no": 2386,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{sad1}[Tie With A Great Hand]But my hand is undefeatabeatable! {annoyed1}Unfortunately it's not undefyatieable.",
+      "cevirisi": "{sad1}[Tie With A Great Hand]Ama benim elim yenilmezötesiydi! {annoyed1}Ne yazık ki beraberekalınmazötesi değilmiş.",
+      "bos_mu": false
+    },
+    {
+      "no": 2387,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[everyone folds]Wow, what losers you all are.",
+      "cevirisi": "[everyone folds]Vay be, hepiniz ne ezik adamlarmışsınız.",
+      "bos_mu": false
+    },
+    {
+      "no": 2388,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[everyone folds]Just because those {angry1}three jokers folded {default1}doesn't mean you have to.",
+      "cevirisi": "[everyone folds]Sırf şu {angry1}üç soytarı pas geçti diye {default1}senin de geçmen gerekmiyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 2389,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{aloof1}Au contraire!",
+      "cevirisi": "{aloof1}Au contraire!",
+      "bos_mu": false
+    },
+    {
+      "no": 2390,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[everyone folds]Thanks, guys!",
+      "cevirisi": "{excited1}[everyone folds]Eyvallah beyler!",
+      "bos_mu": false
+    },
+    {
+      "no": 2391,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[everyone folds]For meeee?",
+      "cevirisi": "{happy1}[everyone folds]Benim içiiiin mi?",
+      "bos_mu": false
+    },
+    {
+      "no": 2392,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{excited1}[everyone folds]Nothing like making a buck the easy way.",
+      "cevirisi": "{excited1}[everyone folds]Kolay yoldan parayı kırmak gibisi yok.",
+      "bos_mu": false
+    },
+    {
+      "no": 2393,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[wins hand] This is my WILD - {angry1}WILD VICTORY SONG! DO YOU LIKE IT? CAN YOU SMELL IT? IT'S MY VICTORY SONG!",
+      "cevirisi": "{happy1}[wins hand] Bu benim ÇILGIN - {angry1}ÇILGIN ZAFER ŞARKIM! BEĞENDİNİZ Mİ? KOKUSUNU ALABİLİYOR MUSUNUZ? BENİM ZAFER ŞARKIM BU!",
+      "bos_mu": false
+    },
+    {
+      "no": 2394,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[wins hand] THIS IS MY WILD - WILD VICTORY SONG! ALL THE LADIES WANT TO SMELL IT, IT'S MY VICTORY SONG!",
+      "cevirisi": "{happy1}[wins hand] BU BENİM ÇILGIN - ÇILGIN ZAFER ŞARKIM! BÜTÜN HANIMLAR KOKLAMAK İSTİYOR, BENİM ZAFER ŞARKIM BU!",
+      "bos_mu": false
+    },
+    {
+      "no": 2395,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{sad1}[falls] Wha-OWWW.",
+      "cevirisi": "{sad1}[falls] Va-AHHH.",
+      "bos_mu": false
+    },
+    {
+      "no": 2396,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "[Sigh] Crap.",
+      "cevirisi": "[Sigh] Hay aksi.",
+      "bos_mu": false
+    },
+    {
+      "no": 2397,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[wins hand] And THAT'S how it's done.",
+      "cevirisi": "{happy1}[wins hand] İşte bu iş BÖYLE yapılır.",
+      "bos_mu": false
+    },
+    {
+      "no": 2398,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[wins hand] All of this money will soon be turned into explodey-fireworks, machetebikes and VIDELECTRIX GAMES.",
+      "cevirisi": "{happy1}[wins hand] Bütün bu para yakında patlayıcı havai fişeklere, palalı motosikletlere ve VIDELECTRIX OYUNLARINA dönüşecek.",
+      "bos_mu": false
+    },
+    {
+      "no": 2399,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{happy1}[wins tourney] EAT IT, TELLTALES! {angry1}I KNOW YOU ONLY INVITED ME TO THIS TOURNAMENT FOR MY EMMY-NOMINATED TABLE-TALK, {happy1}BUT I ACTUALLY WON! {annoyed1}The tournament. Not the Emmy. {angry1}Freakin' Dave Foley.",
+      "cevirisi": "{happy1}[wins tourney] AL SANA, TELLTALE! {angry1}BENİ BU TURNUVAYA SADECE EMMY ADAYI MASA SOHBETİM İÇİN DAVET ETTİĞİNİZİ BİLİYORUM, {happy1}AMA HARBİDEN KAZANDIM! {annoyed1}Turnuvayı yani. Emmy'yi değil. {angry1}Lanet olası Dave Foley.",
+      "bos_mu": false
+    },
+    {
+      "no": 2400,
+      "kaynak_dosya": "strongbad_english.landb",
+      "konusmacı": "Strong Bad",
+      "orijinal": "{angry1}[lose w/ great hand, big pot]NO! NO! NO! Plain old simple, middle-American values NO.",
+      "cevirisi": "{angry1}[lose w/ great hand, big pot]HAYIR! HAYIR! HAYIR! Bildiğin düz, sade, geleneksel aile değerleri usulü HAYIR.",
+      "bos_mu": false
+    }
+  ]
+}

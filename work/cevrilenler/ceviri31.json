@@ -1,0 +1,808 @@
+{
+  "parca_no": 31,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 3001,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Thinking] Well...",
+      "cevirisi": "[Thinking] Şey...",
+      "bos_mu": false
+    },
+    {
+      "no": 3002,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Thinking] Ehh...",
+      "cevirisi": "[Thinking] Eee...",
+      "bos_mu": false
+    },
+    {
+      "no": 3003,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well, these are awful.",
+      "cevirisi": "Eh, bunlar rezalet.",
+      "bos_mu": false
+    },
+    {
+      "no": 3004,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "See, cards like these are why I prefer Magic.",
+      "cevirisi": "İşte böyle kartlar yüzünden Magic'i tercih ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3005,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Not because of your crippling social anxieties?  Because, you know, you're a huge dork.",
+      "cevirisi": "Felç edici sosyal anksiyeten yüzünden değil yani?  Çünkü bilirsin, koca bir ineksin.",
+      "bos_mu": false
+    },
+    {
+      "no": 3006,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I don't think I'll be playing these.",
+      "cevirisi": "Bunlarla oynayacağımı pek sanmıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3007,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ugh, ghastly.",
+      "cevirisi": "Öf, dehşet verici.",
+      "bos_mu": false
+    },
+    {
+      "no": 3008,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Abominable.",
+      "cevirisi": "İğrenç ötesi.",
+      "bos_mu": false
+    },
+    {
+      "no": 3009,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Grim.",
+      "cevirisi": "İç karartıcı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3010,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I wouldn't play these with your chips.",
+      "cevirisi": "Senin fişlerinle bile oynamam ben bu eli.",
+      "bos_mu": false
+    },
+    {
+      "no": 3011,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Vile.",
+      "cevirisi": "{frustrated1}Rezil.",
+      "bos_mu": false
+    },
+    {
+      "no": 3012,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm not sure what I did deserve these cards. ...{dejected1}Perhaps calling that lady a mega**** yesterday has had some karmic impact.",
+      "cevirisi": "Bu kartları hak etmek için ne yaptım emin değilim. ...{dejected1}Belki de dün o hanımefendiye mega orospu dememin karmik bir bedeli vardır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3013,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You guys keep playing cards {frustrated1}and I'll keep thinking about playing cards.",
+      "cevirisi": "Siz kart oynamaya devam edin, {frustrated1}ben de kart oynamayı düşünmeye devam edeyim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3014,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}This is like when you draw like nine mana in a ****ing row.  {worried1}Anybody?",
+      "cevirisi": "{frustrated1}Bu tıpkı arka arkaya siktiğimin dokuz tane manasını çekmek gibi.  {worried1}Anlayan yok mu?",
+      "bos_mu": false
+    },
+    {
+      "no": 3015,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}**** this ****.",
+      "cevirisi": "{pissed1}Sikerim böyle boku.",
+      "bos_mu": false
+    },
+    {
+      "no": 3016,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "UHHHHG. CARDS. BAD.",
+      "cevirisi": "ÖÖÖÖF. KARTLAR. KÖTÜ.",
+      "bos_mu": false
+    },
+    {
+      "no": 3017,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ah, and I was worried I was going to have a hand I could play.",
+      "cevirisi": "Ah, ben de oynanabilir bir elim gelecek diye endişeleniyordum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3018,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "As **** flops go, {frustrated1}that one is conclusively ****.",
+      "cevirisi": "Boktan Flop'lar arasında, {frustrated1}bu kesinlikle en boktanı.",
+      "bos_mu": false
+    },
+    {
+      "no": 3019,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Are you familiar with Peripeteia?",
+      "cevirisi": "{mocking1}Peripeteia kavramına aşina mısınız?",
+      "bos_mu": false
+    },
+    {
+      "no": 3020,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well it has to do with getting ****ed by a reversal of fortune.  {frustrated1}Similar to this flop. {default1}I fold.",
+      "cevirisi": "Talihin tersine dönmesiyle sikilmekle alakalı bir şeydir.  {frustrated1}Tıpkı bu Flop gibi. {default1}Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 3021,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Bleuuugh.",
+      "cevirisi": "{frustrated1}Böğğğk.",
+      "bos_mu": false
+    },
+    {
+      "no": 3022,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "It's been said.",
+      "cevirisi": "Söylendi bile.",
+      "bos_mu": false
+    },
+    {
+      "no": 3023,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Who knew cards were capable of sodomy?",
+      "cevirisi": "{frustrated1}Kartların livata yapabileceğini kim bilebilirdi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3024,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Do you know the etymology of the word \"flop\"?",
+      "cevirisi": "{mocking1}\"Flop\" kelimesinin etimolojisini biliyor musunuz?",
+      "bos_mu": false
+    },
+    {
+      "no": 3025,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Nope!",
+      "cevirisi": "Hayır!",
+      "bos_mu": false
+    },
+    {
+      "no": 3026,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "In the early 1600's it was when the King would take a **** on a peasant. {frustrated1}I fold.",
+      "cevirisi": "1600'lerin başında kralın bir köylünün üstüne sıçması anlamına geliyordu. {frustrated1}Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 3027,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}That flop has saved me some money.  With which I will use{frustrated1} to pay a sure handed man to tear my hair out in bloody clumps.",
+      "cevirisi": "{mocking1}Bu Flop beni biraz masraftan kurtardı.  O parayla da{frustrated1} eli yatkın bir adam tutup saçlarımı kanlı tutamlar hâlinde yolduracağım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3028,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm Audi 5000.",
+      "cevirisi": "Ben kaçar, Audi 5000.",
+      "bos_mu": false
+    },
+    {
+      "no": 3029,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Think of how boring this game would be if I didn't know I was going to get ****ed til the END.",
+      "cevirisi": "SONUNA kadar sikileceğimi en baştan bilmesem bu oyun ne kadar sıkıcı olurdu, bir düşünsene.",
+      "bos_mu": false
+    },
+    {
+      "no": 3030,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well, I've come this far.  It's time to come up painfully short.",
+      "cevirisi": "Eh, buraya kadar geldim.  Şimdi acı verici biçimde çuvallama vakti.",
+      "bos_mu": false
+    },
+    {
+      "no": 3031,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Well, I've regretted every moment of this.  I'm out.",
+      "cevirisi": "Eh, bunun her saniyesinden pişman oldum.  Ben yokum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3032,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm going to pass on this little gang bang you all have going on.",
+      "cevirisi": "Şu çevirdiğiniz küçük gang bang'den ben pas geçiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3033,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I don't think this will end well for me.",
+      "cevirisi": "Bunun benim için iyi biteceğini hiç sanmıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3034,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}I didn't sign up for a 10 man dungeon.  {default1}I'm out.",
+      "cevirisi": "{frustrated1}10 kişilik zindana yazılmadım ben.  {default1}Ben yokum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3035,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{dejected1}Ouch! I fold.",
+      "cevirisi": "{dejected1}Ah! Pas.",
+      "bos_mu": false
+    },
+    {
+      "no": 3036,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Oh, the big man thinks he can push me off the pot, huh? {pissed1}Well, he ****ING CAN.",
+      "cevirisi": "Oo, koca adam beni Pottan korkutup kaçırabileceğini sanıyor, ha? {pissed1}Eh, SİKTİĞİMİN HERİFİ YAPABİLİYORMUŞ.",
+      "bos_mu": false
+    },
+    {
+      "no": 3037,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Oof, daddy can't afford that.",
+      "cevirisi": "Of, babacığın ona bütçesi yetmez.",
+      "bos_mu": false
+    },
+    {
+      "no": 3038,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{dejected1}Nope, that's too much.",
+      "cevirisi": "{dejected1}Yok, o kadarı fazla.",
+      "bos_mu": false
+    },
+    {
+      "no": 3039,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Eh, take it, ya bastard.",
+      "cevirisi": "{frustrated1}Al senin olsun, piç kurusu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3040,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You can have it.",
+      "cevirisi": "Senin olsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 3041,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Take it, damn you!  Just take it!",
+      "cevirisi": "{frustrated1}Al, kahrolası!  Al gitsin!",
+      "bos_mu": false
+    },
+    {
+      "no": 3042,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "That money is poxed, you know.  {sarcastic1}You're going to get green spots all over your ****.  So, you know,{frustrated1} enjoy your **** spots.",
+      "cevirisi": "O para illetli, haberin olsun.  {sarcastic1}Sikinin her yerinde yeşil benekler çıkacak.  Yani anlarsın ya,{frustrated1} sik beneklerinin tadını çıkar.",
+      "bos_mu": false
+    },
+    {
+      "no": 3043,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Let's do it.",
+      "cevirisi": "Hadi yapalım şunu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3044,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll check as well, gentlemen.",
+      "cevirisi": "Ben de kontrol ediyorum, baylar.",
+      "bos_mu": false
+    },
+    {
+      "no": 3045,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}Ooh! Let's see the next card!",
+      "cevirisi": "{exuberant1}Ooo! Bakalım sıradaki kart neymiş!",
+      "bos_mu": false
+    },
+    {
+      "no": 3046,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm not going anywhere.",
+      "cevirisi": "Hiçbir yere gitmiyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3047,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll play.",
+      "cevirisi": "Oynarım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3048,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Let's do this.",
+      "cevirisi": "{frustrated1}Hadi bakalım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3049,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Aw heyo yeah.",
+      "cevirisi": "{mocking1}Aaa eyvallah ya.",
+      "bos_mu": false
+    },
+    {
+      "no": 3050,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}A pittance.",
+      "cevirisi": "{mocking1}Çerez parası.",
+      "bos_mu": false
+    },
+    {
+      "no": 3051,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}No big deal.",
+      "cevirisi": "{mocking1}Mühim değil.",
+      "bos_mu": false
+    },
+    {
+      "no": 3052,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Ha, I'll call {frustrated1}your micro-wager.",
+      "cevirisi": "{mocking1}Ha, şu {frustrated1}mikro bahsini görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3053,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}**** son, I got that.",
+      "cevirisi": "{mocking1}Siktir koçum, bende o iş.",
+      "bos_mu": false
+    },
+    {
+      "no": 3054,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Bring it, sister.",
+      "cevirisi": "{frustrated1}Gel bakalım, bacım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3055,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}**** me running! I'll call.",
+      "cevirisi": "{frustrated1}Sikeyim böyle işi! Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3056,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Ooh, big action.",
+      "cevirisi": "Ooo, büyük aksiyon.",
+      "bos_mu": false
+    },
+    {
+      "no": 3057,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "End of the road.  I call.",
+      "cevirisi": "Yolun sonu.  Görüyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3058,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I might have the best cards, you know.  {pissed1}Wait with bated breath, brigand!",
+      "cevirisi": "En iyi kartlar bende olabilir, haberin olsun.  {pissed1}Nefesini tutup bekle, haydut!",
+      "bos_mu": false
+    },
+    {
+      "no": 3059,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Alright, let's see these.",
+      "cevirisi": "Pekâlâ, görelim bakalım şunları.",
+      "bos_mu": false
+    },
+    {
+      "no": 3060,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I've got five on it.  And by five {frustrated1}I mean a modest sum.",
+      "cevirisi": "Benden beşlik çalışır.  Beşlik derken {frustrated1}mütevazı bir meblağı kastediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3061,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{sarcastic1}I'll stoke some action.",
+      "cevirisi": "{sarcastic1}Ortalığı biraz kızıştırayım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3062,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "These chips are made for betting, {pissed1}and that's just what they'll do.",
+      "cevirisi": "Bu fişler bahis için yapılmış, {pissed1}yapacakları da tam olarak bu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3063,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'll open it up.",
+      "cevirisi": "Açılışı ben yapayım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3064,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}No need to get crazy, {frustrated1}despite what Seal might say.",
+      "cevirisi": "{mocking1}Çıldırmaya hiç gerek yok, {frustrated1}Seal aksini iddia etse de.",
+      "bos_mu": false
+    },
+    {
+      "no": 3065,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{pissed1}THIS BET IS REAL!",
+      "cevirisi": "{pissed1}BU BAHİS GERÇEK!",
+      "bos_mu": false
+    },
+    {
+      "no": 3066,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "cevirisi": "{frustrated1}Pekâlâ, bu bahis taşşak geçmiyor. {mocking1}Taşşak geçmeyi reddediyor. {happy1}Taşşak geçmek tabiatında yok bir kere.",
+      "bos_mu": false
+    },
+    {
+      "no": 3067,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I apologize for dropping dollars as though they were hot.",
+      "cevirisi": "Dolarları ateş gibi yakıyormuşçasına masaya bıraktığım için özür dilerim.",
+      "bos_mu": false
+    },
+    {
+      "no": 3068,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{exuberant1}It's on, like...",
+      "cevirisi": "{exuberant1}Oyun başlasın, tıpkı...",
+      "bos_mu": false
+    },
+    {
+      "no": 3069,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "cevirisi": "Bu kartlar amına koyuyor.  {frustrated1}Bahsimi de ona göre koyacağım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3070,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm going to throw a little more on that.",
+      "cevirisi": "Üstüne biraz daha atacağım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3071,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}That bet needs a little company. I raise.",
+      "cevirisi": "{mocking1}O bahsin biraz yoldaşa ihtiyacı var. Artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3072,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Hell, I'll raise.",
+      "cevirisi": "{mocking1}Lanet olsun, artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3073,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I'm raising a few more pogs.",
+      "cevirisi": "{mocking1}Birkaç taso daha artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3074,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "cevirisi": "[Big raise] Artırıyorum.  {mocking1}O bir ay değil, orospu çocukları.",
+      "bos_mu": false
+    },
+    {
+      "no": 3075,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}[Big raise] Time to make a fortitude check.",
+      "cevirisi": "{mocking1}[Big raise] Dayanıklılık zarı atma vakti.",
+      "bos_mu": false
+    },
+    {
+      "no": 3076,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}Your party enters the Chamber of Futility.",
+      "cevirisi": "{mocking1}Grubunuz Nafilelik Odası'na giriyor.",
+      "bos_mu": false
+    },
+    {
+      "no": 3077,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}This raise should be indicative of the strength of my cards.  Which is to say, very strong.",
+      "cevirisi": "{mocking1}Bu artırım kartlarımın gücüne dair bir gösterge olmalı.  Yani demek istediğim, fazlasıyla güçlü.",
+      "bos_mu": false
+    },
+    {
+      "no": 3078,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I'll reraise.",
+      "cevirisi": "{mocking1}Üstüne ben de artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3079,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You raise?  {mocking1}I am also capable of this action.  Where is your God now?",
+      "cevirisi": "Artırıyor musun?  {mocking1}Bu eyleme ben de muktedirim.  Tanrın nerede şimdi?",
+      "bos_mu": false
+    },
+    {
+      "no": 3080,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{frustrated1}Sometimes, in order to deal with an aggressive man, one must respond with {pissed1}unspeakable aggression.  {default1}In this instance, I actually just re-raise.",
+      "cevirisi": "{frustrated1}Bazen saldırgan bir adamla başa çıkmak için {pissed1}tarifsiz bir saldırganlıkla karşılık vermek gerekir.  {default1}Bu vakada ise sadece üstüne artırıyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3081,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "{mocking1}I'm gon' reraise your FACE.",
+      "cevirisi": "{mocking1}SURATINA karşı artıracağım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3082,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I'm putting you all-in.",
+      "cevirisi": "Seni reste zorluyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3083,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "How much do you have left?  Actually, don't even bother.",
+      "cevirisi": "Ne kadarın kaldı?  Gerçi hiç zahmet etme.",
+      "bos_mu": false
+    },
+    {
+      "no": 3084,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You might be thinking to yourself, \"This Brahe fellow certainly has a lot of chips.  I sure hope he doesn't bet them all.\"  Well, these cards {pissed1}have wrought your worst nightmare.",
+      "cevirisi": "İçinden \"Bu Brahe denen adamın bayağı bir fişi var. Umarım hepsini ortaya koymaz.\" diye geçiriyor olabilirsin.  Eh, bu kartlar {pissed1}en büyük kâbusunu gerçeğe dönüştürdü.",
+      "bos_mu": false
+    },
+    {
+      "no": 3085,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I am going to fully exercise the No Limit portion of this game's rule-set.",
+      "cevirisi": "Bu oyunun kurallarındaki Limitsiz kısmını sonuna kadar kullanacağım.",
+      "bos_mu": false
+    },
+    {
+      "no": 3086,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Check this **** out.",
+      "cevirisi": "Şu boka bak.",
+      "bos_mu": false
+    },
+    {
+      "no": 3087,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Chkdsk.",
+      "cevirisi": "Chkdsk.",
+      "bos_mu": false
+    },
+    {
+      "no": 3088,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Bold.  I endorse your strategy.",
+      "cevirisi": "Cesurca.  Stratejini takdir ediyorum.",
+      "bos_mu": false
+    },
+    {
+      "no": 3089,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Damn, son!",
+      "cevirisi": "Vay anasını, evlat!",
+      "bos_mu": false
+    },
+    {
+      "no": 3090,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "F-ing A.",
+      "cevirisi": "S-ktir, harika.",
+      "bos_mu": false
+    },
+    {
+      "no": 3091,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Shit hot!",
+      "cevirisi": "Hassiktir, ateş ediyor!",
+      "bos_mu": false
+    },
+    {
+      "no": 3092,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "I guess you do not fuck around.",
+      "cevirisi": "Anlaşılan sen hiç taşak geçmiyorsun.",
+      "bos_mu": false
+    },
+    {
+      "no": 3093,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Savory.",
+      "cevirisi": "Leziz.",
+      "bos_mu": false
+    },
+    {
+      "no": 3094,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Juicy.",
+      "cevirisi": "Sulu sulu.",
+      "bos_mu": false
+    },
+    {
+      "no": 3095,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Oh, so that's how it's going to be, huh?",
+      "cevirisi": "Oo, demek iş böyle olacak, ha?",
+      "bos_mu": false
+    },
+    {
+      "no": 3096,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "You should know that my first response to an inveterate raiser is to shove chips down his or her throat until they shit like a slot machine.",
+      "cevirisi": "Bilesin ki müzmin bir artırıcıya ilk tepkim, slot makinesi gibi sıçana kadar fişleri boğazından aşağı tıkmaktır.",
+      "bos_mu": false
+    },
+    {
+      "no": 3097,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "An ostentatious sum.",
+      "cevirisi": "Şatafatlı bir meblağ.",
+      "bos_mu": false
+    },
+    {
+      "no": 3098,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Don't say ostentatious.",
+      "cevirisi": "Şatafatlı deme.",
+      "bos_mu": false
+    },
+    {
+      "no": 3099,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Think of all the games, occult artifacts and trips to the petting zoo that could be bought with that pot...",
+      "cevirisi": "O Potla alınabilecek bütün o oyunları, okült eserleri ve hayvanat bahçesi gezilerini bir düşünsene...",
+      "bos_mu": false
+    },
+    {
+      "no": 3100,
+      "kaynak_dosya": "tycho_english.landb",
+      "konusmacı": "Tycho",
+      "orijinal": "Look who's wearing the daddy pants.",
+      "cevirisi": "Bakın kim baba pantolonu giymiş.",
+      "bos_mu": false
+    }
+  ]
+}

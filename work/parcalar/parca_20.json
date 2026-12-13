@@ -1,0 +1,808 @@
+{
+  "parca_no": 20,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 1901,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll play.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1902,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Let's do this.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1903,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}A pittance.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1904,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}No big deal.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1905,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}Ha, I'll call {frustrated1}your micro-wager.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1906,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}**** son, I got that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1907,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Bring it, sister.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1908,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}**** me running! I'll call.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1909,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ooh, big action.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1910,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm calling.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1911,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Calling.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1912,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Quieter, quick] I bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1913,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{pissed1}THIS BET IS REAL!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1914,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Alright, this bet isn't ****ing around. {mocking1}It refuses to **** around. {happy1}****ing around is simply not in its nature.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1915,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I apologize for dropping dollars as though they were hot.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1916,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{exuberant1}It's on, like...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1917,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "These cards is **** hot.  {frustrated1}And I will bet accordingly.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1918,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I've got five on it.  And by five {frustrated1}I mean a modest sum.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1919,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}I'll stoke some action.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1920,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "These chips are made for betting, {pissed1}and that's just what they'll do.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1921,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll open it up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1922,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}No need to get crazy, {frustrated1}despite what Seal might say.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1923,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'll bet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1924,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Betting.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1925,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Quieter, quick] I raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1926,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}I'll reraise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1927,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "You raise?  {mocking1}I am also capable of this action.  Where is your God now?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1928,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{frustrated1}Sometimes, in order to deal with an aggressive man, one must respond with {pissed1}unspeakable aggression.  {default1}In this instance, I actually just re-raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1929,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}I'm gon' reraise your FACE.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1930,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm putting you all-in.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1931,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "How much do you have left?  Actually, don't even bother.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1932,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}Yeah, I'll raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1933,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Ok, I raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1934,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}Raising it up.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1935,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "I'm going to throw a little more on that.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1936,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}That bet needs a little company. I raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1937,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}Hell, I'll raise.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1938,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}I'm raising a few more pogs.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1939,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Big raise] Raise.  {mocking1}That's no moon, **********ers.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1940,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}[Big raise] Time to make a fortitude check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1941,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}Your party enters the Chamber of Futility.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1942,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{mocking1}This raise should be indicative of the strength of my cards.  Which is to say, very strong.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1943,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Yes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1944,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Alllllright!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1945,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{devilish1}Sweet!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1946,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}Hip hip!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1947,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{happy1}[Delighted] Frustration!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1948,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Lame!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1949,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}[Displeased] Hmmph.  {worried1}[Looking around] Did that sound like I care?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1950,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}[not happy] What?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1951,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{worried1}But but but... [sigh] {sad1}Alright.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1952,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}[Burrp]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1953,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}[Burp]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1954,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}[Burrrp]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1955,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}[Burrrrp]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1956,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{aloof1}[Fart]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1957,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{ecstatic1}Hahaha, I will put this in my box of things collected from bodies of my enemies.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1958,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Goodbye, my love.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1959,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "Sweet.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1960,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[wins gear]Maybe I’ll use this to bribe The Cheat into doing something {happy1}hilariously illegal.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1961,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{sarcastic1}What do you think I am, made of money?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1962,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "[Remember that part of him IS actually made of money] {confused1}Actually, my small intestine {happy1}IS clogged with a roll of Sacajawea dollars I wanted to smuggle into Canada...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1963,
+      "kaynak_dosya": "max_english.landb",
+      "konusmacı": "Max",
+      "orijinal": "{stern1}Come on... Come on....",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1964,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Ok.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1965,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Ok...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1966,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{thinking1}Hmm...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1967,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{thinking1}Interesting...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1968,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "Heh.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1969,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{intimidating1}[Sarcastic] No shame in fold.  {pleased1}Hehe...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1970,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{intimidating1}Is this how cowards play? {pleased1}[Sympathetic] Is ok.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1971,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}In motherland, we quit when we are dead!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1972,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "This is ok.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1973,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "I check once. Not so much fun.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1974,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}[Singing] Check check check..{ecstatic1}on my sandvich.  Cha cha cha.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1975,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Is GOOD check.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1976,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Ooooh.  This is good idea.  {intimidating1}Crush little man like bug!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1977,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{shocked1}OH!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1978,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{shocked1}Whoa!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1979,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{shocked1}Ooh!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1980,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{shocked1}Ya v osádke! [shocked: \"i am in the sediment\"]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1981,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{shocked1}THIS IS BIG BET!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1982,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{ecstatic1}HOHOHO!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1983,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{shocked1}You are no baby!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1984,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{confused0}You raise own bet? [Mad]{angry0} Why do you do this?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1985,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Haha, that is play of killer.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1986,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}So...much...money! Haha...",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1987,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Pot is friend! {Ecstatic1}Big  friend!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1988,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "You have these big man cards?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1989,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{furious1}[Mad] Who gives you these cards?!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1990,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{furious1}How can little baby play giant man cards?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1991,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{angry1}Xopowo! [Horrosho!]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1992,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}You are credit to your team!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1993,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{ecstatic1}Hahaha! You are real killer! {intimidating1}You can fight with me, now!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1994,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}You are strong like Heavy and {intimidating1}sneaky like dirty Spy! {happy1}I commend you!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1995,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{intimidating1}[Chuckles] I underestimate you.  You outsmart me but I don't want to kill you because of this.  {happy1}You are good player.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1996,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Very good!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1997,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Yes!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1998,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{ecstatic1}Hah!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 1999,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{ecstatic1}Horosho! [excellent!]",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 2000,
+      "kaynak_dosya": "responses_english.landb",
+      "konusmacı": "Responses",
+      "orijinal": "{happy1}Good!",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}

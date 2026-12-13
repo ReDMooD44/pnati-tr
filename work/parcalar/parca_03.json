@@ -1,0 +1,808 @@
+{
+  "parca_no": 3,
+  "toplam_parca": 36,
+  "girdi_sayısı": 100,
+  "aciklama": "Poker Night at the Inventory Remastered - Temiz çeviri parçası. 'cevirisi' alanı boş, sıfırdan çevirilecek.",
+  "veri": [
+    {
+      "no": 201,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Number of Players Knocked Out",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 202,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Players Knocked Out",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 203,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "How's it going?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 204,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "WATCH THE REST OF THIS GAME",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 205,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "You are",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 206,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your Poker Name:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 207,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Unlocks",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 208,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Stats",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 209,
+      "kaynak_dosya": "ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Menu",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 210,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "High Card",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 211,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "The highest card in your hand.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 212,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "One Pair",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 213,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Two cards of equal value.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 214,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Two Pair",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 215,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your hand contains two pairs.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 216,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three of a Kind",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 217,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three cards of equal value.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 218,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Straight*",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 219,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Five sequential cards, any suit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 220,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "*Note: In a straight, an Ace can be high or low (eg: Ace, 2, 3, 4, 5, or 10, J, Q, K, Ace)",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 221,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Flush",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 222,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Any five cards of the same suit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 223,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Full House",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 224,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Three of a kind and a pair.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 225,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Four of a kind",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 226,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Four cards of equal value.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 227,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Straight Flush",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 228,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A straight, all in the same suit.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 229,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "A straight flush, 10 through Ace.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 230,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "List of Poker Hands and Their Values",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 231,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Anti-Aliasing:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 232,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Back",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 233,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Full Screen:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 234,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Graphics Quality:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 235,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Resolution",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 236,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Subtitle Background:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 237,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Subtitles:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 238,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Texture Quality:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 239,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Master Volume",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 240,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Music Volume",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 241,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Sound FX Volume",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 242,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Voice Volume",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 243,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Ambient Volume",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 244,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "V-Sync:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 245,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Brightness",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 246,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Film Grain:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 247,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Motion Blur:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 248,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Difficulty:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 249,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "High",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 250,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Low",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 251,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Medium",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 252,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 253,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "On",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 254,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Hard",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 255,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Normal",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 256,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Select",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 257,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Your resolution has been changed. Would you like to apply this change now?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 258,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Are you sure you want to quit?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 259,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the anti-aliasing quality",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 260,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Switch between full screen and windowed mode",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 261,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the quality of lighting and shadows",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 262,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the screen resolution",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 263,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn the subtitle background on or off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 264,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn subtitles on or off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 265,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the texture quality",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 266,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the master volume level",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 267,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the music volume level",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 268,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the sound effects volume level",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 269,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the voice volume level",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 270,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Change the ambient volume level",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 271,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn v-sync on or off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 272,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the brightness level",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 273,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn film grain overlay on or off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 274,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn motion blur on or off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 275,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the game difficulty",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 276,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Strong Language:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 277,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Turn mature language on or off",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 278,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 279,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the frequency of conversation",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 280,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: Mum's the Word",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 281,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: Idle Chit Chat",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 282,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: Chewin' the Fat",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 283,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Table Talk: The Gift of Gab",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 284,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Changing your difficulty setting only takes effect when you start a new tournament.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 285,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Changing Difficulty",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 286,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Starting a new tournament will overwrite the one you already have in progress.\n\nAre you sure you want to start a new game now?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 287,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Are you sure?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 288,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Oops, no.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 289,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "New game!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 290,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Poker Night at the Inventory contains mature language.\n\nPlease make sure this setting is OFF if you don't want to hear swearing.",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 291,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Language Warning",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 292,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Really?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 293,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Hear 'em!",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 294,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Apply change?",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 295,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In:",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 296,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Adjust the buy-in amount",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 297,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $1,000",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 298,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $2,500",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 299,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $5,000",
+      "cevirisi": "",
+      "bos_mu": true
+    },
+    {
+      "no": 300,
+      "kaynak_dosya": "remaster/work/ui_tr.json",
+      "konusmacı": "UI",
+      "orijinal": "Buy-In: $7,500",
+      "cevirisi": "",
+      "bos_mu": true
+    }
+  ]
+}
