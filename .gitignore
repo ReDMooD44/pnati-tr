@@ -8,3 +8,8 @@ test_oyun/Pack/3_CelebrityPoker_pc_ms.ttarch
 test_oyun/Pack/4_CelebrityPoker_pc_tx.ttarch
 
 release/
+
+**/*.pdb
+remaster/extract_boot/
+work/ui_textures/
+release/pkg_temp/
